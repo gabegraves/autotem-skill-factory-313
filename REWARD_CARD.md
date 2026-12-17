@@ -39,7 +39,7 @@ The [grader change](https://github.com/christophys/MLM3_Challenges/commit/e87da6
 
 The [six-start replay](results/checked_e87da64/upstream_val6.json) passed 30 of 30 checks at **0.96929**, averaging 47.65 seconds per start. The lowest localization F₁ was 0.707. The largest counting error was 3 particles out of 234, or 1.28%.
 
-The [replay list](protocol/replay.json) contains development and reused validation starts. The [short replay](results/checked_e87da64/upstream_val3.json) repeated the first three validation starts and passed 15 of 15 at **0.97191**. The jury uses three unseen starts. We have no jury score. The article and film describe the earlier experiment, including 30 passes at 0.97476. Both timing and the stage model changed, so the score difference cannot isolate the effect of the new stage model.
+The [replay list](protocol/replay.json) contains development and reused validation starts. The [short replay](results/checked_e87da64/upstream_val3.json) repeated the first three validation starts and passed 15 of 15 at **0.97191**. The jury uses three unseen starts. We have no jury score. After a clean install the [same six starts](results/checked_e87da64/clean/upstream_val6.json) passed 30 of 30 checks at **0.97273**, averaging 42.27 seconds per start. The corresponding [three-start replay](results/checked_e87da64/clean/upstream_val3.json) passed 15 of 15 at **0.96512**. The article and film compare the two six-start runs. The [previous study](results/mixture_study/alignment/) used an earlier stage model. A comparison across grader versions also includes timing differences.
 
 ## Where the evidence stops
 

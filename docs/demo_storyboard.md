@@ -56,20 +56,20 @@ The plot uses the [built-in procedure](../results/checked_2286959/vendor_c2.json
 
 > The built-in routine missed the tolerance every time. Our procedure passed all six.
 
-## 1:31 · Independent model comparison
+## 1:31 · Earlier model comparison
 
 [All 72 Harbor attempts](model_attempts.csv) include the original 60 and a separate 12-attempt retest. A dash denotes a missing file, scored zero. Each number is the number of checks passed out of six. The final procedures came from separate development work. See the [protocol and failures](harbor_comparison.md) and [per-task logs](per_task_development_logs.md).
 
 > We had four models attempt five problems, three times each. Each model had to write code from scratch. Out of sixty attempts, thirty eight passed all six tests.
 
-## 1:42 · Particle localization
+## 1:42 · Earlier localization study
 
 The [powder study](../results/mixture_study/alignment/) compared the original and revised locator. The marked zinc oxide rod comes from the development image. The adjacent table reports separate tests on two additional mixtures. On 8 nm carbon, passes rose from 4 to 10 out of 12. On 40 nm carbon both versions passed 2 of 12.
 
 > The factory loop developed or improved four of five procedures. We implemented the particle locator separately, after six failed repairs.
 
-## 1:52 · Local replay
+## 1:52 · December 17 grader
 
-The five procedures passed all 30 checks in the [timed study](../results/mixture_study/alignment/revised/upstream_val6.json) and the [first clean replay](../results/mixture_study/alignment/clean/upstream_val6.json). These six starts were reused during development. The score fell from 0.97476 to 0.94974 as execution time increased. The organizers choose their own test cases.
+The organizers removed backlash and move-scale error for localization and counting. On the [updated grader](../REWARD_CARD.md), all five procedures passed the same six reused validation starts in the [first run](../results/checked_e87da64/upstream_val6.json) and [clean installation](../results/checked_e87da64/clean/upstream_val6.json). The local scores were 0.96929 and 0.97273. Mean execution times were 47.65 and 42.27 seconds per start. The jury chooses its own starts. The microscope footage, aperture comparison, Harbor attempts and powder study retain their earlier conditions.
 
-> All 30 checks passed in both runs. No physical microscope tests were performed.
+> The organizers updated the grader. All 30 checks passed in both runs.

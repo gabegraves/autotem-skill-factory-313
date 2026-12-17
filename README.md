@@ -8,25 +8,25 @@ The built-in alignment routine reported “Good” on six starts of a simulated 
 
 AutoTEM writes a Python file, tests it on the EDMORE digital twin, and returns measurements from the failed run to the writer. **The repair loop produced or improved working procedures for four tasks.** It failed to locate particles in six attempts. We built that procedure separately. All five run through AutoScript without a language model, network requests or access to simulator truth.
 
-## December 17 grader update
+## Five procedures on the December 17 grader
 
-The organizers made stage moves exact for particle localization and counting. We reran all five procedures unchanged on the updated grader and twin. They passed [30 of 30](results/checked_e87da64/upstream_val6.json) local checks on six reused starts at **0.96929**. A separate run on the first three starts passed [15 of 15](results/checked_e87da64/upstream_val3.json) at **0.97191**. [Scoring rules, per-task results and run files](REWARD_CARD.md) · [Failed attempts and controls](PITFALLS.md)
+The [organizers’ grader](https://github.com/christophys/MLM3_Challenges/blob/e87da644bd550933a3cc0ddb9ec11f6263c3587f/mlm3/skills.py) now makes stage moves exact during particle localization and counting. We ran the same five Python files twice on the same six starting states in the Chrome simulator. **All 30 checks passed in each run.** We reused these starts during development. The jury selects its own three.
 
-## Results in the paper and film
-
-These measurements used grader `2286959` with EDMORE `aaf8d5f`, before the stage change.
-
-We tested the files in [skills/](skills/) with the [organizers' evaluator](https://github.com/christophys/MLM3_Challenges/blob/22869598d4662abd09d95ef509d1f6e68bbcf054/mlm3/skills.py) on one Chrome twin. The [three-start run](results/mixture_study/alignment/revised/upstream_val3.json) passed **15 of 15** and scored **0.97540**. The [six-start run](results/mixture_study/alignment/revised/upstream_val6.json) passed **30 of 30** and scored **0.97476**. These are local measurements on starts we reused during development. The first three also appear in the longer run. The jury chooses its own three.
-
-| Procedure | What it measures | Passed | Mean time | Score |
+| Procedure | What it measures | Passed per run | First run | Clean install |
 |---|---|---:|---:|---:|
-| [Autofocus](skills/tem_autofocus.py) | Fit contrast rings from two images and adjust objective focus | 6/6 | 2.13 s | 0.99294 |
-| [Eucentric height](skills/eucentric_height.py) | Measure displacement at opposite tilts and move the stage vertically | 6/6 | 6.52 s | 0.97874 |
-| [C2 aperture](skills/center_c2_aperture.py) | Separate tilt from image shift, then measure the opening and move it | 6/6 | 5.48 s | 0.98205 |
-| [Particle localization](skills/find_particles.py) | Register survey images and filter particles by size and shape | 6/6 | 12.82 s | 0.95903 |
-| [Raster counting](skills/raster_count.py) | Merge repeated detections and count centers inside the requested box | 6/6 | 12.17 s | 0.96103 |
+| [Autofocus](skills/tem_autofocus.py) | Fit contrast rings from two images and adjust objective focus | 6/6 | 6.75 s | 2.63 s |
+| [Eucentric height](skills/eucentric_height.py) | Measure displacement at opposite tilts and move the stage vertically | 6/6 | 8.97 s | 8.17 s |
+| [C2 aperture](skills/center_c2_aperture.py) | Separate tilt from image shift, then measure the opening and move it | 6/6 | 6.58 s | 7.00 s |
+| [Particle localization](skills/find_particles.py) | Register survey images and filter particles by size and shape | 6/6 | 13.45 s | 13.20 s |
+| [Raster counting](skills/raster_count.py) | Merge repeated detections and count centers inside the requested box | 6/6 | 11.90 s | 11.27 s |
+| **Mean time per start** | | **30/30** | **47.65 s** | **42.27 s** |
+| **Score** | | | [**0.96929**](results/checked_e87da64/upstream_val6.json) | [**0.97273**](results/checked_e87da64/clean/upstream_val6.json) |
 
-The grader divides each task’s pass fraction by one plus its mean execution time in seconds divided by 300, then averages the five scores. The times in the table sum to **39.12 seconds per start**. After a clean installation, identical procedure files again passed [15 of 15](results/mixture_study/alignment/clean/upstream_val3.json) and [30 of 30](results/mixture_study/alignment/clean/upstream_val6.json). Their scores fell to **0.94075** and **0.94974**. The longer run averaged **80.40 seconds per start**. The [timing comparison](results/mixture_study/alignment/#benchmark-and-development-cost) shows how the machine affects the score. We have only measured elapsed time on the simulator. We have not run these procedures on a physical microscope.
+The grader divides each task’s pass fraction by one plus its mean execution time in seconds divided by 300, then averages the five scores. The difference between these runs comes from elapsed time. Machine load varied. We have only measured simulator performance.
+
+The first three starts also passed [15 of 15 at 0.97191](results/checked_e87da64/upstream_val3.json) and [15 of 15 at 0.96512 after installation](results/checked_e87da64/clean/upstream_val3.json). They overlap with the six-start runs. [Scoring rules](REWARD_CARD.md) · [Failed attempts and controls](PITFALLS.md)
+
+The [original comparison](results/mixture_study/alignment/) used grader `2286959` and EDMORE `aaf8d5f`. The paired aperture experiment, transfer study and Harbor comparison below retain their original conditions. We did not repeat them on the December 17 grader.
 
 ## Two experiments that changed the procedures
 

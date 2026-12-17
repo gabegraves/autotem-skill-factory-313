@@ -43,4 +43,4 @@ We kept earlier measurements and the original test plan in the development repos
 
 ### December 17 grader update
 
-The paper, film and transfer study used grader `2286959` and EDMORE `aaf8d5f` for the submitted procedures. The separate [December 17 replay](REWARD_CARD.md) uses `e87da64` and `4d8f5d6`. It changes the simulated stage motion for the two particle tasks. The five Python procedures, the article and the film are unchanged. GPT-6.3 Astra prepared the replay notes and release documentation. The independent reviews covered an earlier revision.
+The paper and film now report both [six-start runs](REWARD_CARD.md) with grader `e87da64` and EDMORE `4d8f5d6`. The December 17 change made stage moves exact for particle localization and counting. The five procedures are unchanged. The aperture footage, matched control measurements, powder study and model comparison retain their original conditions. We used the same local writing and narration process for the update. The independent reviews covered an earlier revision. We verified this revision locally.

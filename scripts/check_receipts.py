@@ -94,7 +94,7 @@ def verify_local(folder, version, *, timed_only=False, exact_stage=False):
             name,
         )
         runs = [r for t in report["tasks"].values() for r in t["runs"]]
-        print(version, versions["grader"][:7], name, f"{sum(r['ok'] for r in runs)}/{len(runs)}", f"{score:.5f}")
+        print(version, versions["grader"][:7], folder.name, name, f"{sum(r['ok'] for r in runs)}/{len(runs)}", f"{score:.5f}")
     for record in (folder / "capture").glob("*/record.json"):
         d = read(record)
         check(d["source_sha256"] == hashes[d["task"]] and d["passed"], f"Capture {record.parent.name}")
@@ -353,6 +353,9 @@ def selection_failures(folder, mixtures, panels):
 if __name__ == "__main__":
     verify_local(
         REPO_ROOT / "results/checked_e87da64", "aligned", timed_only=True, exact_stage=True
+    )
+    verify_local(
+        REPO_ROOT / "results/checked_e87da64/clean", "aligned", timed_only=True, exact_stage=True
     )
     verify_local(DATA, "baseline")
     verify_local(STUDY / "current", "previous")

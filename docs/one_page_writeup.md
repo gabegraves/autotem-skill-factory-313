@@ -14,7 +14,7 @@ AutoTEM is our software package for developing reusable Python procedures on a s
 
 GPT-6.3 Astra generates the code. We check for forbidden functions and run it on the EDMORE [1, 2] microscope simulator. Errors are sent back to the language model for correction. Each valid draft was first tested on two states, and when successful, it was then tested on four additional states (six in total). GPT-6 Luna also contributed to the revision of the autofocus software. The final scripts in Python do not invoke any language models. They exclusively interface with AutoScript commands and camera images. They do not access network resources nor consult the simulator's internals during execution. The loop for drafting and main repair used 44 model requests plus one reused report. Two additional requests timed out. Later cost records are incomplete.
 
-## Results
+## Development results
 
 Chloe's diagnostic experiment on the earlier simulator set a fixed aperture and shifted the beam by 20 µm. The separation between the two centroid locations for the two intensities dropped from 26.61 to 0.39 pixels. We repeated this experiment, and found that both shifted frames were as dark as the beam-off control. To distinguish tilt from image shift, beam position was measured for two camera lengths, 235 mm and 1150 mm. We calibrate the correction with a known aperture movement. The built-in alignment procedure lowered the normalized aperture error to 0.021–0.050 in 6 matched development runs, while AutoTEM lowered it to 0.00017–0.00065 within a 0.01 tolerance.
 
@@ -37,11 +37,13 @@ The factory loop developed or improved four of five procedures. Particle localiz
 
 ## Discussion
 
-We ran the modified locator on two additional powder mixtures. The original locator passed 6 out of 24, and the modified locator passed 12 out of 24. The extra 6 successes were all on 8 nm carbon. Both original and modified versions passed 2 out of 12 on 40 nm carbon. We tested this system against a local reference grader for five procedures on six starts, with each start reused for development. All 30 checks passed in both runs. The average time per start increased from 39.1 to 80.4 seconds, reducing the score from 0.97476 to 0.94974. No physical microscope tests were conducted.
+We ran the modified locator on two additional powder mixtures. The original locator passed 6 out of 24, and the modified locator passed 12 out of 24. The extra 6 successes were all on 8 nm carbon. Both original and modified versions passed 2 out of 12 on 40 nm carbon.
+
+**Local validation.** The Dec 17 grader update removed backlash and move-scale error for the particle localization and counting tasks only. We ran the same 5 procedures on the same 6 starting states that we used for development. All 30 checks passed in both runs. The first run took 47.65 seconds per start (score 0.96929) and a clean install took 42.27 seconds per start (score 0.97273). No physical microscope tests were conducted.
 
 The code, prompts, and logs are linked in the project README. The prose and synthetic narration are AI-generated.
 
 ## References
 
-1. C. Koch, M. Kumar and M. Zhao. [AI skill factory for autonomous microscopy](https://github.com/christophys/MLM3_Challenges/tree/22869598d4662abd09d95ef509d1f6e68bbcf054/skill_factory) (2026).
-2. [EDMORE, TEM digital twin](https://github.com/ben-mengz/EDMORE/tree/aaf8d5f9cf0cb6f18fd68546ea89dbd1fcdcf0ae) (2026).
+1. C. Koch, M. Kumar and M. Zhao. [AI skill factory for autonomous microscopy](https://github.com/christophys/MLM3_Challenges/tree/e87da644bd550933a3cc0ddb9ec11f6263c3587f/skill_factory) (2026).
+2. [EDMORE, TEM digital twin](https://github.com/ben-mengz/EDMORE/tree/4d8f5d606af7915a44ecdff2b3c5c902c5bc9d9b) (2026).
