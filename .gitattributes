@@ -1,0 +1,6 @@
+# Development records that are not part of the reproducible release.
+/protocol/splits.json export-ignore
+/protocol/splits.sha256 export-ignore
+/docs/preregistration.md export-ignore
+/HANDOFF_WP5.md export-ignore
+/results/diagnostics/C2_HANDOFF.md export-ignore

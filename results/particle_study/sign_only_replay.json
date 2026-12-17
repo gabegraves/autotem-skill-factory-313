@@ -1,0 +1,376 @@
+{
+  "source_sha256": "246ae10276132301b0e783c4d1c219620e58ea100e39302c8066eb5ae12098dc",
+  "engine": "chrome",
+  "batches": [
+    {
+      "mode": "parallel-targeted-transfer",
+      "sample": "Ag_nanoprisms",
+      "wall_seconds": 27.908,
+      "runs": [
+        {
+          "seed": 55,
+          "params": {
+            "size_nm": [
+              20,
+              60
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 20.699,
+          "check_details": {
+            "specimen": "Ag_nanoprisms",
+            "true": 7,
+            "found": 1,
+            "matched": 1,
+            "precision": 1.0,
+            "recall": 0.1429,
+            "f1": 0.25
+          }
+        },
+        {
+          "seed": 57,
+          "params": {
+            "size_nm": [
+              20,
+              60
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 20.609,
+          "check_details": {
+            "specimen": "Ag_nanoprisms",
+            "true": 7,
+            "found": 2,
+            "matched": 2,
+            "precision": 1.0,
+            "recall": 0.2857,
+            "f1": 0.4444
+          }
+        },
+        {
+          "seed": 68,
+          "params": {
+            "size_nm": [
+              20,
+              60
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 20.012,
+          "check_details": {
+            "specimen": "Ag_nanoprisms",
+            "true": 7,
+            "found": 5,
+            "matched": 5,
+            "precision": 1.0,
+            "recall": 0.7143,
+            "f1": 0.8333
+          }
+        }
+      ]
+    },
+    {
+      "mode": "parallel-targeted-transfer",
+      "sample": "FeOx_core_shell",
+      "wall_seconds": 19.298,
+      "runs": [
+        {
+          "seed": 55,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 12.43,
+          "check_details": {
+            "specimen": "FeOx_core_shell",
+            "true": 770,
+            "found": 681,
+            "matched": 679,
+            "precision": 0.9971,
+            "recall": 0.8818,
+            "f1": 0.9359
+          }
+        },
+        {
+          "seed": 57,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 11.947,
+          "check_details": {
+            "specimen": "FeOx_core_shell",
+            "true": 801,
+            "found": 714,
+            "matched": 714,
+            "precision": 1.0,
+            "recall": 0.8914,
+            "f1": 0.9426
+          }
+        },
+        {
+          "seed": 68,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 11.868,
+          "check_details": {
+            "specimen": "FeOx_core_shell",
+            "true": 775,
+            "found": 688,
+            "matched": 688,
+            "precision": 1.0,
+            "recall": 0.8877,
+            "f1": 0.9405
+          }
+        }
+      ]
+    },
+    {
+      "mode": "parallel-targeted-transfer",
+      "sample": "MgO_small_cubes",
+      "wall_seconds": 28.247,
+      "runs": [
+        {
+          "seed": 55,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 21.631,
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 195,
+            "found": 36,
+            "matched": 36,
+            "precision": 1.0,
+            "recall": 0.1846,
+            "f1": 0.3117
+          }
+        },
+        {
+          "seed": 57,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 20.433,
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 196,
+            "found": 45,
+            "matched": 45,
+            "precision": 1.0,
+            "recall": 0.2296,
+            "f1": 0.3734
+          }
+        },
+        {
+          "seed": 68,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 20.074,
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 182,
+            "found": 23,
+            "matched": 22,
+            "precision": 0.9565,
+            "recall": 0.1209,
+            "f1": 0.2146
+          }
+        }
+      ]
+    },
+    {
+      "mode": "parallel-isolated",
+      "sample": "MgO_Au_ZnO_powder",
+      "wall_seconds": 39.324,
+      "runs": [
+        {
+          "seed": 1,
+          "params": {
+            "size_nm": [
+              10.0,
+              30.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": true,
+          "seconds": 11.909,
+          "check_details": {
+            "true": 212,
+            "found": 182,
+            "matched": 138,
+            "f1": 0.7005076142131978
+          }
+        },
+        {
+          "seed": 2,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 12.214,
+          "check_details": {
+            "true": 437,
+            "found": 380,
+            "matched": 369,
+            "f1": 0.9033047735618115
+          }
+        },
+        {
+          "seed": 4,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 11.732,
+          "check_details": {
+            "true": 150,
+            "found": 148,
+            "matched": 109,
+            "f1": 0.7315436241610739
+          }
+        },
+        {
+          "seed": 12,
+          "params": {
+            "size_nm": [
+              10.0,
+              30.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 12.397,
+          "check_details": {
+            "true": 279,
+            "found": 242,
+            "matched": 207,
+            "f1": 0.7946257197696736
+          }
+        },
+        {
+          "seed": 20,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": true,
+          "seconds": 12.085,
+          "check_details": {
+            "true": 38,
+            "found": 32,
+            "matched": 27,
+            "f1": 0.7714285714285714
+          }
+        },
+        {
+          "seed": 26,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": true,
+          "seconds": 12.251,
+          "check_details": {
+            "true": 327,
+            "found": 242,
+            "matched": 234,
+            "f1": 0.8224956063268893
+          }
+        }
+      ]
+    }
+  ]
+}

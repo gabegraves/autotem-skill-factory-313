@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-17T13:05:12.936681+00:00",
+  "candidate_commit": "8f8c0a6fead74a09e94f31c72fa3adc6d3844305",
+  "sha256": {
+    "skills/find_particles.py": "80100c7b2417ccf76aeaf5e2cbd0655f7f261a7faebc1024f0b5d7c521797419",
+    "results/mixture_study/previous/find_particles.py": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+    "results/mixture_study/recipes.json": "af02a7175ecce21f2031fdd008879005bc376d36e6805d05175c61e9b8d138b4",
+    "results/mixture_study/plan.md": "143850efdddfaab30c1651ffd0bfffc509bdfd7651c8cc675afe415505295b5c",
+    "scripts/mixture_study.py": "9dcec22b441f8e76875642f7c620d51581864e7cc7fe25f7b627d3db1c07396a"
+  },
+  "canonical_json_sha256": {
+    "7": "91a9493f97d28b09100b4fc23fbd5f37d901a998d1e23674d3623acbf12fedd5",
+    "37": "16a135621989465ad20aa56a8a8805303f0591af97e715c11289356bb998e3a5",
+    "81": "6130223182c1a68a0684f7596e2f2516c4f4b4a82d3a6fffc4cb8457eac586c5"
+  }
+}

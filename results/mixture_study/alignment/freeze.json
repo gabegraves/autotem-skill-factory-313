@@ -1,0 +1,19 @@
+{
+  "time_utc": "2026-12-17T13:57:33.941671+00:00",
+  "candidate_commit": "a71d30b20193797a452b111097e05ec6de04b8c7",
+  "sha256": {
+    "skills/find_particles.py": "a7d21744dc017faf65c12f3b2691b327ca2b4dfb5124069f94153a27863a3e2e",
+    "results/mixture_study/previous/find_particles.py": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+    "results/mixture_study/alignment/recipes.json": "c6b543a8f0f1f746597ba5f0e34302d4a82941822d2e594d2e06be9f2c40a8f0",
+    "results/mixture_study/alignment/plan.md": "59b14696b92a916c28e7223f8046fcf990da5f5c69742fa74c49c498df62c46e",
+    "scripts/mixture_study.py": "89b457a55c748adb6b0cd34706d0bbba77032eafcf65591e939ffcf55c96228b",
+    "scripts/particle_study.py": "585a0e46d5e87c186061da16d1a93d0914f33459ed5afb7de8042ed2d9cab247",
+    "scripts/replay_organizer.py": "1feffab56da7bba239d8d112a4ed669b55bcdb42f2351791614d1a9ff9de6165",
+    "autotem/transfer_study.py": "5d3f380aeaee8fb22b054fbe1fb9cb88f67315ae37516547076c3225b36de4c4"
+  },
+  "canonical_json_sha256": {
+    "7": "91a9493f97d28b09100b4fc23fbd5f37d901a998d1e23674d3623acbf12fedd5",
+    "11": "b60796d51add2ef3539ec79acb9257bbc6013d794cf688c7a361cd2f2d6663ac",
+    "64": "68a19467c5d541f341df6e1b0a80c6d3179209f6ee341ff773d302552f065188"
+  }
+}

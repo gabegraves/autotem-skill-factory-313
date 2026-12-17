@@ -1,0 +1,917 @@
+{
+  "experiment": "development, layout 7, camera geometry held fixed",
+  "calibration": "Recomputed all original detections and positions on the six captures. All matched the original output exactly.",
+  "thickness_then_start": {
+    "8_51": {
+      "previous": {
+        "true": 233,
+        "found": 175,
+        "matched": 172,
+        "precision": 0.9829,
+        "recall": 0.7382,
+        "f1": 0.8431372549019608,
+        "pass": true,
+        "false": 3
+      },
+      "substitute_reference_size_shape": {
+        "true": 233,
+        "found": 210,
+        "matched": 205,
+        "precision": 0.9762,
+        "recall": 0.8798,
+        "f1": 0.9255079006772009,
+        "pass": true,
+        "false": 5
+      },
+      "add_missing_centers": {
+        "true": 233,
+        "found": 202,
+        "matched": 199,
+        "precision": 0.9851,
+        "recall": 0.8541,
+        "f1": 0.9149425287356322,
+        "pass": true,
+        "false": 3
+      },
+      "no_rim_test": {
+        "true": 233,
+        "found": 187,
+        "matched": 179,
+        "precision": 0.9572,
+        "recall": 0.7682,
+        "f1": 0.8523809523809524,
+        "pass": true,
+        "false": 8
+      },
+      "no_moat": {
+        "true": 233,
+        "found": 175,
+        "matched": 172,
+        "precision": 0.9829,
+        "recall": 0.7382,
+        "f1": 0.8431372549019608,
+        "pass": true,
+        "false": 3
+      },
+      "no_aspect_cap": {
+        "true": 233,
+        "found": 175,
+        "matched": 172,
+        "precision": 0.9829,
+        "recall": 0.7382,
+        "f1": 0.8431372549019608,
+        "pass": true,
+        "false": 3
+      },
+      "no_query_size": {
+        "true": 233,
+        "found": 220,
+        "matched": 184,
+        "precision": 0.8364,
+        "recall": 0.7897,
+        "f1": 0.8123620309050773,
+        "pass": true,
+        "false": 36
+      },
+      "no_query_aspect": {
+        "true": 233,
+        "found": 203,
+        "matched": 189,
+        "precision": 0.931,
+        "recall": 0.8112,
+        "f1": 0.8669724770642202,
+        "pass": true,
+        "false": 14
+      },
+      "wider_all_queries": {
+        "true": 233,
+        "found": 226,
+        "matched": 196,
+        "precision": 0.8673,
+        "recall": 0.8412,
+        "f1": 0.8540305010893247,
+        "pass": true,
+        "false": 30
+      },
+      "wider_compact": {
+        "true": 233,
+        "found": 226,
+        "matched": 196,
+        "precision": 0.8673,
+        "recall": 0.8412,
+        "f1": 0.8540305010893247,
+        "pass": true,
+        "false": 30
+      },
+      "fitted": {
+        "true": 233,
+        "found": 196,
+        "matched": 189,
+        "precision": 0.9643,
+        "recall": 0.8112,
+        "f1": 0.8811188811188811,
+        "pass": true,
+        "false": 7
+      }
+    },
+    "8_53": {
+      "previous": {
+        "true": 5,
+        "found": 6,
+        "matched": 3,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5454545454545454,
+        "pass": false,
+        "false": 3
+      },
+      "substitute_reference_size_shape": {
+        "true": 5,
+        "found": 8,
+        "matched": 4,
+        "precision": 0.5,
+        "recall": 0.8,
+        "f1": 0.6153846153846154,
+        "pass": true,
+        "false": 4
+      },
+      "add_missing_centers": {
+        "true": 5,
+        "found": 7,
+        "matched": 4,
+        "precision": 0.5714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666,
+        "pass": true,
+        "false": 3
+      },
+      "no_rim_test": {
+        "true": 5,
+        "found": 6,
+        "matched": 3,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5454545454545454,
+        "pass": false,
+        "false": 3
+      },
+      "no_moat": {
+        "true": 5,
+        "found": 6,
+        "matched": 3,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5454545454545454,
+        "pass": false,
+        "false": 3
+      },
+      "no_aspect_cap": {
+        "true": 5,
+        "found": 7,
+        "matched": 3,
+        "precision": 0.4286,
+        "recall": 0.6,
+        "f1": 0.5,
+        "pass": false,
+        "false": 4
+      },
+      "no_query_size": {
+        "true": 5,
+        "found": 10,
+        "matched": 3,
+        "precision": 0.3,
+        "recall": 0.6,
+        "f1": 0.4,
+        "pass": false,
+        "false": 7
+      },
+      "no_query_aspect": {
+        "true": 5,
+        "found": 43,
+        "matched": 4,
+        "precision": 0.093,
+        "recall": 0.8,
+        "f1": 0.16666666666666666,
+        "pass": false,
+        "false": 39
+      },
+      "wider_all_queries": {
+        "true": 5,
+        "found": 9,
+        "matched": 3,
+        "precision": 0.3333,
+        "recall": 0.6,
+        "f1": 0.42857142857142855,
+        "pass": false,
+        "false": 6
+      },
+      "wider_compact": {
+        "true": 5,
+        "found": 6,
+        "matched": 3,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5454545454545454,
+        "pass": false,
+        "false": 3
+      },
+      "fitted": {
+        "true": 5,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "pass": true,
+        "false": 0
+      }
+    },
+    "8_54": {
+      "previous": {
+        "true": 9,
+        "found": 7,
+        "matched": 4,
+        "precision": 0.5714,
+        "recall": 0.4444,
+        "f1": 0.5,
+        "pass": false,
+        "false": 3
+      },
+      "substitute_reference_size_shape": {
+        "true": 9,
+        "found": 11,
+        "matched": 8,
+        "precision": 0.7273,
+        "recall": 0.8889,
+        "f1": 0.8,
+        "pass": true,
+        "false": 3
+      },
+      "add_missing_centers": {
+        "true": 9,
+        "found": 8,
+        "matched": 5,
+        "precision": 0.625,
+        "recall": 0.5556,
+        "f1": 0.5882352941176471,
+        "pass": false,
+        "false": 3
+      },
+      "no_rim_test": {
+        "true": 9,
+        "found": 7,
+        "matched": 4,
+        "precision": 0.5714,
+        "recall": 0.4444,
+        "f1": 0.5,
+        "pass": false,
+        "false": 3
+      },
+      "no_moat": {
+        "true": 9,
+        "found": 7,
+        "matched": 4,
+        "precision": 0.5714,
+        "recall": 0.4444,
+        "f1": 0.5,
+        "pass": false,
+        "false": 3
+      },
+      "no_aspect_cap": {
+        "true": 9,
+        "found": 15,
+        "matched": 6,
+        "precision": 0.4,
+        "recall": 0.6667,
+        "f1": 0.5,
+        "pass": false,
+        "false": 9
+      },
+      "no_query_size": {
+        "true": 9,
+        "found": 52,
+        "matched": 6,
+        "precision": 0.1154,
+        "recall": 0.6667,
+        "f1": 0.19672131147540983,
+        "pass": false,
+        "false": 46
+      },
+      "no_query_aspect": {
+        "true": 9,
+        "found": 194,
+        "matched": 5,
+        "precision": 0.0258,
+        "recall": 0.5556,
+        "f1": 0.04926108374384237,
+        "pass": false,
+        "false": 189
+      },
+      "wider_all_queries": {
+        "true": 9,
+        "found": 24,
+        "matched": 4,
+        "precision": 0.1667,
+        "recall": 0.4444,
+        "f1": 0.24242424242424243,
+        "pass": false,
+        "false": 20
+      },
+      "wider_compact": {
+        "true": 9,
+        "found": 7,
+        "matched": 4,
+        "precision": 0.5714,
+        "recall": 0.4444,
+        "f1": 0.5,
+        "pass": false,
+        "false": 3
+      },
+      "fitted": {
+        "true": 9,
+        "found": 9,
+        "matched": 8,
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8888888888888888,
+        "pass": true,
+        "false": 1
+      }
+    },
+    "40_51": {
+      "previous": {
+        "true": 233,
+        "found": 99,
+        "matched": 95,
+        "precision": 0.9596,
+        "recall": 0.4077,
+        "f1": 0.572289156626506,
+        "pass": false,
+        "false": 4
+      },
+      "substitute_reference_size_shape": {
+        "true": 233,
+        "found": 196,
+        "matched": 175,
+        "precision": 0.8929,
+        "recall": 0.7511,
+        "f1": 0.8158508158508159,
+        "pass": true,
+        "false": 21
+      },
+      "add_missing_centers": {
+        "true": 233,
+        "found": 157,
+        "matched": 153,
+        "precision": 0.9745,
+        "recall": 0.6567,
+        "f1": 0.7846153846153846,
+        "pass": true,
+        "false": 4
+      },
+      "no_rim_test": {
+        "true": 233,
+        "found": 110,
+        "matched": 101,
+        "precision": 0.9182,
+        "recall": 0.4335,
+        "f1": 0.5889212827988338,
+        "pass": false,
+        "false": 9
+      },
+      "no_moat": {
+        "true": 233,
+        "found": 99,
+        "matched": 95,
+        "precision": 0.9596,
+        "recall": 0.4077,
+        "f1": 0.572289156626506,
+        "pass": false,
+        "false": 4
+      },
+      "no_aspect_cap": {
+        "true": 233,
+        "found": 98,
+        "matched": 94,
+        "precision": 0.9592,
+        "recall": 0.4034,
+        "f1": 0.56797583081571,
+        "pass": false,
+        "false": 4
+      },
+      "no_query_size": {
+        "true": 233,
+        "found": 154,
+        "matched": 123,
+        "precision": 0.7987,
+        "recall": 0.5279,
+        "f1": 0.6356589147286822,
+        "pass": true,
+        "false": 31
+      },
+      "no_query_aspect": {
+        "true": 233,
+        "found": 126,
+        "matched": 119,
+        "precision": 0.9444,
+        "recall": 0.5107,
+        "f1": 0.6629526462395543,
+        "pass": true,
+        "false": 7
+      },
+      "wider_all_queries": {
+        "true": 233,
+        "found": 169,
+        "matched": 153,
+        "precision": 0.9053,
+        "recall": 0.6567,
+        "f1": 0.7611940298507462,
+        "pass": true,
+        "false": 16
+      },
+      "wider_compact": {
+        "true": 233,
+        "found": 169,
+        "matched": 153,
+        "precision": 0.9053,
+        "recall": 0.6567,
+        "f1": 0.7611940298507462,
+        "pass": true,
+        "false": 16
+      },
+      "fitted": {
+        "true": 233,
+        "found": 141,
+        "matched": 135,
+        "precision": 0.9574,
+        "recall": 0.5794,
+        "f1": 0.7219251336898396,
+        "pass": true,
+        "false": 6
+      }
+    },
+    "40_53": {
+      "previous": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 0
+      },
+      "substitute_reference_size_shape": {
+        "true": 5,
+        "found": 1,
+        "matched": 1,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "pass": false,
+        "false": 0
+      },
+      "add_missing_centers": {
+        "true": 5,
+        "found": 4,
+        "matched": 4,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "pass": true,
+        "false": 0
+      },
+      "no_rim_test": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 0
+      },
+      "no_moat": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 0
+      },
+      "no_aspect_cap": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 0
+      },
+      "no_query_size": {
+        "true": 5,
+        "found": 3,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 3
+      },
+      "no_query_aspect": {
+        "true": 5,
+        "found": 26,
+        "matched": 1,
+        "precision": 0.0385,
+        "recall": 0.2,
+        "f1": 0.06451612903225806,
+        "pass": false,
+        "false": 25
+      },
+      "wider_all_queries": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 0
+      },
+      "wider_compact": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pass": false,
+        "false": 0
+      },
+      "fitted": {
+        "true": 5,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "pass": true,
+        "false": 0
+      }
+    },
+    "40_54": {
+      "previous": {
+        "true": 9,
+        "found": 4,
+        "matched": 3,
+        "precision": 0.75,
+        "recall": 0.3333,
+        "f1": 0.46153846153846156,
+        "pass": false,
+        "false": 1
+      },
+      "substitute_reference_size_shape": {
+        "true": 9,
+        "found": 5,
+        "matched": 4,
+        "precision": 0.8,
+        "recall": 0.4444,
+        "f1": 0.5714285714285714,
+        "pass": false,
+        "false": 1
+      },
+      "add_missing_centers": {
+        "true": 9,
+        "found": 9,
+        "matched": 8,
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8888888888888888,
+        "pass": true,
+        "false": 1
+      },
+      "no_rim_test": {
+        "true": 9,
+        "found": 4,
+        "matched": 3,
+        "precision": 0.75,
+        "recall": 0.3333,
+        "f1": 0.46153846153846156,
+        "pass": false,
+        "false": 1
+      },
+      "no_moat": {
+        "true": 9,
+        "found": 4,
+        "matched": 3,
+        "precision": 0.75,
+        "recall": 0.3333,
+        "f1": 0.46153846153846156,
+        "pass": false,
+        "false": 1
+      },
+      "no_aspect_cap": {
+        "true": 9,
+        "found": 16,
+        "matched": 4,
+        "precision": 0.25,
+        "recall": 0.4444,
+        "f1": 0.32,
+        "pass": false,
+        "false": 12
+      },
+      "no_query_size": {
+        "true": 9,
+        "found": 6,
+        "matched": 3,
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "pass": false,
+        "false": 3
+      },
+      "no_query_aspect": {
+        "true": 9,
+        "found": 123,
+        "matched": 4,
+        "precision": 0.0325,
+        "recall": 0.4444,
+        "f1": 0.06060606060606061,
+        "pass": false,
+        "false": 119
+      },
+      "wider_all_queries": {
+        "true": 9,
+        "found": 5,
+        "matched": 3,
+        "precision": 0.6,
+        "recall": 0.3333,
+        "f1": 0.42857142857142855,
+        "pass": false,
+        "false": 2
+      },
+      "wider_compact": {
+        "true": 9,
+        "found": 4,
+        "matched": 3,
+        "precision": 0.75,
+        "recall": 0.3333,
+        "f1": 0.46153846153846156,
+        "pass": false,
+        "false": 1
+      },
+      "fitted": {
+        "true": 9,
+        "found": 7,
+        "matched": 7,
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1": 0.875,
+        "pass": true,
+        "false": 0
+      }
+    }
+  },
+  "cold_pilot": [
+    {
+      "film_nm": 8,
+      "start": 51,
+      "version": "previous",
+      "check": {
+        "true": 233,
+        "found": 175,
+        "matched": 172,
+        "precision": 0.9829,
+        "recall": 0.7382,
+        "f1": 0.8431
+      },
+      "skill_seconds": 25.289,
+      "trial_seconds": 32.05
+    },
+    {
+      "film_nm": 8,
+      "start": 51,
+      "version": "revised",
+      "check": {
+        "true": 233,
+        "found": 192,
+        "matched": 186,
+        "precision": 0.9688,
+        "recall": 0.7983,
+        "f1": 0.8753
+      },
+      "skill_seconds": 62.973,
+      "trial_seconds": 73.789
+    },
+    {
+      "film_nm": 8,
+      "start": 53,
+      "version": "previous",
+      "check": {
+        "true": 5,
+        "found": 6,
+        "matched": 3,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5455
+      },
+      "skill_seconds": 24.113,
+      "trial_seconds": 30.61
+    },
+    {
+      "film_nm": 8,
+      "start": 53,
+      "version": "revised",
+      "check": {
+        "true": 5,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75
+      },
+      "skill_seconds": 45.348,
+      "trial_seconds": 56.142
+    },
+    {
+      "film_nm": 8,
+      "start": 54,
+      "version": "previous",
+      "check": {
+        "true": 9,
+        "found": 7,
+        "matched": 4,
+        "precision": 0.5714,
+        "recall": 0.4444,
+        "f1": 0.5
+      },
+      "skill_seconds": 24.034,
+      "trial_seconds": 30.55
+    },
+    {
+      "film_nm": 8,
+      "start": 54,
+      "version": "revised",
+      "check": {
+        "true": 9,
+        "found": 9,
+        "matched": 8,
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8889
+      },
+      "skill_seconds": 47.41,
+      "trial_seconds": 58.674
+    },
+    {
+      "film_nm": 40,
+      "start": 51,
+      "version": "previous",
+      "check": {
+        "true": 233,
+        "found": 99,
+        "matched": 95,
+        "precision": 0.9596,
+        "recall": 0.4077,
+        "f1": 0.5723
+      },
+      "skill_seconds": 25.708,
+      "trial_seconds": 32.909
+    },
+    {
+      "film_nm": 40,
+      "start": 51,
+      "version": "revised",
+      "check": {
+        "true": 233,
+        "found": 141,
+        "matched": 135,
+        "precision": 0.9574,
+        "recall": 0.5794,
+        "f1": 0.7219
+      },
+      "skill_seconds": 65.479,
+      "trial_seconds": 77.386
+    },
+    {
+      "film_nm": 40,
+      "start": 53,
+      "version": "previous",
+      "check": {
+        "true": 5,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "skill_seconds": 24.863,
+      "trial_seconds": 31.62
+    },
+    {
+      "film_nm": 40,
+      "start": 53,
+      "version": "revised",
+      "check": {
+        "true": 5,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75
+      },
+      "skill_seconds": 60.254,
+      "trial_seconds": 70.135
+    },
+    {
+      "film_nm": 40,
+      "start": 54,
+      "version": "previous",
+      "check": {
+        "true": 9,
+        "found": 4,
+        "matched": 3,
+        "precision": 0.75,
+        "recall": 0.3333,
+        "f1": 0.4615
+      },
+      "skill_seconds": 25.448,
+      "trial_seconds": 32.17
+    },
+    {
+      "film_nm": 40,
+      "start": 54,
+      "version": "revised",
+      "check": {
+        "true": 9,
+        "found": 7,
+        "matched": 7,
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1": 0.875
+      },
+      "skill_seconds": 59.534,
+      "trial_seconds": 69.174
+    }
+  ],
+  "mean_f1": {
+    "previous": 0.48707,
+    "substitute_reference_size_shape": 0.676918,
+    "add_missing_centers": 0.788706,
+    "no_rim_test": 0.491383,
+    "no_moat": 0.48707,
+    "no_aspect_cap": 0.455186,
+    "no_query_size": 0.407457,
+    "no_query_aspect": 0.311829,
+    "wider_all_queries": 0.452465,
+    "wider_compact": 0.52037,
+    "fitted": 0.811155
+  },
+  "compact_query": {
+    "8_nm": {
+      "matched": 172,
+      "no_candidate": 27,
+      "rejected_aspect": 19,
+      "rejected_size": 13,
+      "other": 2,
+      "recovered_aspect": 9,
+      "recovered_size": 7,
+      "recovered_other": 1
+    },
+    "40_nm": {
+      "matched": 95,
+      "no_candidate": 58,
+      "rejected_aspect": 40,
+      "rejected_size": 36,
+      "other": 4,
+      "recovered_aspect": 22,
+      "recovered_size": 18,
+      "recovered_other": 0
+    }
+  },
+  "focus_probe": {
+    "starts_and_film_nm": [
+      [
+        53,
+        40
+      ],
+      [
+        51,
+        40
+      ],
+      [
+        54,
+        8
+      ]
+    ],
+    "frames_each": 9,
+    "wall_seconds_by_trial": [
+      49.09,
+      49.57,
+      49.57
+    ]
+  }
+}

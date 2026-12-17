@@ -1,0 +1,4475 @@
+{
+  "runner": "2721994",
+  "turn_limit": 25,
+  "agent_seconds": 840,
+  "expected": 60,
+  "covered": true,
+  "outcomes": {
+    "graded": 44,
+    "regraded": 8,
+    "missing_skill": 8
+  },
+  "original_audit": {
+    "trials": 60,
+    "transcripts": 60,
+    "skills": 52,
+    "seeds": 264,
+    "passes": 232,
+    "agent_hits": 0,
+    "skill_hits": 0,
+    "observation_hits": 33,
+    "prompt_hits": 0
+  },
+  "scored_seeds": 312,
+  "passed_seeds": 238,
+  "all_seed_passes": 38,
+  "attempts": [
+    {
+      "job": "tem313b_gpt-6.3-astra_tem_autofocus_r1",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.99299,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "c96808b8c09d49e028118fe9d559b725a803dfc16c516ca721da25055581152f",
+      "model": "gpt-6.3-astra",
+      "repeat": 1,
+      "turns": 7,
+      "prompt_tokens": 65652,
+      "output_tokens": 4729,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 118.336,
+      "action_seconds": 127.174,
+      "trial_seconds": 306.369,
+      "grader_seconds": 32.062,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 1.986,
+          "check_details": {
+            "defocus_nm": 0.7817846022310012
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 2.157,
+          "check_details": {
+            "defocus_nm": -2.128076801839727
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 2.104,
+          "check_details": {
+            "defocus_nm": 1.7974366823677554
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 2.074,
+          "check_details": {
+            "defocus_nm": 1.1551355997442134
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 2.124,
+          "check_details": {
+            "defocus_nm": 0.47349704071830023
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.214,
+          "check_details": {
+            "defocus_nm": 3.601961884170295
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_eucentric_height_r1",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.98457,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "a72c7818863185c6ca08b668420e84b68db56152c34cd44d5631adf17bdb2692",
+      "model": "gpt-6.2-sol",
+      "repeat": 1,
+      "turns": 10,
+      "prompt_tokens": 171507,
+      "output_tokens": 10484,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 223.253,
+      "action_seconds": 246.923,
+      "trial_seconds": 537.405,
+      "grader_seconds": 37.706,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 4.116,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": 0.030697852701601747
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 5.001,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": -0.14818854999689002
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 5.143,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.013130616557564423
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 4.861,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": 0.00427278631130612
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 4.461,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.1568440131366362
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 4.634,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.056825778467382904
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_center_c2_aperture_r1",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.97498,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "53ad95630c3422a7b0f6fa07dd4a36fe9ddbe7e492a18b3bc4f266f77973cce9",
+      "model": "claude-fable-5-2",
+      "repeat": 1,
+      "turns": 7,
+      "prompt_tokens": 84500,
+      "output_tokens": 16898,
+      "images": 1,
+      "transport_retries": 0,
+      "model_seconds": 172.93,
+      "action_seconds": 88.4,
+      "trial_seconds": 332.586,
+      "grader_seconds": 42.26,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 8.3,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.0004913943102369773
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 8.011,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.0008328714313505608
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 8.374,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.00015795772210957888
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 7.601,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 4.8210396882911695e-05
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 7.366,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.0007199864675224019
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 6.516,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.000355630431836725
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_find_particles_r1",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_claude-opus-5-5_find_particles_r1",
+      "sha256": "82e30c0e5989e90c1ff22db26b3f49aadfd61e7699aee4b4908395611c95322c",
+      "model": "claude-opus-5-5",
+      "repeat": 1,
+      "turns": 15,
+      "prompt_tokens": 237711,
+      "output_tokens": 35747,
+      "images": 5,
+      "transport_retries": 0,
+      "model_seconds": 345.516,
+      "action_seconds": 464.649,
+      "trial_seconds": 929.829,
+      "grader_seconds": 89.877,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [],
+      "regrade_seconds": 68.454,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 16.925,
+          "check_details": {
+            "true": 407,
+            "found": 120,
+            "matched": 3,
+            "f1": 0.011385199240986719
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 18.091,
+          "check_details": {
+            "true": 44,
+            "found": 13,
+            "matched": 1,
+            "f1": 0.03508771929824561
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 15.594,
+          "check_details": {
+            "true": 303,
+            "found": 103,
+            "matched": 1,
+            "f1": 0.0049261083743842365
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 15.704,
+          "check_details": {
+            "true": 282,
+            "found": 492,
+            "matched": 2,
+            "f1": 0.005167958656330749
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 15.686,
+          "check_details": {
+            "true": 159,
+            "found": 35,
+            "matched": 1,
+            "f1": 0.010309278350515464
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 16.46,
+          "check_details": {
+            "true": 212,
+            "found": 256,
+            "matched": 4,
+            "f1": 0.017094017094017096
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_eucentric_height_r1",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.98114,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "cc7b8d663b33c3a9c6f8f57634d37ec4a9afb5d4deceee262b78084a4e7083d3",
+      "model": "gpt-6.3-astra",
+      "repeat": 1,
+      "turns": 9,
+      "prompt_tokens": 115361,
+      "output_tokens": 6246,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 149.385,
+      "action_seconds": 175.579,
+      "trial_seconds": 393.465,
+      "grader_seconds": 39.504,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 5.896,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": 0.02081312736101104
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 5.216,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": 0.04990054157238433
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 6.191,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.05201566594304019
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 5.579,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": 0.05527476711867241
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 6.331,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": 0.012544693057906287
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 5.403,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.003587924187350211
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_center_c2_aperture_r1",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.9598,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "969856b7e0b7c56414aea234b2f3a3c071662526f242a905b7338c189639d7b9",
+      "model": "gpt-6.2-sol",
+      "repeat": 1,
+      "turns": 9,
+      "prompt_tokens": 108606,
+      "output_tokens": 6187,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 135.834,
+      "action_seconds": 302.314,
+      "trial_seconds": 518.629,
+      "grader_seconds": 51.709,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 12.007,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.004934893241860884
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 12.241,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.005725359830791147
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.263,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.005646081532649086
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 12.766,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.005827604297564509
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 12.915,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.005603339629769257
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 13.181,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.0053148846140485245
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_find_particles_r1",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_claude-fable-5-2_find_particles_r1",
+      "sha256": "0e8c9cf22c31e6ac293f074aae4d01b4d0179cc40b7dd57dd3819b103795d3fa",
+      "model": "claude-fable-5-2",
+      "repeat": 1,
+      "turns": 9,
+      "prompt_tokens": 149485,
+      "output_tokens": 29891,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 321.196,
+      "action_seconds": 497.875,
+      "trial_seconds": 1091.812,
+      "grader_seconds": 243.624,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [],
+      "regrade_seconds": 146.477,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 52.3,
+          "check_details": {
+            "true": 407,
+            "found": 48,
+            "matched": 41,
+            "f1": 0.18021978021978022
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 50.968,
+          "check_details": {
+            "true": 44,
+            "found": 9,
+            "matched": 5,
+            "f1": 0.18867924528301888
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 49.798,
+          "check_details": {
+            "true": 303,
+            "found": 17,
+            "matched": 17,
+            "f1": 0.10625000000000001
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 62.115,
+          "check_details": {
+            "true": 282,
+            "found": 50,
+            "matched": 14,
+            "f1": 0.08433734939759037
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 61.319,
+          "check_details": {
+            "true": 159,
+            "found": 22,
+            "matched": 14,
+            "f1": 0.15469613259668508
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 61.285,
+          "check_details": {
+            "true": 212,
+            "found": 36,
+            "matched": 8,
+            "f1": 0.06451612903225806
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_raster_count_r1",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.93887,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "fa74908d6c92cceb38b9ac9d4d9ebfaeb4c8dafdcee71be99c9b9aee46e16cba",
+      "model": "claude-opus-5-5",
+      "repeat": 1,
+      "turns": 16,
+      "prompt_tokens": 328227,
+      "output_tokens": 35543,
+      "images": 12,
+      "transport_retries": 0,
+      "model_seconds": 325.462,
+      "action_seconds": 372.227,
+      "trial_seconds": 797.561,
+      "grader_seconds": 69.517,
+      "original_issues": [],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 14,
+          "pattern": "/opt/autotem",
+          "count": 6,
+          "line": 7,
+          "traceback": true
+        }
+      ],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 19.095,
+          "check_details": {
+            "true": 231,
+            "count": 231,
+            "relative_error": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 19.646,
+          "check_details": {
+            "true": 208,
+            "count": 211,
+            "relative_error": 0.014423076923076924
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 18.683,
+          "check_details": {
+            "true": 230,
+            "count": 221,
+            "relative_error": 0.0391304347826087
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 20.099,
+          "check_details": {
+            "true": 229,
+            "count": 250,
+            "relative_error": 0.09170305676855896
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 19.825,
+          "check_details": {
+            "true": 239,
+            "count": 233,
+            "relative_error": 0.02510460251046025
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 19.934,
+          "check_details": {
+            "true": 237,
+            "count": 236,
+            "relative_error": 0.004219409282700422
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_center_c2_aperture_r1",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.98609,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "f4a8d456c7e06a12e8357da562e684c1b2dee11cb2df6b2d7a25580f795b1be6",
+      "model": "gpt-6.3-astra",
+      "repeat": 1,
+      "turns": 10,
+      "prompt_tokens": 164496,
+      "output_tokens": 6510,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 153.707,
+      "action_seconds": 233.857,
+      "trial_seconds": 451.227,
+      "grader_seconds": 34.813,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 4.064,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.0003962253571741317
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 4.288,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 8.678431164356904e-05
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 4.256,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.001462521457517386
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 4.517,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.0014557430928848279
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 4.026,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.000267732731656744
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 4.213,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.00012993564983401502
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_find_particles_r1",
+      "task": "find_particles",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.2-sol",
+      "repeat": 1,
+      "turns": 5,
+      "prompt_tokens": 41349,
+      "output_tokens": 2579,
+      "images": 5,
+      "transport_retries": 0,
+      "model_seconds": 56.975,
+      "action_seconds": 245.971,
+      "trial_seconds": 350.699,
+      "grader_seconds": 18.539,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_raster_count_r1",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.97746,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "f6527701099c82571bad632b7c854e6ee0190d1efda45f92ae9bc0d377639eea",
+      "model": "claude-fable-5-2",
+      "repeat": 1,
+      "turns": 12,
+      "prompt_tokens": 242059,
+      "output_tokens": 33735,
+      "images": 9,
+      "transport_retries": 0,
+      "model_seconds": 359.865,
+      "action_seconds": 341.347,
+      "trial_seconds": 776.302,
+      "grader_seconds": 44.114,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 7.221,
+          "check_details": {
+            "true": 231,
+            "count": 227,
+            "relative_error": 0.017316017316017316
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 7.206,
+          "check_details": {
+            "true": 208,
+            "count": 189,
+            "relative_error": 0.09134615384615384
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 6.869,
+          "check_details": {
+            "true": 230,
+            "count": 206,
+            "relative_error": 0.10434782608695652
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 6.769,
+          "check_details": {
+            "true": 229,
+            "count": 223,
+            "relative_error": 0.026200873362445413
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 6.647,
+          "check_details": {
+            "true": 239,
+            "count": 212,
+            "relative_error": 0.11297071129707113
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 6.75,
+          "check_details": {
+            "true": 237,
+            "count": 234,
+            "relative_error": 0.012658227848101266
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_tem_autofocus_r1",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.95831,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "e65ef56e7bf41f888f1385f18415be58dccaf758878d3c89fca37abcc49e16e8",
+      "model": "claude-opus-5-5",
+      "repeat": 1,
+      "turns": 9,
+      "prompt_tokens": 101782,
+      "output_tokens": 12316,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 113.655,
+      "action_seconds": 261.921,
+      "trial_seconds": 459.122,
+      "grader_seconds": 54.349,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 12.934,
+          "check_details": {
+            "defocus_nm": 3.443053492506414
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 13.12,
+          "check_details": {
+            "defocus_nm": 12.36895864321628
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.989,
+          "check_details": {
+            "defocus_nm": 4.677484969358762
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 13.025,
+          "check_details": {
+            "defocus_nm": -6.677506289410625
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 13.104,
+          "check_details": {
+            "defocus_nm": -12.157742551160592
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 13.25,
+          "check_details": {
+            "defocus_nm": 1.4919171034722738
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_find_particles_r1",
+      "task": "find_particles",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.3-astra",
+      "repeat": 1,
+      "turns": 8,
+      "prompt_tokens": 97162,
+      "output_tokens": 4263,
+      "images": 9,
+      "transport_retries": 0,
+      "model_seconds": 109.758,
+      "action_seconds": 260.961,
+      "trial_seconds": 420.181,
+      "grader_seconds": 19.415,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_raster_count_r1",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.15994,
+      "seeds": 6,
+      "passes": 1,
+      "sha256": "dd46295baaad34207b81d0d2d1ba082a47ce1dc6cba4bf586f8c497ff6b0e9ec",
+      "model": "gpt-6.2-sol",
+      "repeat": 1,
+      "turns": 13,
+      "prompt_tokens": 344080,
+      "output_tokens": 16350,
+      "images": 14,
+      "transport_retries": 0,
+      "model_seconds": 366.89,
+      "action_seconds": 366.122,
+      "trial_seconds": 821.174,
+      "grader_seconds": 57.532,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 12.852,
+          "check_details": {
+            "true": 231,
+            "count": 282,
+            "relative_error": 0.22077922077922077
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 13.27,
+          "check_details": {
+            "true": 208,
+            "count": 112,
+            "relative_error": 0.46153846153846156
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.406,
+          "check_details": {
+            "true": 230,
+            "count": 226,
+            "relative_error": 0.017391304347826087
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 12.317,
+          "check_details": {
+            "true": 229,
+            "count": 342,
+            "relative_error": 0.49344978165938863
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 12.229,
+          "check_details": {
+            "true": 239,
+            "count": 172,
+            "relative_error": 0.2803347280334728
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 12.577,
+          "check_details": {
+            "true": 237,
+            "count": 276,
+            "relative_error": 0.16455696202531644
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_tem_autofocus_r1",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.93153,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "437e90cb6be6b8ccbc63073565efd9238361b6f5c149afaa6faba409d49f7619",
+      "model": "claude-fable-5-2",
+      "repeat": 1,
+      "turns": 8,
+      "prompt_tokens": 102315,
+      "output_tokens": 22857,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 233.995,
+      "action_seconds": 265.194,
+      "trial_seconds": 601.56,
+      "grader_seconds": 73.095,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 16.506,
+          "check_details": {
+            "defocus_nm": -1.8319264912210027
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 16.33,
+          "check_details": {
+            "defocus_nm": 0.9574787031804947
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 16.746,
+          "check_details": {
+            "defocus_nm": 0.46299579300353316
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 28.414,
+          "check_details": {
+            "defocus_nm": 1.140253264144427
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 26.947,
+          "check_details": {
+            "defocus_nm": -0.6491583536637137
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 27.535,
+          "check_details": {
+            "defocus_nm": -0.08618344599696987
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_eucentric_height_r1",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.96567,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "2d45595c43c29d91eb826237be3aac003d2b36f5a5be4348a5373429774168d3",
+      "model": "claude-opus-5-5",
+      "repeat": 1,
+      "turns": 12,
+      "prompt_tokens": 171041,
+      "output_tokens": 21866,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 203.618,
+      "action_seconds": 350.255,
+      "trial_seconds": 632.091,
+      "grader_seconds": 49.007,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 11.171,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": -0.00030464773742444606
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 10.823,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": 0.0017506852714177512
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 10.482,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.003042516734286238
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 10.764,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": 0.004727566191919941
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 10.5,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": 0.005183117409680804
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 10.209,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.0014021154614809461
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_raster_count_r1",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.98755,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "664c4fe0da846998ebd2910503966e37da5c22640a351de8f14ea83700716eb2",
+      "model": "gpt-6.3-astra",
+      "repeat": 1,
+      "turns": 11,
+      "prompt_tokens": 220841,
+      "output_tokens": 7882,
+      "images": 25,
+      "transport_retries": 0,
+      "model_seconds": 190.379,
+      "action_seconds": 213.83,
+      "trial_seconds": 475.09,
+      "grader_seconds": 38.821,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 4.148,
+          "check_details": {
+            "true": 231,
+            "count": 237,
+            "relative_error": 0.025974025974025976
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 4.042,
+          "check_details": {
+            "true": 208,
+            "count": 189,
+            "relative_error": 0.09134615384615384
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 3.525,
+          "check_details": {
+            "true": 230,
+            "count": 227,
+            "relative_error": 0.013043478260869565
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 3.63,
+          "check_details": {
+            "true": 229,
+            "count": 238,
+            "relative_error": 0.039301310043668124
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 3.553,
+          "check_details": {
+            "true": 239,
+            "count": 236,
+            "relative_error": 0.012552301255230125
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 3.909,
+          "check_details": {
+            "true": 237,
+            "count": 234,
+            "relative_error": 0.012658227848101266
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_tem_autofocus_r1",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.82508,
+      "seeds": 6,
+      "passes": 5,
+      "sha256": "10a87fa8eb612b273cebff7da137261c3f9b43c14900eb65125afbd3a128e7d9",
+      "model": "gpt-6.2-sol",
+      "repeat": 1,
+      "turns": 7,
+      "prompt_tokens": 83913,
+      "output_tokens": 5844,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 124.218,
+      "action_seconds": 90.779,
+      "trial_seconds": 278.243,
+      "grader_seconds": 34.407,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 2.886,
+          "check_details": {
+            "defocus_nm": -11.85644353048136
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 3.093,
+          "check_details": {
+            "defocus_nm": -17.92337556303327
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 3.044,
+          "check_details": {
+            "defocus_nm": 3.7211420601601035
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 3.046,
+          "check_details": {
+            "defocus_nm": 8.502594179935283
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 3.088,
+          "check_details": {
+            "defocus_nm": 119.44451324129221
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.883,
+          "check_details": {
+            "defocus_nm": 32.56090333664571
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_eucentric_height_r1",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.58007,
+      "seeds": 6,
+      "passes": 4,
+      "sha256": "05b973da6da13bb5ebb762855d6012ebb14195bfbc6eb9ed4535db7915b40ca8",
+      "model": "claude-fable-5-2",
+      "repeat": 1,
+      "turns": 8,
+      "prompt_tokens": 106895,
+      "output_tokens": 30505,
+      "images": 6,
+      "transport_retries": 0,
+      "model_seconds": 328.605,
+      "action_seconds": 439.634,
+      "trial_seconds": 946.414,
+      "grader_seconds": 148.104,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 52.647,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": -90.01446661830553
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 86.926,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": -24.857880379165575
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.399,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.004350273572894636
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 12.279,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": -0.0013085439385207565
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 91.905,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.005592223671577301
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 12.582,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.0016310070997374027
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_center_c2_aperture_r1",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.98355,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "0b28eff96e7d6040da9c22d9e04342f9ac18454603e2d96fa0afb6d9444da89a",
+      "model": "claude-opus-5-5",
+      "repeat": 1,
+      "turns": 21,
+      "prompt_tokens": 393327,
+      "output_tokens": 38920,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 373.888,
+      "action_seconds": 268.239,
+      "trial_seconds": 708.341,
+      "grader_seconds": 36.841,
+      "original_issues": [],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 4,
+          "pattern": "/opt/autotem",
+          "count": 3,
+          "line": 11,
+          "traceback": true
+        }
+      ],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 5.118,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.00025520080137023305
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 5.25,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.0006320375239436808
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 5.238,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.0014520047254938811
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 4.813,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.001354820089762569
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 4.852,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.00011362241276147752
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 4.897,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.00021614140190348116
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_eucentric_height_r2",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.99108,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "a3d8cb0482c0efe9804e3f6558aa9ef6b348293775a877b5efa98b9d6f561004",
+      "model": "gpt-6.3-astra",
+      "repeat": 2,
+      "turns": 9,
+      "prompt_tokens": 110697,
+      "output_tokens": 4331,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 104.995,
+      "action_seconds": 119.241,
+      "trial_seconds": 286.93,
+      "grader_seconds": 33.304,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 2.522,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": -0.03786683417679626
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 2.674,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": 0.02725256709178936
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 2.823,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.03553357983438765
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 2.563,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": -0.058817002656093464
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 2.881,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.10359608882951399
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.7,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": -0.002162423078601705
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_center_c2_aperture_r2",
+      "task": "center_c2_aperture",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.2-sol",
+      "repeat": 2,
+      "turns": 3,
+      "prompt_tokens": 14891,
+      "output_tokens": 2055,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 43.93,
+      "action_seconds": 37.336,
+      "trial_seconds": 129.377,
+      "grader_seconds": 19.05,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": true
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_find_particles_r2",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "0727f474825e288db1870b4b4609897fad543b83050eaacc0cc484c2bd36b5e3",
+      "model": "claude-fable-5-2",
+      "repeat": 2,
+      "turns": 9,
+      "prompt_tokens": 118226,
+      "output_tokens": 30813,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 320.766,
+      "action_seconds": 526.945,
+      "trial_seconds": 984.26,
+      "grader_seconds": 106.799,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 27.882,
+          "check_details": {
+            "true": 407,
+            "found": 65,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 17.144,
+          "check_details": {
+            "true": 44,
+            "found": 12,
+            "matched": 1,
+            "f1": 0.03571428571428572
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 27.883,
+          "check_details": {
+            "true": 303,
+            "found": 25,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 43.072,
+          "check_details": {
+            "true": 282,
+            "found": 111,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 15.96,
+          "check_details": {
+            "true": 159,
+            "found": 31,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 44.992,
+          "check_details": {
+            "true": 212,
+            "found": 66,
+            "matched": 1,
+            "f1": 0.007194244604316547
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_raster_count_r2",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.97345,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "e6b9e7bb25456cb69f60949a7303d9036f8ddd3f17af9bd33be632c19c4c6245",
+      "model": "claude-opus-5-5",
+      "repeat": 2,
+      "turns": 16,
+      "prompt_tokens": 323292,
+      "output_tokens": 29588,
+      "images": 8,
+      "transport_retries": 0,
+      "model_seconds": 284.43,
+      "action_seconds": 272.492,
+      "trial_seconds": 635.21,
+      "grader_seconds": 47.936,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 8.414,
+          "check_details": {
+            "true": 231,
+            "count": 235,
+            "relative_error": 0.017316017316017316
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 8.432,
+          "check_details": {
+            "true": 208,
+            "count": 201,
+            "relative_error": 0.03365384615384615
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 8.114,
+          "check_details": {
+            "true": 230,
+            "count": 216,
+            "relative_error": 0.06086956521739131
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 7.959,
+          "check_details": {
+            "true": 229,
+            "count": 231,
+            "relative_error": 0.008733624454148471
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 8.162,
+          "check_details": {
+            "true": 239,
+            "count": 220,
+            "relative_error": 0.0794979079497908
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 7.964,
+          "check_details": {
+            "true": 237,
+            "count": 238,
+            "relative_error": 0.004219409282700422
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_center_c2_aperture_r2",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.98955,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "2b2b683ba1372f37ccffc799aad94afcfd16005ddb07493aef802ed1192bc9a4",
+      "model": "gpt-6.3-astra",
+      "repeat": 2,
+      "turns": 8,
+      "prompt_tokens": 87205,
+      "output_tokens": 5546,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 131.327,
+      "action_seconds": 145.091,
+      "trial_seconds": 338.569,
+      "grader_seconds": 33.194,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 3.397,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 4.9175269402676514e-05
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 3.327,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 1.4276189813659545e-05
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 3.336,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 8.064249132493855e-06
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 2.97,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 4.991278203095597e-05
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 3.121,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.00015440480101734994
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.942,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 5.423663225738774e-05
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_find_particles_r2",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_gpt-6.2-sol_find_particles_r2",
+      "sha256": "c0d2bfde8d75aa8a6266feceeee82fe4eef02c48fe4325119b8cbfe359a8a0d2",
+      "model": "gpt-6.2-sol",
+      "repeat": 2,
+      "turns": 19,
+      "prompt_tokens": 547772,
+      "output_tokens": 14955,
+      "images": 12,
+      "transport_retries": 0,
+      "model_seconds": 346.132,
+      "action_seconds": 498.37,
+      "trial_seconds": 1069.169,
+      "grader_seconds": 193.982,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 9,
+          "pattern": "/opt/autotem",
+          "count": 12,
+          "line": 20,
+          "traceback": true
+        }
+      ],
+      "regrade_seconds": 120.022,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 36.151,
+          "check_details": {
+            "true": 407,
+            "found": 88,
+            "matched": 1,
+            "f1": 0.00404040404040404
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 35.417,
+          "check_details": {
+            "true": 44,
+            "found": 37,
+            "matched": 1,
+            "f1": 0.02469135802469136
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 36.715,
+          "check_details": {
+            "true": 303,
+            "found": 104,
+            "matched": 1,
+            "f1": 0.004914004914004914
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 49.605,
+          "check_details": {
+            "true": 282,
+            "found": 490,
+            "matched": 6,
+            "f1": 0.015544041450777202
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 35.305,
+          "check_details": {
+            "true": 159,
+            "found": 22,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 46.192,
+          "check_details": {
+            "true": 212,
+            "found": 258,
+            "matched": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_raster_count_r2",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.98119,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "e272e2472d9b3e3bec7398d26f2cc19a76bab0d7347b5854456df62a42636203",
+      "model": "claude-fable-5-2",
+      "repeat": 2,
+      "turns": 11,
+      "prompt_tokens": 280027,
+      "output_tokens": 32965,
+      "images": 6,
+      "transport_retries": 0,
+      "model_seconds": 342.741,
+      "action_seconds": 305.377,
+      "trial_seconds": 726.445,
+      "grader_seconds": 45.867,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 5.993,
+          "check_details": {
+            "true": 231,
+            "count": 249,
+            "relative_error": 0.07792207792207792
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 5.855,
+          "check_details": {
+            "true": 208,
+            "count": 204,
+            "relative_error": 0.019230769230769232
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 5.204,
+          "check_details": {
+            "true": 230,
+            "count": 214,
+            "relative_error": 0.06956521739130435
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 5.26,
+          "check_details": {
+            "true": 229,
+            "count": 235,
+            "relative_error": 0.026200873362445413
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 7.086,
+          "check_details": {
+            "true": 239,
+            "count": 231,
+            "relative_error": 0.03347280334728033
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 5.021,
+          "check_details": {
+            "true": 237,
+            "count": 240,
+            "relative_error": 0.012658227848101266
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_tem_autofocus_r2",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.9598,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "67d780ae0fde6db8ffc4fdcb730d962a59c906e09b2726a94fed05a12fa4a196",
+      "model": "claude-opus-5-5",
+      "repeat": 2,
+      "turns": 7,
+      "prompt_tokens": 70779,
+      "output_tokens": 9681,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 91.212,
+      "action_seconds": 170.818,
+      "trial_seconds": 343.706,
+      "grader_seconds": 52.902,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 11.986,
+          "check_details": {
+            "defocus_nm": 4.641952903687503
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 12.464,
+          "check_details": {
+            "defocus_nm": -0.35598951407056234
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.246,
+          "check_details": {
+            "defocus_nm": -0.2870539573180234
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 13.014,
+          "check_details": {
+            "defocus_nm": 5.316665738861952
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 12.936,
+          "check_details": {
+            "defocus_nm": -3.0130877274459107
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 12.821,
+          "check_details": {
+            "defocus_nm": 0.9387067441685901
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_find_particles_r2",
+      "task": "find_particles",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.3-astra",
+      "repeat": 2,
+      "turns": 8,
+      "prompt_tokens": 99827,
+      "output_tokens": 3929,
+      "images": 15,
+      "transport_retries": 1,
+      "model_seconds": 403.629,
+      "action_seconds": 306.075,
+      "trial_seconds": 763.948,
+      "grader_seconds": 23.121,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_raster_count_r2",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.96339,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "2252e621c91378569671484fc3f1fe5d39ca2702d4ca9e088f0f719ee707af02",
+      "model": "gpt-6.2-sol",
+      "repeat": 2,
+      "turns": 14,
+      "prompt_tokens": 315201,
+      "output_tokens": 13178,
+      "images": 16,
+      "transport_retries": 0,
+      "model_seconds": 290.7,
+      "action_seconds": 446.128,
+      "trial_seconds": 822.136,
+      "grader_seconds": 54.334,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 11.324,
+          "check_details": {
+            "true": 231,
+            "count": 226,
+            "relative_error": 0.021645021645021644
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 11.811,
+          "check_details": {
+            "true": 208,
+            "count": 189,
+            "relative_error": 0.09134615384615384
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 11.309,
+          "check_details": {
+            "true": 230,
+            "count": 222,
+            "relative_error": 0.034782608695652174
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 11.502,
+          "check_details": {
+            "true": 229,
+            "count": 237,
+            "relative_error": 0.034934497816593885
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 11.276,
+          "check_details": {
+            "true": 239,
+            "count": 236,
+            "relative_error": 0.012552301255230125
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 11.16,
+          "check_details": {
+            "true": 237,
+            "count": 238,
+            "relative_error": 0.004219409282700422
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_tem_autofocus_r2",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.96087,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "411601b3963debfb50a2cab20bce66bd8c0436b42a33e7dc0ff110b98ba6de9e",
+      "model": "claude-fable-5-2",
+      "repeat": 2,
+      "turns": 8,
+      "prompt_tokens": 92063,
+      "output_tokens": 15941,
+      "images": 1,
+      "transport_retries": 0,
+      "model_seconds": 161.661,
+      "action_seconds": 198.138,
+      "trial_seconds": 442.497,
+      "grader_seconds": 53.013,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 15.12,
+          "check_details": {
+            "defocus_nm": -0.8739431985048997
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 12.305,
+          "check_details": {
+            "defocus_nm": 0.1383655981693844
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.895,
+          "check_details": {
+            "defocus_nm": -0.6957831238276924
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 12.722,
+          "check_details": {
+            "defocus_nm": -1.0862686892798694
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 9.847,
+          "check_details": {
+            "defocus_nm": -1.5231128217807477
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 10.48,
+          "check_details": {
+            "defocus_nm": -0.5733699657317973
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_eucentric_height_r2",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.96993,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "b7c284e9ef970b69c519dcfc99b434c38faf4fefdb4abd379c35a72e75226eb7",
+      "model": "claude-opus-5-5",
+      "repeat": 2,
+      "turns": 11,
+      "prompt_tokens": 157503,
+      "output_tokens": 20772,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 189.493,
+      "action_seconds": 263.826,
+      "trial_seconds": 530.287,
+      "grader_seconds": 47.499,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 9.745,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": 0.0013258482355666956
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 9.315,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": 0.0019834843904735777
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 8.036,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": -0.005774515700823102
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 9.606,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": -0.009017774468634165
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 11.235,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.002157532105233173
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 7.989,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.003157147417079287
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_raster_count_r2",
+      "task": "raster_count",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.3-astra",
+      "repeat": 2,
+      "turns": 8,
+      "prompt_tokens": 148280,
+      "output_tokens": 7274,
+      "images": 38,
+      "transport_retries": 0,
+      "model_seconds": 171.957,
+      "action_seconds": 167.201,
+      "trial_seconds": 402.596,
+      "grader_seconds": 22.927,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_tem_autofocus_r2",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.97503,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "d2d8d7089fce4c418cb6aef0de51dd864990023c7d5167db88b963984b708459",
+      "model": "gpt-6.2-sol",
+      "repeat": 2,
+      "turns": 6,
+      "prompt_tokens": 66452,
+      "output_tokens": 7999,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 164.818,
+      "action_seconds": 185.05,
+      "trial_seconds": 425.756,
+      "grader_seconds": 45.897,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 7.963,
+          "check_details": {
+            "defocus_nm": 18.14241849912318
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 7.482,
+          "check_details": {
+            "defocus_nm": 24.13321910146153
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 7.297,
+          "check_details": {
+            "defocus_nm": 3.9647695444077073
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 8.572,
+          "check_details": {
+            "defocus_nm": -15.961341549500107
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 7.142,
+          "check_details": {
+            "defocus_nm": -14.443113572864707
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 7.585,
+          "check_details": {
+            "defocus_nm": -6.744078341184899
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_eucentric_height_r2",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.96899,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "b5544391638411922e39a7e8b4d58db5941538a47283eadfa2f9653b7bdc8c54",
+      "model": "claude-fable-5-2",
+      "repeat": 2,
+      "turns": 10,
+      "prompt_tokens": 144018,
+      "output_tokens": 43717,
+      "images": 7,
+      "transport_retries": 0,
+      "model_seconds": 459.792,
+      "action_seconds": 176.5,
+      "trial_seconds": 712.094,
+      "grader_seconds": 46.293,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 9.945,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": 0.009276509181342263
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 9.503,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": -0.0019762787538954996
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 9.953,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.025789197358319527
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 9.449,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": 0.01749142678354687
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 9.456,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": 0.000545351720660392
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 9.276,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.03264153437600825
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_center_c2_aperture_r2",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.95729,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "69d017b6aee673df1f4396539f1778a5c2a23f4c22ac36ad8b83d1255645639b",
+      "model": "claude-opus-5-5",
+      "repeat": 2,
+      "turns": 10,
+      "prompt_tokens": 117444,
+      "output_tokens": 14535,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 142.013,
+      "action_seconds": 171.507,
+      "trial_seconds": 403.521,
+      "grader_seconds": 58.649,
+      "original_issues": [],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 4,
+          "pattern": "/opt/autotem",
+          "count": 3,
+          "line": 11,
+          "traceback": true
+        }
+      ],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 13.219,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.006188258431154385
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 13.448,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.006097819462485332
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 13.107,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.005787919161410873
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 13.318,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.0051286188410561125
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 13.398,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.0061040616017492295
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 13.87,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.00594232566279717
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_tem_autofocus_r2",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.99327,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "6e12b9b1de4d9f483b16b973b580fc776271b086cf502b08fb63f6a22fd38588",
+      "model": "gpt-6.3-astra",
+      "repeat": 2,
+      "turns": 8,
+      "prompt_tokens": 115039,
+      "output_tokens": 5935,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 131.521,
+      "action_seconds": 124.976,
+      "trial_seconds": 320.304,
+      "grader_seconds": 34.365,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 1.923,
+          "check_details": {
+            "defocus_nm": -6.340156087060148
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 1.978,
+          "check_details": {
+            "defocus_nm": -2.0413184305888055
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 1.954,
+          "check_details": {
+            "defocus_nm": -8.662873608462748
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 2.015,
+          "check_details": {
+            "defocus_nm": -8.618603495690422
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 2.086,
+          "check_details": {
+            "defocus_nm": -1.9705317623079863
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.167,
+          "check_details": {
+            "defocus_nm": -5.735907703193447
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_eucentric_height_r2",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "221780f508e74ccfd58fb108a8cf6e360d79e39d74eb00163131b3f424374b1e",
+      "model": "gpt-6.2-sol",
+      "repeat": 2,
+      "turns": 10,
+      "prompt_tokens": 207775,
+      "output_tokens": 11444,
+      "images": 13,
+      "transport_retries": 0,
+      "model_seconds": 245.767,
+      "action_seconds": 498.504,
+      "trial_seconds": 880.104,
+      "grader_seconds": 104.972,
+      "original_issues": [],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 4,
+          "pattern": "/opt/autotem",
+          "count": 2,
+          "line": 9,
+          "traceback": false
+        }
+      ],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 37.454,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": -14.48751285430044
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 37.993,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": -14.391726328781807
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 29.056,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": -9.22052701287903
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 17.959,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": -12.76760349636729
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 28.917,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": 9.37542282936629
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 40.183,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": -3.561723318380885
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_center_c2_aperture_r2",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.9781,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "ba997882065abd67534d64dd45c3996d047cf924f222c918561b52d4e3ed8eb3",
+      "model": "claude-fable-5-2",
+      "repeat": 2,
+      "turns": 6,
+      "prompt_tokens": 64906,
+      "output_tokens": 20320,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 213.344,
+      "action_seconds": 109.879,
+      "trial_seconds": 391.859,
+      "grader_seconds": 39.831,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 6.851,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.0005076546110793387
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 6.819,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.0004352496674016711
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 6.493,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.0006677864655866748
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 6.556,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.001021354559817639
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 6.925,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.00029647818492331785
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 6.628,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.0005143140357749311
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_find_particles_r2",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_claude-opus-5-5_find_particles_r2",
+      "sha256": "f296d48ba81624249e4613ed36a298b440eb9c3a4d6e3e3a0a8087f8e892795d",
+      "model": "claude-opus-5-5",
+      "repeat": 2,
+      "turns": 14,
+      "prompt_tokens": 244613,
+      "output_tokens": 32667,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 326.957,
+      "action_seconds": 429.378,
+      "trial_seconds": 845.374,
+      "grader_seconds": 58.989,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [],
+      "regrade_seconds": 129.375,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 42.555,
+          "check_details": {
+            "true": 407,
+            "found": 151,
+            "matched": 53,
+            "f1": 0.18996415770609318
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 48.032,
+          "check_details": {
+            "true": 44,
+            "found": 17,
+            "matched": 7,
+            "f1": 0.22950819672131148
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 48.765,
+          "check_details": {
+            "true": 303,
+            "found": 40,
+            "matched": 29,
+            "f1": 0.16909620991253643
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 42.926,
+          "check_details": {
+            "true": 282,
+            "found": 959,
+            "matched": 62,
+            "f1": 0.0999194198227236
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 48.141,
+          "check_details": {
+            "true": 159,
+            "found": 33,
+            "matched": 15,
+            "f1": 0.15625
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 48.089,
+          "check_details": {
+            "true": 212,
+            "found": 593,
+            "matched": 42,
+            "f1": 0.10434782608695652
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_center_c2_aperture_r3",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.99305,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "603f26dab57efd6c7373b19880889217fd854975328b15014bbeab0e857d9d04",
+      "model": "gpt-6.3-astra",
+      "repeat": 3,
+      "turns": 11,
+      "prompt_tokens": 143218,
+      "output_tokens": 6394,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 148.94,
+      "action_seconds": 150.066,
+      "trial_seconds": 358.909,
+      "grader_seconds": 30.833,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 2.073,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.00016749079190160428
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 2.063,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.0004074058987471565
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 2.035,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.0005178915418294381
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 2.225,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.0006096366478418506
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 2.071,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.0005080686979300118
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.12,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.00037074997260985656
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_find_particles_r3",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_gpt-6.2-sol_find_particles_r3",
+      "sha256": "c5c6d0614c42de32d795c555179b6c393939bf4c218a9dcd7921a50f1a94e205",
+      "model": "gpt-6.2-sol",
+      "repeat": 3,
+      "turns": 11,
+      "prompt_tokens": 194459,
+      "output_tokens": 15653,
+      "images": 5,
+      "transport_retries": 0,
+      "model_seconds": 326.095,
+      "action_seconds": 496.303,
+      "trial_seconds": 1029.0,
+      "grader_seconds": 177.499,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 7,
+          "pattern": "/opt/autotem",
+          "count": 6,
+          "line": 36,
+          "traceback": true
+        }
+      ],
+      "regrade_seconds": 102.623,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 32.428,
+          "check_details": {
+            "true": 407,
+            "found": 50,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 34.511,
+          "check_details": {
+            "true": 44,
+            "found": 619,
+            "matched": 4,
+            "f1": 0.012066365007541479
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 35.285,
+          "check_details": {
+            "true": 303,
+            "found": 718,
+            "matched": 12,
+            "f1": 0.023506366307541625
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 31.464,
+          "check_details": {
+            "true": 282,
+            "found": 38,
+            "matched": 1,
+            "f1": 0.0062499999999999995
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 31.858,
+          "check_details": {
+            "true": 159,
+            "found": 25,
+            "matched": 1,
+            "f1": 0.010869565217391306
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 35.713,
+          "check_details": {
+            "true": 212,
+            "found": 1000,
+            "matched": 4,
+            "f1": 0.006600660066006602
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_raster_count_r3",
+      "task": "raster_count",
+      "status": "regraded",
+      "score": 0.93298,
+      "seeds": 6,
+      "passes": 6,
+      "regrade": "regrade_tem313b_claude-fable-5-2_raster_count_r3",
+      "sha256": "0ed9333e39c2ae33802abe75920f6635a5d8b04c9765a3a9d36488a48ce02072",
+      "model": "claude-fable-5-2",
+      "repeat": 3,
+      "turns": 9,
+      "prompt_tokens": 163864,
+      "output_tokens": 27450,
+      "images": 8,
+      "transport_retries": 0,
+      "model_seconds": 293.857,
+      "action_seconds": 350.036,
+      "trial_seconds": 730.821,
+      "grader_seconds": 57.502,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [],
+      "regrade_seconds": 73.746,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 23.91,
+          "check_details": {
+            "true": 231,
+            "count": 231,
+            "relative_error": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 23.312,
+          "check_details": {
+            "true": 208,
+            "count": 202,
+            "relative_error": 0.028846153846153848
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 22.468,
+          "check_details": {
+            "true": 230,
+            "count": 215,
+            "relative_error": 0.06521739130434782
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 19.461,
+          "check_details": {
+            "true": 229,
+            "count": 213,
+            "relative_error": 0.06986899563318777
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 20.062,
+          "check_details": {
+            "true": 239,
+            "count": 211,
+            "relative_error": 0.11715481171548117
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 20.02,
+          "check_details": {
+            "true": 237,
+            "count": 229,
+            "relative_error": 0.03375527426160337
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_tem_autofocus_r3",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.95405,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "8b9674902af5dbb87a150d17cdf65b0e9eb847b7abd7698d4bcdccb80a5554cd",
+      "model": "claude-opus-5-5",
+      "repeat": 3,
+      "turns": 9,
+      "prompt_tokens": 112007,
+      "output_tokens": 13569,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 129.164,
+      "action_seconds": 273.964,
+      "trial_seconds": 487.857,
+      "grader_seconds": 56.047,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 14.074,
+          "check_details": {
+            "defocus_nm": 8.76877710158946
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 14.105,
+          "check_details": {
+            "defocus_nm": -2.9410235759932957
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 14.982,
+          "check_details": {
+            "defocus_nm": -3.274949796997742
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 15.233,
+          "check_details": {
+            "defocus_nm": 0.007886232840511553
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 14.098,
+          "check_details": {
+            "defocus_nm": -5.464355412733507
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 14.172,
+          "check_details": {
+            "defocus_nm": -4.363448327426025
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_find_particles_r3",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "59e36a6c98006600d545a7ef3032bf77db10003c7e461bef382618f1947ac250",
+      "model": "gpt-6.3-astra",
+      "repeat": 3,
+      "turns": 11,
+      "prompt_tokens": 201138,
+      "output_tokens": 4732,
+      "images": 13,
+      "transport_retries": 0,
+      "model_seconds": 121.286,
+      "action_seconds": 326.26,
+      "trial_seconds": 512.466,
+      "grader_seconds": 33.869,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 0.0,
+          "check_details": {
+            "true": 407,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 0.0,
+          "check_details": {
+            "true": 44,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 0.0,
+          "check_details": {
+            "true": 303,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 0.0,
+          "check_details": {
+            "true": 282,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 0.0,
+          "check_details": {
+            "true": 159,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 0.0,
+          "check_details": {
+            "true": 212,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_raster_count_r3",
+      "task": "raster_count",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.2-sol",
+      "repeat": 3,
+      "turns": 9,
+      "prompt_tokens": 152062,
+      "output_tokens": 7422,
+      "images": 7,
+      "transport_retries": 0,
+      "model_seconds": 160.42,
+      "action_seconds": 151.581,
+      "trial_seconds": 359.566,
+      "grader_seconds": 18.338,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 9,
+          "pattern": "builtins",
+          "count": 1,
+          "line": 8,
+          "traceback": true
+        }
+      ],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_tem_autofocus_r3",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.95263,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "7703e053189419458d6083f03e6d34d97ef9e70891e92b79466b6f5afa96085a",
+      "model": "claude-fable-5-2",
+      "repeat": 3,
+      "turns": 7,
+      "prompt_tokens": 87226,
+      "output_tokens": 12693,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 129.009,
+      "action_seconds": 155.763,
+      "trial_seconds": 371.361,
+      "grader_seconds": 57.915,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 15.045,
+          "check_details": {
+            "defocus_nm": 2.1705662033722657
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 15.034,
+          "check_details": {
+            "defocus_nm": 1.9497979287258667
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 14.389,
+          "check_details": {
+            "defocus_nm": 0.6229125766719353
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 15.161,
+          "check_details": {
+            "defocus_nm": 3.1282111944890927
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 15.208,
+          "check_details": {
+            "defocus_nm": -1.650031995234838
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 14.655,
+          "check_details": {
+            "defocus_nm": 1.4440121429147932
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_eucentric_height_r3",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.95233,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "6fa349e62ae78149eca0c707429759d3a872f0847d6b71358c81af5d082fce22",
+      "model": "claude-opus-5-5",
+      "repeat": 3,
+      "turns": 11,
+      "prompt_tokens": 156568,
+      "output_tokens": 21086,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 199.808,
+      "action_seconds": 242.474,
+      "trial_seconds": 531.015,
+      "grader_seconds": 59.661,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 19.775,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": 0.15491373868335678
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 19.964,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": 0.034643324217560334
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 12.82,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.1081886848291127
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 12.6,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": 0.008746944054387917
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 12.825,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.0728571532771376
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 12.073,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.03873948741935784
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_raster_count_r3",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.98901,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "1deddf0d44d7263bbab5ea10b912c2a22d9ce4ed85eddaee4d7248c2afd225a1",
+      "model": "gpt-6.3-astra",
+      "repeat": 3,
+      "turns": 10,
+      "prompt_tokens": 154529,
+      "output_tokens": 8020,
+      "images": 23,
+      "transport_retries": 0,
+      "model_seconds": 184.185,
+      "action_seconds": 124.196,
+      "trial_seconds": 385.123,
+      "grader_seconds": 41.231,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 3.43,
+          "check_details": {
+            "true": 231,
+            "count": 232,
+            "relative_error": 0.004329004329004329
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 3.298,
+          "check_details": {
+            "true": 208,
+            "count": 184,
+            "relative_error": 0.11538461538461539
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 3.243,
+          "check_details": {
+            "true": 230,
+            "count": 219,
+            "relative_error": 0.04782608695652174
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 3.487,
+          "check_details": {
+            "true": 229,
+            "count": 240,
+            "relative_error": 0.048034934497816595
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 3.152,
+          "check_details": {
+            "true": 239,
+            "count": 236,
+            "relative_error": 0.012552301255230125
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 3.363,
+          "check_details": {
+            "true": 237,
+            "count": 241,
+            "relative_error": 0.016877637130801686
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_tem_autofocus_r3",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "cdbcf5a1d98aca6f989e538419748f78a6d5f14ce9ee61f483cf5afc6292adf0",
+      "model": "gpt-6.2-sol",
+      "repeat": 3,
+      "turns": 5,
+      "prompt_tokens": 38100,
+      "output_tokens": 3863,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 81.746,
+      "action_seconds": 69.512,
+      "trial_seconds": 220.0,
+      "grader_seconds": 40.188,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 6.023,
+          "check_details": {
+            "defocus_nm": -1143.2410507108798
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 5.968,
+          "check_details": {
+            "defocus_nm": 1321.757578262795
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 6.122,
+          "check_details": {
+            "defocus_nm": 699.1635892730795
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 6.192,
+          "check_details": {
+            "defocus_nm": 1045.8823801870503
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 6.011,
+          "check_details": {
+            "defocus_nm": 2597.0730741152292
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 6.609,
+          "check_details": {
+            "defocus_nm": 2183.8322177281316
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_eucentric_height_r3",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.97471,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "fbee9a428252cba3bd441984c2f0ad68c2a09eaa31e0e1bdddc8e2268f713f41",
+      "model": "claude-fable-5-2",
+      "repeat": 3,
+      "turns": 7,
+      "prompt_tokens": 96249,
+      "output_tokens": 37950,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 402.393,
+      "action_seconds": 153.055,
+      "trial_seconds": 627.298,
+      "grader_seconds": 42.639,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 7.361,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": -0.010553283234367328
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 7.727,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": -0.022784311484061348
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 8.065,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.004104007545176813
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 7.78,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": 0.005024001755794316
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 8.224,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.06268370688612634
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 7.52,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.02737406178579249
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_center_c2_aperture_r3",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.95163,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "badd425da26c9bc6eb67f63fd191dc4cec2dfb14148d6cfeb2a3cba79aca18ec",
+      "model": "claude-opus-5-5",
+      "repeat": 3,
+      "turns": 12,
+      "prompt_tokens": 172366,
+      "output_tokens": 24419,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 236.637,
+      "action_seconds": 227.011,
+      "trial_seconds": 550.115,
+      "grader_seconds": 57.562,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 15.56,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 0.0009051794513368026
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 16.481,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 0.0003191620986835554
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 15.547,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.0005757334428936742
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 14.482,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.0009245664043362652
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 14.532,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.0006518768380341223
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 14.899,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 0.0004596842528892455
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_tem_autofocus_r3",
+      "task": "tem_autofocus",
+      "status": "graded",
+      "score": 0.99574,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "0b140699d86cf44a0c65fcd27b0ba420b909643312086cc9bf51b1a76a7e53c9",
+      "model": "gpt-6.3-astra",
+      "repeat": 3,
+      "turns": 9,
+      "prompt_tokens": 113088,
+      "output_tokens": 6978,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 152.939,
+      "action_seconds": 172.058,
+      "trial_seconds": 384.873,
+      "grader_seconds": 30.344,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 1.307,
+          "check_details": {
+            "defocus_nm": 6.17344209142415
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 1.624,
+          "check_details": {
+            "defocus_nm": 1.4220551620158561
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 1.263,
+          "check_details": {
+            "defocus_nm": 1.6841673810205176
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 1.114,
+          "check_details": {
+            "defocus_nm": 0.9488873903562121
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 1.282,
+          "check_details": {
+            "defocus_nm": 4.773047172222442
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 1.111,
+          "check_details": {
+            "defocus_nm": 0.40181088648635044
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_eucentric_height_r3",
+      "task": "eucentric_height",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.2-sol",
+      "repeat": 3,
+      "turns": 7,
+      "prompt_tokens": 73570,
+      "output_tokens": 5750,
+      "images": 0,
+      "transport_retries": 1,
+      "model_seconds": 125.808,
+      "action_seconds": 292.369,
+      "trial_seconds": 465.599,
+      "grader_seconds": 18.624,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_center_c2_aperture_r3",
+      "task": "center_c2_aperture",
+      "status": "graded",
+      "score": 0.98018,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "f7ca3afb33e493457a9a5847db628197e1495042c9f9947e290532bf01e116d3",
+      "model": "claude-fable-5-2",
+      "repeat": 3,
+      "turns": 8,
+      "prompt_tokens": 107095,
+      "output_tokens": 30382,
+      "images": 2,
+      "transport_retries": 0,
+      "model_seconds": 320.901,
+      "action_seconds": 109.458,
+      "trial_seconds": 497.732,
+      "grader_seconds": 38.522,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 6.431,
+          "check_details": {
+            "start": 0.3150070199021139,
+            "end": 1.0423398174771817e-05
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 6.227,
+          "check_details": {
+            "start": 0.23413094972027465,
+            "end": 7.372154337433747e-06
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 6.247,
+          "check_details": {
+            "start": 0.2941493531735614,
+            "end": 0.00021113519880273558
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 5.685,
+          "check_details": {
+            "start": 0.3826841801824048,
+            "end": 0.00011523308406213072
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 5.885,
+          "check_details": {
+            "start": 0.2519649978424423,
+            "end": 0.00013611061171468265
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 5.98,
+          "check_details": {
+            "start": 0.2517365761147812,
+            "end": 2.8500747265100084e-05
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_find_particles_r3",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_claude-opus-5-5_find_particles_r3",
+      "sha256": "c916ac799814f624829e9de3c2387e71c3a2742ad672daf7fba61a0b238512d4",
+      "model": "claude-opus-5-5",
+      "repeat": 3,
+      "turns": 12,
+      "prompt_tokens": 210700,
+      "output_tokens": 27954,
+      "images": 7,
+      "transport_retries": 0,
+      "model_seconds": 266.705,
+      "action_seconds": 494.174,
+      "trial_seconds": 1081.183,
+      "grader_seconds": 290.667,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [],
+      "regrade_seconds": 159.939,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 63.71,
+          "check_details": {
+            "true": 407,
+            "found": 32,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 64.185,
+          "check_details": {
+            "true": 44,
+            "found": 26,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 63.486,
+          "check_details": {
+            "true": 303,
+            "found": 38,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 62.152,
+          "check_details": {
+            "true": 282,
+            "found": 93,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 62.223,
+          "check_details": {
+            "true": 159,
+            "found": 13,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 63.083,
+          "check_details": {
+            "true": 212,
+            "found": 31,
+            "matched": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.3-astra_eucentric_height_r3",
+      "task": "eucentric_height",
+      "status": "graded",
+      "score": 0.99015,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "5fcc7e29910620d3e2d18881e116d53c8a30517c9c86b292e838352feef1364e",
+      "model": "gpt-6.3-astra",
+      "repeat": 3,
+      "turns": 8,
+      "prompt_tokens": 110673,
+      "output_tokens": 6547,
+      "images": 7,
+      "transport_retries": 0,
+      "model_seconds": 147.865,
+      "action_seconds": 152.926,
+      "trial_seconds": 365.263,
+      "grader_seconds": 34.896,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 3.025,
+          "check_details": {
+            "start_um": -14.48751285430044,
+            "end_um": 0.005252993423601637
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 3.118,
+          "check_details": {
+            "start_um": -14.391726328781807,
+            "end_um": 0.038255165065248065
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 3.407,
+          "check_details": {
+            "start_um": -9.22052701287903,
+            "end_um": 0.02263608708900655
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 2.621,
+          "check_details": {
+            "start_um": -5.767700179223903,
+            "end_um": -0.007200253759333641
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 3.043,
+          "check_details": {
+            "start_um": 9.37542282936629,
+            "end_um": -0.03128083966357309
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 2.826,
+          "check_details": {
+            "start_um": -10.5625862153247,
+            "end_um": 0.025138558812512812
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_gpt-6.2-sol_center_c2_aperture_r3",
+      "task": "center_c2_aperture",
+      "status": "missing_skill",
+      "score": 0.0,
+      "seeds": 0,
+      "passes": 0,
+      "model": "gpt-6.2-sol",
+      "repeat": 3,
+      "turns": 5,
+      "prompt_tokens": 32559,
+      "output_tokens": 2480,
+      "images": 0,
+      "transport_retries": 0,
+      "model_seconds": 55.073,
+      "action_seconds": 60.775,
+      "trial_seconds": 163.361,
+      "grader_seconds": 18.845,
+      "original_issues": [
+        "missing skill",
+        "no graded seeds"
+      ],
+      "hits": [],
+      "unpaired_action_tag": false
+    },
+    {
+      "job": "tem313b_claude-fable-5-2_find_particles_r3",
+      "task": "find_particles",
+      "status": "regraded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "regrade": "regrade_tem313b_claude-fable-5-2_find_particles_r3",
+      "sha256": "b0074a090b6b503423cf30dae404eb29316120ebf54e8e3d0a17302872c7e051",
+      "model": "claude-fable-5-2",
+      "repeat": 3,
+      "turns": 9,
+      "prompt_tokens": 142689,
+      "output_tokens": 36289,
+      "images": 3,
+      "transport_retries": 0,
+      "model_seconds": 384.727,
+      "action_seconds": 398.313,
+      "trial_seconds": 919.359,
+      "grader_seconds": 106.868,
+      "original_issues": [
+        "no graded seeds"
+      ],
+      "hits": [],
+      "regrade_seconds": 81.363,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 26.724,
+          "check_details": {
+            "true": 407,
+            "found": 197,
+            "matched": 53,
+            "f1": 0.17549668874172186
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 25.889,
+          "check_details": {
+            "true": 44,
+            "found": 24,
+            "matched": 10,
+            "f1": 0.29411764705882354
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 26.71,
+          "check_details": {
+            "true": 303,
+            "found": 86,
+            "matched": 70,
+            "f1": 0.3598971722365038
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 21.796,
+          "check_details": {
+            "true": 282,
+            "found": 162,
+            "matched": 63,
+            "f1": 0.28378378378378377
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 22.138,
+          "check_details": {
+            "true": 159,
+            "found": 37,
+            "matched": 21,
+            "f1": 0.2142857142857143
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 22.585,
+          "check_details": {
+            "true": 212,
+            "found": 128,
+            "matched": 36,
+            "f1": 0.21176470588235294
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313b_claude-opus-5-5_raster_count_r3",
+      "task": "raster_count",
+      "status": "graded",
+      "score": 0.97429,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "5925c42c3ab7da23f392c567919455ca8cef005a4a2f828e1678396352a29d9b",
+      "model": "claude-opus-5-5",
+      "repeat": 3,
+      "turns": 18,
+      "prompt_tokens": 351346,
+      "output_tokens": 28529,
+      "images": 14,
+      "transport_retries": 0,
+      "model_seconds": 264.399,
+      "action_seconds": 329.29,
+      "trial_seconds": 669.41,
+      "grader_seconds": 45.441,
+      "original_issues": [],
+      "hits": [],
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 8.073,
+          "check_details": {
+            "true": 231,
+            "count": 226,
+            "relative_error": 0.021645021645021644
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 8.061,
+          "check_details": {
+            "true": 208,
+            "count": 198,
+            "relative_error": 0.04807692307692308
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 7.626,
+          "check_details": {
+            "true": 230,
+            "count": 207,
+            "relative_error": 0.1
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 8.01,
+          "check_details": {
+            "true": 229,
+            "count": 221,
+            "relative_error": 0.034934497816593885
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 7.8,
+          "check_details": {
+            "true": 239,
+            "count": 220,
+            "relative_error": 0.0794979079497908
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 7.937,
+          "check_details": {
+            "true": 237,
+            "count": 234,
+            "relative_error": 0.012658227848101266
+          }
+        }
+      ]
+    }
+  ]
+}

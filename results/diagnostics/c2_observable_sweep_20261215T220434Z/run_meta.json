@@ -1,0 +1,19 @@
+{
+  "run_name": "c2_observable_sweep_20261215T220434Z",
+  "started_utc": "2026-12-15T22:04:34Z",
+  "git_sha": "03c5372",
+  "engine": "python",
+  "seeds": [
+    1,
+    2
+  ],
+  "max_wall_s": 600.0,
+  "min_sweep_scale_m": 2e-05,
+  "intensities": [
+    0.35,
+    0.85
+  ],
+  "frame_size": 512,
+  "exposure_s": 0.04,
+  "note": "Evaluator-only c2Aperture retained in harness receipts only."
+}

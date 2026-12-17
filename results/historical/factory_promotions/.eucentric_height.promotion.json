@@ -1,0 +1,17 @@
+{
+  "task": "eucentric_height",
+  "dev_score": 0.67757,
+  "dev_mean_seconds": 68.972,
+  "passed_all_dev": false,
+  "val_summary": {
+    "attempt_id": "eucentric_height_r2",
+    "val_score": 0.80171,
+    "val_pass_rate": 1.0,
+    "val_mean_seconds": 74.208,
+    "val_pass_all": true,
+    "val_receipt": "results/factory/factory_v2_eucentric_3role/eucentric_height/eucentric_height_r2_val.json"
+  },
+  "attempt_id": "eucentric_height_r2",
+  "git_sha": "03c5372",
+  "timestamp_utc": "2026-12-15T19:46:20Z"
+}

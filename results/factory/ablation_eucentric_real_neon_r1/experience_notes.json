@@ -1,0 +1,19 @@
+[
+  {
+    "id": "exp_001",
+    "timestamp_utc": "2026-12-15T19:58:20Z",
+    "task": "eucentric_height",
+    "source_attempt": "eucentric_height_r1",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "detector_saturation",
+      "zero_net_actuation"
+    ],
+    "note": "Before trusting tilt-pair registration, mask unilluminated and saturated pixels; a confident zero-lag peak that ignores a known Z or XY move means fixed-pattern lock, not eucentricity.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  }
+]

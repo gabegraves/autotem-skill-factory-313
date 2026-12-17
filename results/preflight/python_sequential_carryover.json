@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-14T22:43:45Z",
+  "provenance": "DIAGNOSTIC",
+  "engine": "python",
+  "mode": "official-sequential",
+  "specimen_override": null,
+  "split": "carryover_probe",
+  "splits_sha256": "49827f309eff627d5db4b67c682ec65c6c8b86b830c359a8ca30463e1edff2ce",
+  "seeds": [
+    1
+  ],
+  "requested_tasks": [
+    "eucentric_height",
+    "tem_autofocus",
+    "center_c2_aperture"
+  ],
+  "skills_path": "/tmp/autotem_carryover_ou7_2un_",
+  "official_5task_score": 0.0,
+  "subset_mean_score": 0.0,
+  "tasks_passing_all_seeds": 0,
+  "total_wall_seconds": 5.662,
+  "twin_startups": [
+    {
+      "engine": "python",
+      "port": 7534,
+      "link_port": 8787,
+      "workbench_port": null,
+      "boot_seconds": 0.588,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    }
+  ],
+  "tasks": {
+    "eucentric_height": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": false,
+      "mean_seconds": 0.954,
+      "compliance": {
+        "ok": true,
+        "path": "/tmp/autotem_carryover_ou7_2un_/eucentric_height.py",
+        "skill_meta": {
+          "name": "control_vendor_stage_z",
+          "task": "eucentric_height",
+          "instrument": "TEM",
+          "description": "Control baseline: invokes built-in AutoScript STAGE_Z beam-tilt autofocus.",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "eucentric_height",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 0.954,
+          "prep_seconds": 2.432,
+          "skill_path": "/tmp/autotem_carryover_ou7_2un_/eucentric_height.py",
+          "source_sha256_12": "31cbe9abb529",
+          "params": {},
+          "returned": {},
+          "error": "ApiException('ValueError: Beam-tilt autofocus: no specimen contrast in the field (hole, vacuum or no beam). Move to an area with specimen and try again.')",
+          "traceback_tail": "  File \".venv/lib/python3.12/site-packages/autoscript_tem_microscope_client/tem_microscope/_auto_functions.py\", line 36, in run_beam_tilt_auto_focus\n    call_response = self.__application_client._perform_call(call_request)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/autoscript_tem_microscope_client/tem_microscope_client.py\", line 244, in _perform_call\n    call_response = self.__endpoint.perform_call(call_request)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/autoscript_core/orc/engines.py\", line 206, in perform_call\n    raise api_exception\nautoscript_core.common.ApiException: ValueError: Beam-tilt autofocus: no specimen contrast in the field (hole, vacuum or no beam). Move to an area with specimen and try again.\n",
+          "check_error": null,
+          "check_details": {
+            "start_um": 44.8446883703582,
+            "end_um": 44.8446883703582
+          },
+          "metrics_before": {
+            "defocus_nm": 44844.6883703582,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "metrics_after": {
+            "defocus_nm": 44844.70739308669,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.023,
+                "op": "set",
+                "path": "m.optics.focusing.tem.focus",
+                "value": "0.0",
+                "elapsed_s": 0.023
+              }
+            ],
+            "calls_tail": []
+          }
+        }
+      ]
+    },
+    "tem_autofocus": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": false,
+      "mean_seconds": 0.09,
+      "compliance": {
+        "ok": true,
+        "path": "/tmp/autotem_carryover_ou7_2un_/tem_autofocus.py",
+        "skill_meta": {
+          "name": "control_defocus_zero",
+          "task": "tem_autofocus",
+          "instrument": "TEM",
+          "description": "Control baseline: sets nominal objective defocus to 0.0 m without imaging.",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "tem_autofocus",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 0.09,
+          "prep_seconds": 0.512,
+          "skill_path": "/tmp/autotem_carryover_ou7_2un_/tem_autofocus.py",
+          "source_sha256_12": "b81b639438d7",
+          "params": {},
+          "returned": {
+            "defocus_m": 0.0
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": 44847.69556794933
+          },
+          "metrics_before": {
+            "defocus_nm": 14841.699367062014,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "metrics_after": {
+            "defocus_nm": 44847.69339856643,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.09,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "0.0",
+                "elapsed_s": 0.09
+              }
+            ],
+            "calls_tail": []
+          }
+        }
+      ]
+    },
+    "center_c2_aperture": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": false,
+      "mean_seconds": 0.505,
+      "compliance": {
+        "ok": true,
+        "path": "/tmp/autotem_carryover_ou7_2un_/center_c2_aperture.py",
+        "skill_meta": {
+          "name": "control_vendor_c2",
+          "task": "center_c2_aperture",
+          "instrument": "TEM",
+          "description": "Control baseline: invokes built-in AutoScript RunApertureCentering(C2).",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "center_c2_aperture",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 0.505,
+          "prep_seconds": 0.285,
+          "skill_path": "/tmp/autotem_carryover_ou7_2un_/center_c2_aperture.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=1.6727608e-08)], message=AutoScript beam: done\n  iter 16: spread-beam offset 0.011\n  iter 15: spread-beam offset 0.011\n  iter 14: spread-beam offset 0.013\n  iter 13: spread-beam offset 0.013\n  iter 12: spread-beam offset 0.016\n  iter 11: spread-beam offset 0.017\n  iter 10: spread-beam offset 0.020)",
+            "c2_position_m": [
+              7.640165143646736e-06,
+              -4.268399119698065e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.5505067490929213,
+            "end": 0.4026281678783196
+          },
+          "metrics_before": {
+            "defocus_nm": 44844.6883703582,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "metrics_after": {
+            "defocus_nm": 44844.69627878293,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.4026281678783196,
+            "beamShift": 0.2328373474827186,
+            "c2Stig": 0.5905133694643154
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.483,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.483
+              }
+            ],
+            "calls_tail": []
+          }
+        }
+      ]
+    }
+  }
+}

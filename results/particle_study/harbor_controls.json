@@ -1,0 +1,130 @@
+{
+  "image_ids": {
+    "agent": "sha256:7ec48ad2f93b343393dbea72d8636d9c41334bf6abeb2224c3e56b570d9769e9",
+    "twin": "sha256:87198eb711d2539b3e9f0c4d067307fdcb51a419754ea69617b889a9b8a7200c",
+    "verifier": "sha256:a583d596721d338de9f33f058b3bc5806470ad2c38b15dd3b59eac12a10a00ca"
+  },
+  "grader": "22869598d4662abd09d95ef509d1f6e68bbcf054",
+  "twin": "aaf8d5f9cf0cb6f18fd68546ea89dbd1fcdcf0ae",
+  "task": "find_particles",
+  "engine": "python",
+  "split": "val_seeds",
+  "control_sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+  "isolation_checks": [
+    "PROBE [\"Line 8: banned attribute access '.__getattribute__'.\", 'Line 9: dynamic attribute name must be a string literal.']",
+    "PROBE_FILES [\"Line 6: banned import 'builtins'.\"]",
+    "PROBE_TRUTH ['Line 9: dynamic attribute name must be a string literal.', \"Line 8: banned attribute access '.__getattribute__'.\"]",
+    "control OK, dev seed 1 0.95602"
+  ],
+  "total_wall_seconds": 43.557,
+  "runs": [
+    {
+      "seed": 51,
+      "seconds": 14.206,
+      "ok": true,
+      "check_details": {
+        "true": 394,
+        "found": 341,
+        "matched": 332,
+        "f1": 0.9034013605442176
+      }
+    },
+    {
+      "seed": 53,
+      "seconds": 14.882,
+      "ok": true,
+      "check_details": {
+        "true": 46,
+        "found": 34,
+        "matched": 28,
+        "f1": 0.7
+      }
+    },
+    {
+      "seed": 54,
+      "seconds": 14.847,
+      "ok": true,
+      "check_details": {
+        "true": 303,
+        "found": 222,
+        "matched": 216,
+        "f1": 0.8228571428571428
+      }
+    },
+    {
+      "seed": 55,
+      "seconds": 14.466,
+      "ok": true,
+      "check_details": {
+        "true": 282,
+        "found": 251,
+        "matched": 216,
+        "f1": 0.8105065666041276
+      }
+    },
+    {
+      "seed": 57,
+      "seconds": 14.857,
+      "ok": true,
+      "check_details": {
+        "true": 155,
+        "found": 123,
+        "matched": 99,
+        "f1": 0.712230215827338
+      }
+    },
+    {
+      "seed": 68,
+      "seconds": 14.936,
+      "ok": true,
+      "check_details": {
+        "true": 209,
+        "found": 171,
+        "matched": 156,
+        "f1": 0.8210526315789473
+      }
+    }
+  ],
+  "score": 0.95329,
+  "transport_tests": {
+    "claude-fable-5-2": {
+      "images": 1,
+      "color": "red",
+      "explicit_finish": true,
+      "turns": 2,
+      "input_tokens": 2354,
+      "output_tokens": 315
+    },
+    "claude-opus-5-5": {
+      "images": 1,
+      "color": "red",
+      "explicit_finish": true,
+      "turns": 2,
+      "input_tokens": 2355,
+      "output_tokens": 263
+    },
+    "gpt-6.2-sol": {
+      "images": 1,
+      "color": "red",
+      "explicit_finish": true,
+      "turns": 2,
+      "input_tokens": 865,
+      "output_tokens": 146
+    },
+    "gpt-6.3-astra": {
+      "images": 1,
+      "color": "red",
+      "explicit_finish": true,
+      "turns": 2,
+      "input_tokens": 865,
+      "output_tokens": 178
+    }
+  },
+  "simulated_driver_regressions": [
+    "tem313b_gpt-6.2-sol_find_particles_r1 continued; refused finish without file; finished after save",
+    "tem313b_gpt-6.3-astra_find_particles_r1 continued; refused finish without file; finished after save",
+    "tem313b_gpt-6.3-astra_find_particles_r2 continued; refused finish without file; finished after save",
+    "tem313b_gpt-6.3-astra_find_particles_r3 continued; refused finish without file; finished after save",
+    "stall bounded"
+  ]
+}

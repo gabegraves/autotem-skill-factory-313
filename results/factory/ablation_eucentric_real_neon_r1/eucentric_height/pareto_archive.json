@@ -1,0 +1,20 @@
+{
+  "best_official": null,
+  "frontier": [],
+  "candidates": [
+    {
+      "attempt_id": "eucentric_height_baseline",
+      "task": "eucentric_height",
+      "code_path": "results/baselines/oneshot_codex_gpt63astra_dev6/skills/eucentric_height.py",
+      "code_sha12": "c9c93d662aa0",
+      "dev_pass_rate": 0.0,
+      "dev_mean_seconds": 25.011,
+      "dev_score": 0.0,
+      "passed_all_dev": false,
+      "val_score": null,
+      "val_pass_rate": null,
+      "stage": "seed_baseline",
+      "timestamp_utc": "2026-12-15T19:56:57Z"
+    }
+  ]
+}

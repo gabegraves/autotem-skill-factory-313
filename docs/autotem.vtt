@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.380 --> 00:00:02.680
+This is a simulated electron microscope
+
+00:00:02.680 --> 00:00:06.800
+with a built-in routine that says it's aligned correctly.
+
+00:00:06.800 --> 00:00:09.200
+In this case, the aperture error
+
+00:00:09.200 --> 00:00:11.673
+was over four times the limit.
+
+00:00:12.033 --> 00:00:13.513
+The aperture is a small hole
+
+00:00:13.513 --> 00:00:16.964
+that selects part of the electron beam.
+
+00:00:17.200 --> 00:00:19.320
+In our project, AutoTEM,
+
+00:00:19.320 --> 00:00:22.340
+we let a language model write Python procedures
+
+00:00:22.340 --> 00:00:26.383
+and try them out on a simulated electron microscope.
+
+00:00:26.767 --> 00:00:29.587
+We tried Chloe's test on an old simulator.
+
+00:00:29.587 --> 00:00:32.507
+We held the aperture still and moved the beam sideways
+
+00:00:32.507 --> 00:00:34.387
+to see what happens to the centre
+
+00:00:34.387 --> 00:00:36.620
+when you change the brightness.
+
+00:00:36.833 --> 00:00:38.773
+The two pictures shown have centres
+
+00:00:38.773 --> 00:00:40.693
+separated by less than a pixel
+
+00:00:40.693 --> 00:00:44.686
+and are equally dark as with the beam off.
+
+00:00:45.067 --> 00:00:46.427
+The first repair failed.
+
+00:00:46.427 --> 00:00:49.407
+The software forwards the incorrect code,
+
+00:00:49.407 --> 00:00:51.247
+error size, and image analysis
+
+00:00:51.247 --> 00:00:53.704
+to the model again for another try.
+
+00:00:53.967 --> 00:00:55.827
+We instead measured the beam position
+
+00:00:55.827 --> 00:00:57.387
+at two camera lengths,
+
+00:00:57.387 --> 00:00:59.831
+and all six checks passed.
+
+00:01:00.033 --> 00:01:01.313
+You can see from the plot
+
+00:01:01.313 --> 00:01:03.373
+that at the longer camera length
+
+00:01:03.373 --> 00:01:06.193
+the tilted beam will drift further on the detector
+
+00:01:06.193 --> 00:01:09.697
+and that the fixed image shift stays the same.
+
+00:01:09.933 --> 00:01:13.053
+Then we run the procedure without the language model.
+
+00:01:13.053 --> 00:01:16.393
+We use a sequence of seven camera images
+
+00:01:16.393 --> 00:01:19.549
+and the procedure moves the aperture.
+
+00:01:19.867 --> 00:01:24.010
+We deliberately displace the aperture by a known distance.
+
+00:01:24.400 --> 00:01:28.270
+The built-in routine missed the tolerance every time.
+
+00:01:28.270 --> 00:01:30.799
+Our procedure passed all six.
+
+00:01:31.033 --> 00:01:34.953
+We had four models attempt five problems, three times each.
+
+00:01:34.953 --> 00:01:37.733
+Each model had to write code from scratch.
+
+00:01:37.733 --> 00:01:39.373
+Out of sixty attempts,
+
+00:01:39.373 --> 00:01:42.376
+thirty eight passed all six tests.
+
+00:01:42.667 --> 00:01:46.977
+The factory loop developed or improved four of five procedures.
+
+00:01:46.977 --> 00:01:49.427
+We implemented the particle locator separately,
+
+00:01:49.427 --> 00:01:52.042
+after six failed repairs.
+
+00:01:52.300 --> 00:01:54.540
+All 30 checks passed in both runs.
+
+00:01:54.540 --> 00:01:57.734
+No physical microscope tests were performed.

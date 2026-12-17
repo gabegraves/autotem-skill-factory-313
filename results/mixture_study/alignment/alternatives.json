@@ -1,0 +1,230 @@
+{
+  "units": "nm",
+  "needle_columns": [
+    "signed",
+    "weak_peak_absolute",
+    "wide_band",
+    "absolute_after_bandpass"
+  ],
+  "dev_change_columns": [
+    "weak_peak_absolute",
+    "wide_band",
+    "absolute_after_bandpass"
+  ],
+  "measurement": "Magnitude of the median coordinate residual on needle frames. On the other 30 surveys, distance from the original first-tile origin.",
+  "choices": "We used these recorded development surveys to choose a registration method.",
+  "needle_bias_nm": {
+    "old_i0_s1": [
+      3.56,
+      3.56,
+      21.01,
+      18.97
+    ],
+    "old_i1_s2": [
+      0.25,
+      0.25,
+      0.35,
+      0.79
+    ],
+    "old_i2_s4": [
+      1.46,
+      1.46,
+      1.65,
+      2.08
+    ],
+    "old_i3_s12": [
+      1.25,
+      1.25,
+      1.76,
+      0.24
+    ],
+    "old_i4_s20": [
+      1.14,
+      1.14,
+      14.82,
+      6.08
+    ],
+    "old_i5_s26": [
+      2.4,
+      2.4,
+      2.94,
+      2.73
+    ],
+    "old_i6_s57": [
+      16.56,
+      2.65,
+      4.52,
+      2561.77
+    ],
+    "old_i7_s57": [
+      17.79,
+      1.61,
+      2.32,
+      2716.73
+    ],
+    "old_i8_s57": [
+      15.4,
+      3.14,
+      4.43,
+      2822.6
+    ],
+    "old_i9_s57": [
+      18.97,
+      1.64,
+      1.36,
+      2315.46
+    ]
+  },
+  "dev_changes_nm": {
+    "powder_t40_s1": [
+      0.0,
+      14.266,
+      16.173
+    ],
+    "powder_t40_s12": [
+      0.0,
+      1.028,
+      0.396
+    ],
+    "powder_t40_s2": [
+      0.0,
+      0.618,
+      1.109
+    ],
+    "powder_t40_s20": [
+      0.0,
+      12.865,
+      14.074
+    ],
+    "powder_t40_s26": [
+      0.0,
+      0.452,
+      1.287
+    ],
+    "powder_t40_s4": [
+      0.0,
+      0.083,
+      0.574
+    ],
+    "powder_t8_s1": [
+      0.0,
+      0.923,
+      0.722
+    ],
+    "powder_t8_s12": [
+      0.0,
+      0.512,
+      0.243
+    ],
+    "powder_t8_s2": [
+      0.0,
+      0.4,
+      0.34
+    ],
+    "powder_t8_s20": [
+      0.0,
+      0.48,
+      0.327
+    ],
+    "powder_t8_s26": [
+      0.0,
+      0.722,
+      0.516
+    ],
+    "powder_t8_s4": [
+      0.0,
+      0.565,
+      0.606
+    ],
+    "off_MgO_Au_ZnO_powder_s1": [
+      0.0,
+      4.846,
+      3.824
+    ],
+    "off_MgO_Au_ZnO_powder_s12": [
+      0.0,
+      0.471,
+      0.196
+    ],
+    "off_MgO_Au_ZnO_powder_s2": [
+      0.0,
+      0.464,
+      0.446
+    ],
+    "off_MgO_Au_ZnO_powder_s20": [
+      0.0,
+      2.575,
+      2.356
+    ],
+    "off_MgO_Au_ZnO_powder_s26": [
+      0.0,
+      0.4,
+      0.338
+    ],
+    "off_MgO_Au_ZnO_powder_s4": [
+      0.0,
+      0.707,
+      0.236
+    ],
+    "tr_Ag_nanoprisms_s12": [
+      0.0,
+      0.524,
+      0.279
+    ],
+    "tr_Ag_nanoprisms_s2": [
+      0.0,
+      0.701,
+      0.605
+    ],
+    "tr_Ag_nanoprisms_s4": [
+      0.0,
+      0.09,
+      0.38
+    ],
+    "tr_FeOx_core_shell_s12": [
+      0.0,
+      0.518,
+      0.544
+    ],
+    "tr_FeOx_core_shell_s2": [
+      0.0,
+      0.4,
+      1.636
+    ],
+    "tr_MgO_cubes_on_lacey_s12": [
+      0.0,
+      1.042,
+      0.11
+    ],
+    "tr_MgO_cubes_on_lacey_s2": [
+      0.0,
+      0.33,
+      0.442
+    ],
+    "tr_MgO_cubes_on_lacey_s4": [
+      0.0,
+      0.799,
+      0.706
+    ],
+    "tr_MgO_small_cubes_s12": [
+      0.0,
+      1.77,
+      2818.204
+    ],
+    "tr_MgO_small_cubes_s2": [
+      0.0,
+      4.614,
+      2164.704
+    ],
+    "tr_needles_on_holey_s20": [
+      1.785,
+      20.362,
+      2749.104
+    ],
+    "tr_needles_on_holey_s26": [
+      0.0,
+      3.354,
+      2.462
+    ]
+  }
+}

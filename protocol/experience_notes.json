@@ -1,0 +1,187 @@
+[
+  {
+    "id": "exp_001",
+    "timestamp_utc": "2026-12-15T19:16:56Z",
+    "task": "eucentric_height",
+    "source_attempt": "eucentric_height_r1",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "detector_saturation",
+      "zero_net_actuation"
+    ],
+    "note": "Before trusting any image-shift registration, mask out camera-fixed features (clipped beam edges, saturated pixels) and confirm with a known stage translation; a confident near-zero shift usually means the registration locked onto the beam, not the specimen.",
+    "status": "validated",
+    "val_score_before": 0.0,
+    "val_score_after": 0.80171,
+    "val_delta": 0.80171
+  },
+  {
+    "id": "exp_002",
+    "timestamp_utc": "2026-12-15T19:24:41Z",
+    "task": "eucentric_height",
+    "source_attempt": "eucentric_height_r2",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "zero_net_actuation"
+    ],
+    "note": "When height is far off, it is also far out of focus. Find eucentric height first at low magnification with a condensed beam and coarse tilt parallax, and never let a fine registration gate block the first Z move.",
+    "status": "validated",
+    "val_score_before": 0.0,
+    "val_score_after": 0.80171,
+    "val_delta": 0.80171
+  },
+  {
+    "id": "exp_003",
+    "timestamp_utc": "2026-12-15T19:37:11Z",
+    "task": "eucentric_height",
+    "source_attempt": "eucentric_height_r3",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "residual_calibration_error",
+      "slow_wall_budget"
+    ],
+    "note": "Parallax per \u00b5m of height is 2\u00b7sin\u03b1. After a coarse Z correction, raise tilt to at least 3\u20136\u00b0 to resolve sub-\u00b5m residuals, and never declare convergence from sub-degree tilts.",
+    "status": "rejected",
+    "val_score_before": 0.0,
+    "val_score_after": 0.80171,
+    "val_delta": 0.80171
+  },
+  {
+    "id": "exp_004",
+    "timestamp_utc": "2026-12-16T00:57:31Z",
+    "task": "center_c2_aperture",
+    "source_attempt": "center_c2_aperture_r1",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "detector_saturation",
+      "zero_net_actuation",
+      "residual_aperture_error",
+      "slow_wall_budget",
+      "wrong_direction_or_divergence"
+    ],
+    "note": "Measure beam-disc centers only when the whole unsaturated disc sits inside the FOV (conserved integrated counts, no border contact); otherwise lower magnification or narrow the C2 range.",
+    "status": "validated",
+    "val_score_before": 0.0,
+    "val_score_after": 0.97646,
+    "val_delta": 0.97646
+  },
+  {
+    "id": "exp_005",
+    "timestamp_utc": "2026-12-16T01:04:31Z",
+    "task": "center_c2_aperture",
+    "source_attempt": "center_c2_aperture_r2",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "residual_aperture_error"
+    ],
+    "note": "Zero intensity wobble finds the aperture axis only after C2 astigmatism and beam shift are nulled; correct and re-check those couplings, then confirm the null stays put under perturbation.",
+    "status": "validated",
+    "val_score_before": 0.0,
+    "val_score_after": 0.97646,
+    "val_delta": 0.97646
+  },
+  {
+    "id": "exp_006",
+    "timestamp_utc": "2026-12-16T01:25:30Z",
+    "task": "find_particles",
+    "source_attempt": "find_particles_r1",
+    "analyst_model": "claude-cli:claude-fable-5-2:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "detector_saturation",
+      "severe_underdetection",
+      "slow_wall_budget",
+      "coordinate_or_scale_mismatch"
+    ],
+    "note": "Verify the beam overfills the camera (corner/centre intensity >0.7, no saturation) before registering or detecting; a stationary beam edge otherwise corrupts correlation, thresholds and coverage.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  },
+  {
+    "id": "exp_007",
+    "timestamp_utc": "2026-12-16T01:40:45Z",
+    "task": "find_particles",
+    "source_attempt": "find_particles_r2",
+    "analyst_model": "claude-cli:claude-fable-5-2:high",
+    "failure_tags": [
+      "severe_underdetection",
+      "coordinate_or_scale_mismatch",
+      "slow_wall_budget"
+    ],
+    "note": "When contrast\u00d7\u221amean stays constant across exposures the frame is pure shot noise: gain particle contrast (underfocus, magnification, matched filter) first, and accept only detections that repeat across stage-shifted overlaps.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  },
+  {
+    "id": "exp_008",
+    "timestamp_utc": "2026-12-16T01:57:51Z",
+    "task": "find_particles",
+    "source_attempt": "find_particles_r3",
+    "analyst_model": "claude-cli:claude-fable-5-2:high",
+    "failure_tags": [
+      "low_specimen_signal_or_blank_hole",
+      "severe_underdetection"
+    ],
+    "note": "Determine contrast polarity from the first frame and set exposure on particle-peak SNR; mean background brightness and lit-fraction gates are meaningless when the background is dark.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  },
+  {
+    "id": "exp_009",
+    "timestamp_utc": "2026-12-16T02:05:39Z",
+    "task": "find_particles",
+    "source_attempt": "find_particles_r1",
+    "analyst_model": "claude-cli:claude-fable-5-2:high",
+    "failure_tags": [
+      "runtime_exception",
+      "severe_underdetection"
+    ],
+    "note": "Image at the delivered optics before touching any optional API, and report detections from every usable frame; calibration refines coordinates but must never gate output.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  },
+  {
+    "id": "exp_010",
+    "timestamp_utc": "2026-12-16T02:16:37Z",
+    "task": "find_particles",
+    "source_attempt": "find_particles_r2",
+    "analyst_model": "claude-cli:claude-fable-5-2:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "detector_saturation",
+      "severe_underdetection",
+      "coordinate_or_scale_mismatch"
+    ],
+    "note": "Measure the stage-to-camera matrix from small moves with enough dose, require unity gain and closure, and never fall back to assuming image axes equal stage axes.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  },
+  {
+    "id": "exp_011",
+    "timestamp_utc": "2026-12-16T02:31:18Z",
+    "task": "find_particles",
+    "source_attempt": "find_particles_r3",
+    "analyst_model": "claude-cli:claude-fable-5-2:high",
+    "failure_tags": [
+      "severe_underdetection"
+    ],
+    "note": "Never gate the whole answer on a fragile verification: at ~1% particle contrast, emit detections using readback-stage plus pixel-size geometry, and treat registration checks as refinements with fallbacks.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  }
+]

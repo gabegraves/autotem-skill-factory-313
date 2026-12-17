@@ -1,0 +1,25 @@
+[
+  {
+    "task": "center_c2_aperture",
+    "git_sha": "9634488",
+    "best_attempt_id": "center_c2_aperture_r2",
+    "best_dev_score": 0.97582,
+    "val_summary": {
+      "attempt_id": "center_c2_aperture_r2",
+      "val_score": 0.97646,
+      "val_pass_rate": 1.0,
+      "val_mean_seconds": 7.241,
+      "val_pass_all": true,
+      "val_receipt": "results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r2_val.json"
+    },
+    "promoted_path": "results/factory/factory_v2_c2_3role/promoted_provisional/center_c2_aperture.py",
+    "total_llm_calls": 2,
+    "total_specialist_calls": 3,
+    "total_input_tokens": 7361175,
+    "total_output_tokens": 45642,
+    "total_twin_seconds": 156.581,
+    "log_path": "results/factory/factory_v2_c2_3role/center_c2_aperture/factory_log.jsonl",
+    "pareto_path": "results/factory/factory_v2_c2_3role/center_c2_aperture/pareto_archive.json",
+    "experience_bank_path": "protocol/experience_notes.json"
+  }
+]

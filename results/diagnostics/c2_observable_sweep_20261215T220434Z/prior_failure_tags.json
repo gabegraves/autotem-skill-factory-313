@@ -1,0 +1,175 @@
+{
+  "baseline": [
+    {
+      "seed": 1,
+      "ok": false,
+      "check_details": {
+        "start": 0.5505067490929213,
+        "end": 0.5505067490929213
+      },
+      "n_images": 36,
+      "failure_tags": [
+        "illuminated_fov_clipping",
+        "detector_saturation",
+        "zero_net_actuation"
+      ]
+    },
+    {
+      "seed": 2,
+      "ok": false,
+      "check_details": {
+        "start": 1.2578930890677604,
+        "end": 0.7160867526685857
+      },
+      "n_images": 52,
+      "failure_tags": [
+        "illuminated_fov_clipping",
+        "detector_saturation",
+        "residual_aperture_error",
+        "slow_wall_budget"
+      ]
+    },
+    {
+      "seed": 4,
+      "ok": false,
+      "check_details": {
+        "start": 0.6241338728953802,
+        "end": 0.9722387496820353
+      },
+      "n_images": 34,
+      "failure_tags": [
+        "illuminated_fov_clipping",
+        "detector_saturation",
+        "wrong_direction_or_divergence"
+      ]
+    },
+    {
+      "seed": 12,
+      "ok": false,
+      "check_details": {
+        "start": 0.18033096886340882,
+        "end": 0.18033096886340882
+      },
+      "n_images": 35,
+      "failure_tags": [
+        "illuminated_fov_clipping",
+        "detector_saturation",
+        "zero_net_actuation"
+      ]
+    },
+    {
+      "seed": 20,
+      "ok": false,
+      "check_details": {
+        "start": 1.127682195184912,
+        "end": 1.127682195184912
+      },
+      "n_images": 40,
+      "failure_tags": [
+        "illuminated_fov_clipping",
+        "detector_saturation",
+        "zero_net_actuation",
+        "slow_wall_budget"
+      ]
+    },
+    {
+      "seed": 26,
+      "ok": false,
+      "check_details": {
+        "start": 0.4714064582883422,
+        "end": 0.4714064582883422
+      },
+      "n_images": 48,
+      "failure_tags": [
+        "illuminated_fov_clipping",
+        "detector_saturation",
+        "zero_net_actuation",
+        "slow_wall_budget"
+      ]
+    }
+  ],
+  "r1_smoke": [
+    {
+      "seed": 1,
+      "ok": false,
+      "check_details": {
+        "start": 0.5505067490929213,
+        "end": 0.3809956821627322
+      },
+      "n_images": 0,
+      "failure_tags": [
+        "no_images_acquired",
+        "residual_aperture_error"
+      ]
+    },
+    {
+      "seed": 2,
+      "ok": false,
+      "check_details": {
+        "start": 1.2578930890677602,
+        "end": 0.634890480170077
+      },
+      "n_images": 0,
+      "failure_tags": [
+        "no_images_acquired",
+        "residual_aperture_error"
+      ]
+    }
+  ],
+  "r2_smoke": [
+    {
+      "seed": 1,
+      "ok": false,
+      "check_details": {
+        "start": 0.5505067490929213,
+        "end": 0.3809956821627322
+      },
+      "n_images": 0,
+      "failure_tags": [
+        "no_images_acquired",
+        "residual_aperture_error"
+      ]
+    },
+    {
+      "seed": 2,
+      "ok": false,
+      "check_details": {
+        "start": 1.2578930890677602,
+        "end": 0.634890480170077
+      },
+      "n_images": 0,
+      "failure_tags": [
+        "no_images_acquired",
+        "residual_aperture_error"
+      ]
+    }
+  ],
+  "r3_smoke": [
+    {
+      "seed": 1,
+      "ok": false,
+      "check_details": {
+        "start": 0.5505067490929213,
+        "end": 0.5505067490929213
+      },
+      "n_images": 0,
+      "failure_tags": [
+        "no_images_acquired",
+        "zero_net_actuation"
+      ]
+    },
+    {
+      "seed": 2,
+      "ok": false,
+      "check_details": {
+        "start": 1.2578930890677602,
+        "end": 1.2578930890677602
+      },
+      "n_images": 0,
+      "failure_tags": [
+        "no_images_acquired",
+        "zero_net_actuation"
+      ]
+    }
+  ]
+}

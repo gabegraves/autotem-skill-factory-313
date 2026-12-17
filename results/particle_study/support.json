@@ -1,0 +1,611 @@
+{
+  "started_at": "2026-12-17T11:50:29.302131+00:00",
+  "runner": "536ba91",
+  "grader": "2286959",
+  "twin": "aaf8d5f",
+  "recipe": {
+    "type": "powder",
+    "seed": 7,
+    "number_per_um2": 12,
+    "fraction_basis": "number",
+    "support": {
+      "kind": "lacey",
+      "hole_um": 1.0,
+      "strand_nm": 40,
+      "filled_fraction": 0.04
+    },
+    "phases": [
+      {
+        "material": "MgO",
+        "fraction": 0.4,
+        "shape": "cube",
+        "size_nm": 25,
+        "orientation": "facet"
+      },
+      {
+        "material": "Au",
+        "fraction": 0.3,
+        "shape": "sphere",
+        "size_nm": 25
+      },
+      {
+        "material": "ZnO",
+        "fraction": 0.3,
+        "shape": "rod",
+        "size_nm": 20,
+        "aspect": 6
+      }
+    ]
+  },
+  "engine": "chrome",
+  "batches": [
+    {
+      "version": "baseline",
+      "thickness_nm": 8,
+      "wall_seconds": 73.702,
+      "runs": [
+        {
+          "seed": 51,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 28.787,
+          "task": "find_particles",
+          "sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+          "check_details": {
+            "true": 233,
+            "found": 34,
+            "matched": 34,
+            "precision": 1.0,
+            "recall": 0.1459,
+            "f1": 0.2547
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 24.021,
+          "task": "find_particles",
+          "sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+          "check_details": {
+            "true": 5,
+            "found": 5,
+            "matched": 2,
+            "precision": 0.4,
+            "recall": 0.4,
+            "f1": 0.4
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 28.113,
+          "task": "find_particles",
+          "sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+          "check_details": {
+            "true": 9,
+            "found": 8,
+            "matched": 2,
+            "precision": 0.25,
+            "recall": 0.2222,
+            "f1": 0.2353
+          }
+        },
+        {
+          "seed": 51,
+          "params": {
+            "region_nm": [
+              -1980.3734623425685,
+              -2109.525900039116,
+              19.626537657431527,
+              -109.5259000391161
+            ]
+          },
+          "ok": false,
+          "seconds": 30.874,
+          "task": "raster_count",
+          "sha256": "b92e4fff95e5e6064f27ef75f1f53f793dc1a246b3adcb1168768fcd9d95259b",
+          "check_details": {
+            "true": 34,
+            "count": 145,
+            "relative_error": 3.2647
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "region_nm": [
+              -1675.4912353960192,
+              732.3546544801056,
+              324.5087646039808,
+              2732.3546544801056
+            ]
+          },
+          "ok": false,
+          "seconds": 28.938,
+          "task": "raster_count",
+          "sha256": "b92e4fff95e5e6064f27ef75f1f53f793dc1a246b3adcb1168768fcd9d95259b",
+          "check_details": {
+            "true": 42,
+            "count": 276,
+            "relative_error": 5.5714
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "region_nm": [
+              -2681.3841122143613,
+              -690.2411609389978,
+              -681.3841122143613,
+              1309.7588390610022
+            ]
+          },
+          "ok": false,
+          "seconds": 28.619,
+          "task": "raster_count",
+          "sha256": "b92e4fff95e5e6064f27ef75f1f53f793dc1a246b3adcb1168768fcd9d95259b",
+          "check_details": {
+            "true": 47,
+            "count": 212,
+            "relative_error": 3.5106
+          }
+        }
+      ]
+    },
+    {
+      "version": "current",
+      "thickness_nm": 8,
+      "wall_seconds": 90.183,
+      "runs": [
+        {
+          "seed": 51,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": true,
+          "seconds": 40.253,
+          "task": "find_particles",
+          "sha256": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+          "check_details": {
+            "true": 233,
+            "found": 177,
+            "matched": 172,
+            "precision": 0.9718,
+            "recall": 0.7382,
+            "f1": 0.839
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": true,
+          "seconds": 37.248,
+          "task": "find_particles",
+          "sha256": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+          "check_details": {
+            "true": 5,
+            "found": 5,
+            "matched": 3,
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 33.287,
+          "task": "find_particles",
+          "sha256": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+          "check_details": {
+            "true": 9,
+            "found": 5,
+            "matched": 4,
+            "precision": 0.8,
+            "recall": 0.4444,
+            "f1": 0.5714
+          }
+        },
+        {
+          "seed": 51,
+          "params": {
+            "region_nm": [
+              -1980.3734623425685,
+              -2109.525900039116,
+              19.626537657431527,
+              -109.5259000391161
+            ]
+          },
+          "ok": false,
+          "seconds": 35.39,
+          "task": "raster_count",
+          "sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+          "check_details": {
+            "true": 34,
+            "count": 23,
+            "relative_error": 0.3235
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "region_nm": [
+              -1675.4912353960192,
+              732.3546544801056,
+              324.5087646039808,
+              2732.3546544801056
+            ]
+          },
+          "ok": true,
+          "seconds": 32.856,
+          "task": "raster_count",
+          "sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+          "check_details": {
+            "true": 42,
+            "count": 38,
+            "relative_error": 0.0952
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "region_nm": [
+              -2681.3841122143613,
+              -690.2411609389978,
+              -681.3841122143613,
+              1309.7588390610022
+            ]
+          },
+          "ok": false,
+          "seconds": 32.094,
+          "task": "raster_count",
+          "sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+          "check_details": {
+            "true": 47,
+            "count": 29,
+            "relative_error": 0.383
+          }
+        }
+      ]
+    },
+    {
+      "version": "baseline",
+      "thickness_nm": 40,
+      "wall_seconds": 56.67,
+      "runs": [
+        {
+          "seed": 51,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 21.029,
+          "task": "find_particles",
+          "sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+          "check_details": {
+            "true": 233,
+            "found": 0,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 19.689,
+          "task": "find_particles",
+          "sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+          "check_details": {
+            "true": 5,
+            "found": 0,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 20.265,
+          "task": "find_particles",
+          "sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4",
+          "check_details": {
+            "true": 9,
+            "found": 1,
+            "matched": 1,
+            "precision": 1.0,
+            "recall": 0.1111,
+            "f1": 0.2
+          }
+        },
+        {
+          "seed": 51,
+          "params": {
+            "region_nm": [
+              -1980.3734623425685,
+              -2109.525900039116,
+              19.626537657431527,
+              -109.5259000391161
+            ]
+          },
+          "ok": false,
+          "seconds": 22.884,
+          "task": "raster_count",
+          "sha256": "b92e4fff95e5e6064f27ef75f1f53f793dc1a246b3adcb1168768fcd9d95259b",
+          "check_details": {
+            "true": 34,
+            "count": 64,
+            "relative_error": 0.8824
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "region_nm": [
+              -1675.4912353960192,
+              732.3546544801056,
+              324.5087646039808,
+              2732.3546544801056
+            ]
+          },
+          "ok": false,
+          "seconds": 23.037,
+          "task": "raster_count",
+          "sha256": "b92e4fff95e5e6064f27ef75f1f53f793dc1a246b3adcb1168768fcd9d95259b",
+          "check_details": {
+            "true": 42,
+            "count": 156,
+            "relative_error": 2.7143
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "region_nm": [
+              -2681.3841122143613,
+              -690.2411609389978,
+              -681.3841122143613,
+              1309.7588390610022
+            ]
+          },
+          "ok": false,
+          "seconds": 22.151,
+          "task": "raster_count",
+          "sha256": "b92e4fff95e5e6064f27ef75f1f53f793dc1a246b3adcb1168768fcd9d95259b",
+          "check_details": {
+            "true": 47,
+            "count": 98,
+            "relative_error": 1.0851
+          }
+        }
+      ]
+    },
+    {
+      "version": "current",
+      "thickness_nm": 40,
+      "wall_seconds": 61.101,
+      "runs": [
+        {
+          "seed": 51,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "ok": false,
+          "seconds": 24.743,
+          "task": "find_particles",
+          "sha256": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+          "check_details": {
+            "true": 233,
+            "found": 100,
+            "matched": 98,
+            "precision": 0.98,
+            "recall": 0.4206,
+            "f1": 0.5886
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 25.014,
+          "task": "find_particles",
+          "sha256": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+          "check_details": {
+            "true": 5,
+            "found": 0,
+            "matched": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "ok": false,
+          "seconds": 24.579,
+          "task": "find_particles",
+          "sha256": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+          "check_details": {
+            "true": 9,
+            "found": 4,
+            "matched": 3,
+            "precision": 0.75,
+            "recall": 0.3333,
+            "f1": 0.4615
+          }
+        },
+        {
+          "seed": 51,
+          "params": {
+            "region_nm": [
+              -1980.3734623425685,
+              -2109.525900039116,
+              19.626537657431527,
+              -109.5259000391161
+            ]
+          },
+          "ok": true,
+          "seconds": 22.859,
+          "task": "raster_count",
+          "sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+          "check_details": {
+            "true": 34,
+            "count": 33,
+            "relative_error": 0.0294
+          }
+        },
+        {
+          "seed": 53,
+          "params": {
+            "region_nm": [
+              -1675.4912353960192,
+              732.3546544801056,
+              324.5087646039808,
+              2732.3546544801056
+            ]
+          },
+          "ok": true,
+          "seconds": 22.799,
+          "task": "raster_count",
+          "sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+          "check_details": {
+            "true": 42,
+            "count": 40,
+            "relative_error": 0.0476
+          }
+        },
+        {
+          "seed": 54,
+          "params": {
+            "region_nm": [
+              -2681.3841122143613,
+              -690.2411609389978,
+              -681.3841122143613,
+              1309.7588390610022
+            ]
+          },
+          "ok": true,
+          "seconds": 22.648,
+          "task": "raster_count",
+          "sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+          "check_details": {
+            "true": 47,
+            "count": 41,
+            "relative_error": 0.1277
+          }
+        }
+      ]
+    }
+  ]
+}

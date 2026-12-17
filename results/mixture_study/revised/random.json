@@ -1,0 +1,405 @@
+{
+  "panel": "random",
+  "runner": "8f8c0a6",
+  "started_at": "2026-12-17T12:58:36.480599+00:00",
+  "mode": "transfer",
+  "engine": "chrome",
+  "task": "find_particles",
+  "grader": "2286959",
+  "twin": "aaf8d5f",
+  "sha256": "80100c7b2417ccf76aeaf5e2cbd0655f7f261a7faebc1024f0b5d7c521797419",
+  "workers": 3,
+  "total_wall_seconds": 313.081,
+  "runs": [
+    {
+      "seed": 51,
+      "specimen": "FeOx_core_shell",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 32.362,
+      "check_details": {
+        "specimen": "FeOx_core_shell",
+        "true": 100,
+        "found": 78,
+        "matched": 74,
+        "precision": 0.9487,
+        "recall": 0.74,
+        "f1": 0.8315
+      },
+      "frames": 5
+    },
+    {
+      "seed": 53,
+      "specimen": "FeOx_core_shell",
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 28.87,
+      "check_details": {
+        "specimen": "FeOx_core_shell",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 54,
+      "specimen": "FeOx_core_shell",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 32.762,
+      "check_details": {
+        "specimen": "FeOx_core_shell",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 51,
+      "specimen": "MgO_cubes_on_lacey",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 64.898,
+      "check_details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 152,
+        "found": 56,
+        "matched": 49,
+        "precision": 0.875,
+        "recall": 0.3224,
+        "f1": 0.4712
+      },
+      "frames": 5
+    },
+    {
+      "seed": 53,
+      "specimen": "MgO_cubes_on_lacey",
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 69.854,
+      "check_details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 54,
+      "specimen": "MgO_cubes_on_lacey",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 65.695,
+      "check_details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 51,
+      "specimen": "MgO_small_cubes",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 64.143,
+      "check_details": {
+        "specimen": "MgO_small_cubes",
+        "true": 51,
+        "found": 63,
+        "matched": 43,
+        "precision": 0.6825,
+        "recall": 0.8431,
+        "f1": 0.7544
+      },
+      "frames": 5
+    },
+    {
+      "seed": 53,
+      "specimen": "MgO_small_cubes",
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 59.307,
+      "check_details": {
+        "specimen": "MgO_small_cubes",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 54,
+      "specimen": "MgO_small_cubes",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 63.34,
+      "check_details": {
+        "specimen": "MgO_small_cubes",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 51,
+      "specimen": "Ag_nanoprisms",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 78.06,
+      "check_details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 10,
+        "found": 5,
+        "matched": 4,
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1": 0.5333
+      },
+      "frames": 5
+    },
+    {
+      "seed": 53,
+      "specimen": "Ag_nanoprisms",
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 74.174,
+      "check_details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 54,
+      "specimen": "Ag_nanoprisms",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 75.655,
+      "check_details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 51,
+      "specimen": "needles_on_holey",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 14.969,
+      "check_details": {
+        "specimen": "needles_on_holey",
+        "true": 0,
+        "found": 3,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    },
+    {
+      "seed": 53,
+      "specimen": "needles_on_holey",
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 15.082,
+      "check_details": {
+        "specimen": "needles_on_holey",
+        "true": 18,
+        "found": 9,
+        "matched": 9,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "frames": 5
+    },
+    {
+      "seed": 54,
+      "specimen": "needles_on_holey",
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 13.549,
+      "check_details": {
+        "specimen": "needles_on_holey",
+        "true": 1,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "frames": 5
+    }
+  ]
+}

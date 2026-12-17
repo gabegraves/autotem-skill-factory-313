@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-14T22:44:27Z",
+  "provenance": "MEASURED",
+  "engine": "chrome",
+  "mode": "isolated",
+  "specimen_override": null,
+  "split": "smoke_seeds",
+  "splits_sha256": "49827f309eff627d5db4b67c682ec65c6c8b86b830c359a8ca30463e1edff2ce",
+  "seeds": [
+    1,
+    2
+  ],
+  "requested_tasks": [
+    "tem_autofocus"
+  ],
+  "skills_path": "autotem/controls/control_defocus_zero.py",
+  "official_5task_score": 0.19979,
+  "subset_mean_score": 0.99893,
+  "tasks_passing_all_seeds": 1,
+  "total_wall_seconds": 11.356,
+  "twin_startups": [
+    {
+      "engine": "chrome",
+      "port": 7524,
+      "link_port": 8777,
+      "workbench_port": 8780,
+      "boot_seconds": 1.802,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": "results/preflight/logs/tem_twin_chrome_7524.log"
+    },
+    {
+      "engine": "chrome",
+      "port": 7524,
+      "link_port": 8777,
+      "workbench_port": 8780,
+      "boot_seconds": 1.375,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": "results/preflight/logs/tem_twin_chrome_7524.log"
+    }
+  ],
+  "tasks": {
+    "tem_autofocus": {
+      "score": 0.99893,
+      "success_rate": 1.0,
+      "pass_all_seeds": true,
+      "mean_seconds": 0.321,
+      "compliance": {
+        "ok": true,
+        "path": "autotem/controls/control_defocus_zero.py",
+        "skill_meta": {
+          "name": "control_defocus_zero",
+          "task": "tem_autofocus",
+          "instrument": "TEM",
+          "description": "Control baseline: sets nominal objective defocus to 0.0 m without imaging.",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "tem_autofocus",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 0.138,
+          "prep_seconds": 3.241,
+          "skill_path": "autotem/controls/control_defocus_zero.py",
+          "source_sha256_12": "b81b639438d7",
+          "params": {},
+          "returned": {
+            "defocus_m": 0.0
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -2.9936523494468887
+          },
+          "metrics_before": {
+            "defocus_nm": 863.4073341623996,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -2.9956665224082992,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.138,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "0.0",
+                "elapsed_s": 0.138
+              }
+            ],
+            "calls_tail": []
+          }
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 2,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 0.503,
+          "prep_seconds": 3.136,
+          "skill_path": "autotem/controls/control_defocus_zero.py",
+          "source_sha256_12": "b81b639438d7",
+          "params": {},
+          "returned": {
+            "defocus_m": 0.0
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": 3.009890618212523
+          },
+          "metrics_before": {
+            "defocus_nm": -2538.555584164966,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": 3.008302135434353,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.503,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "0.0",
+                "elapsed_s": 0.503
+              }
+            ],
+            "calls_tail": []
+          }
+        }
+      ]
+    }
+  }
+}

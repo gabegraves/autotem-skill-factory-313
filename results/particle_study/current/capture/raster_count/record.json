@@ -1,0 +1,525 @@
+{
+  "task": "raster_count",
+  "engine": "chrome",
+  "development_seed": 1,
+  "parameters": {
+    "region_nm": [
+      -2423.361549121465,
+      794.5977885489756,
+      -423.36154912146503,
+      2794.5977885489756
+    ]
+  },
+  "source_sha256": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584",
+  "returned": {
+    "count": 225,
+    "reliable": true,
+    "diagnostics": {
+      "frames": 5,
+      "tiles": 2,
+      "pixel_nm": 2.936,
+      "stage_gains": [
+        0.818,
+        0.7984
+      ],
+      "camera_to_stage": [
+        [
+          0.1080213,
+          0.9941486
+        ],
+        [
+          0.9941486,
+          -0.1080213
+        ]
+      ],
+      "registration_quality": [
+        169.13,
+        304.19,
+        246.84,
+        259.99
+      ],
+      "tile_centers_nm": [
+        [
+          -829.77,
+          1708.71
+        ],
+        [
+          -2087.33,
+          1821.69
+        ]
+      ],
+      "coverage": 1.0,
+      "candidates": 419,
+      "duplicates": 188
+    }
+  },
+  "passed": true,
+  "check": {
+    "true": 222,
+    "count": 225,
+    "relative_error": 0.013513513513513514
+  },
+  "frames": [
+    {
+      "frame_idx": 0,
+      "t_s": 3.544,
+      "stats": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 45396.0,
+        "mean": 85721.47,
+        "std": 1355.26,
+        "p99": 87770.0,
+        "max": 114721.0,
+        "contrast": 0.01581,
+        "saturated_frac": 0.0,
+        "elapsed_s": 3.44
+      },
+      "file": "camera-1.png",
+      "display_range": [
+        82986.630625,
+        88898.15387500016
+      ]
+    },
+    {
+      "frame_idx": 1,
+      "t_s": 5.669,
+      "stats": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 38279.0,
+        "mean": 85711.4,
+        "std": 1401.95,
+        "p99": 87794.0,
+        "max": 116876.0,
+        "contrast": 0.01636,
+        "saturated_frac": 0.0,
+        "elapsed_s": 1.997
+      },
+      "file": "camera-2.png",
+      "display_range": [
+        82767.969375,
+        89236.7511875001
+      ]
+    },
+    {
+      "frame_idx": 2,
+      "t_s": 7.958,
+      "stats": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 41803.0,
+        "mean": 85709.32,
+        "std": 1389.72,
+        "p99": 87786.25,
+        "max": 114237.0,
+        "contrast": 0.01621,
+        "saturated_frac": 0.0,
+        "elapsed_s": 2.13
+      },
+      "file": "camera-3.png",
+      "display_range": [
+        82966.310625,
+        89073.4770000001
+      ]
+    },
+    {
+      "frame_idx": 3,
+      "t_s": 9.889,
+      "stats": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 42583.0,
+        "mean": 85704.76,
+        "std": 1400.06,
+        "p99": 87777.0,
+        "max": 115754.0,
+        "contrast": 0.01634,
+        "saturated_frac": 0.0,
+        "elapsed_s": 1.799
+      },
+      "file": "camera-4.png",
+      "display_range": [
+        82873.770625,
+        89225.65275000002
+      ]
+    },
+    {
+      "frame_idx": 4,
+      "t_s": 12.943,
+      "stats": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 45511.0,
+        "mean": 85692.57,
+        "std": 1409.94,
+        "p99": 87798.0,
+        "max": 126286.0,
+        "contrast": 0.01645,
+        "saturated_frac": 0.0,
+        "elapsed_s": 2.107
+      },
+      "file": "camera-5.png",
+      "display_range": [
+        82830.25625,
+        89084.84437500002
+      ]
+    }
+  ],
+  "trace": {
+    "n_calls": 14,
+    "n_images": 5,
+    "images": [
+      {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 45396.0,
+        "mean": 85721.47,
+        "std": 1355.26,
+        "p99": 87770.0,
+        "max": 114721.0,
+        "contrast": 0.01581,
+        "saturated_frac": 0.0,
+        "elapsed_s": 3.44
+      },
+      {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 38279.0,
+        "mean": 85711.4,
+        "std": 1401.95,
+        "p99": 87794.0,
+        "max": 116876.0,
+        "contrast": 0.01636,
+        "saturated_frac": 0.0,
+        "elapsed_s": 1.997
+      },
+      {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 41803.0,
+        "mean": 85709.32,
+        "std": 1389.72,
+        "p99": 87786.25,
+        "max": 114237.0,
+        "contrast": 0.01621,
+        "saturated_frac": 0.0,
+        "elapsed_s": 2.13
+      },
+      {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 42583.0,
+        "mean": 85704.76,
+        "std": 1400.06,
+        "p99": 87777.0,
+        "max": 115754.0,
+        "contrast": 0.01634,
+        "saturated_frac": 0.0,
+        "elapsed_s": 1.799
+      },
+      {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "int32",
+        "requested_size": 1024,
+        "exposure_s": 3.5,
+        "pixel_size_nm": 2.936,
+        "min": 45511.0,
+        "mean": 85692.57,
+        "std": 1409.94,
+        "p99": 87798.0,
+        "max": 126286.0,
+        "contrast": 0.01645,
+        "saturated_frac": 0.0,
+        "elapsed_s": 2.107
+      }
+    ],
+    "calls": [
+      {
+        "t_s": 0.069,
+        "op": "set",
+        "path": "m.optics.intensity",
+        "value": "0.637138",
+        "elapsed_s": 0.014
+      },
+      {
+        "t_s": 0.104,
+        "op": "set",
+        "path": "m.optics.focusing.tem.defocus",
+        "value": "-5.5e-06",
+        "elapsed_s": 0.036
+      },
+      {
+        "t_s": 3.544,
+        "op": "call",
+        "path": "m.acquisition.acquire_camera_image",
+        "args": [
+          "'BM-Ceta'",
+          "1024",
+          "3.5"
+        ],
+        "kwargs": {},
+        "elapsed_s": 3.44,
+        "image": {
+          "shape": [
+            1024,
+            1024
+          ],
+          "dtype": "int32",
+          "requested_size": 1024,
+          "exposure_s": 3.5,
+          "pixel_size_nm": 2.936,
+          "min": 45396.0,
+          "mean": 85721.47,
+          "std": 1355.26,
+          "p99": 87770.0,
+          "max": 114721.0,
+          "contrast": 0.01581,
+          "saturated_frac": 0.0,
+          "elapsed_s": 3.44
+        }
+      },
+      {
+        "t_s": 3.672,
+        "op": "call",
+        "path": "m.specimen.stage.relative_move",
+        "args": [
+          "StagePosition(x=-1.3829894e-06, y=0)"
+        ],
+        "kwargs": {},
+        "elapsed_s": 0.074
+      },
+      {
+        "t_s": 5.669,
+        "op": "call",
+        "path": "m.acquisition.acquire_camera_image",
+        "args": [
+          "'BM-Ceta'",
+          "1024",
+          "3.5"
+        ],
+        "kwargs": {},
+        "elapsed_s": 1.997,
+        "image": {
+          "shape": [
+            1024,
+            1024
+          ],
+          "dtype": "int32",
+          "requested_size": 1024,
+          "exposure_s": 3.5,
+          "pixel_size_nm": 2.936,
+          "min": 38279.0,
+          "mean": 85711.4,
+          "std": 1401.95,
+          "p99": 87794.0,
+          "max": 116876.0,
+          "contrast": 0.01636,
+          "saturated_frac": 0.0,
+          "elapsed_s": 1.997
+        }
+      },
+      {
+        "t_s": 5.828,
+        "op": "call",
+        "path": "m.specimen.stage.relative_move",
+        "args": [
+          "StagePosition(x=0, y=-9.0194963e-07)"
+        ],
+        "kwargs": {},
+        "elapsed_s": 0.086
+      },
+      {
+        "t_s": 7.958,
+        "op": "call",
+        "path": "m.acquisition.acquire_camera_image",
+        "args": [
+          "'BM-Ceta'",
+          "1024",
+          "3.5"
+        ],
+        "kwargs": {},
+        "elapsed_s": 2.13,
+        "image": {
+          "shape": [
+            1024,
+            1024
+          ],
+          "dtype": "int32",
+          "requested_size": 1024,
+          "exposure_s": 3.5,
+          "pixel_size_nm": 2.936,
+          "min": 41803.0,
+          "mean": 85709.32,
+          "std": 1389.72,
+          "p99": 87786.25,
+          "max": 114237.0,
+          "contrast": 0.01621,
+          "saturated_frac": 0.0,
+          "elapsed_s": 2.13
+        }
+      },
+      {
+        "t_s": 8.09,
+        "op": "call",
+        "path": "m.specimen.stage.relative_move",
+        "args": [
+          "StagePosition(x=3.5777738e-07, y=8.9423795e-07)"
+        ],
+        "kwargs": {},
+        "elapsed_s": 0.063
+      },
+      {
+        "t_s": 9.889,
+        "op": "call",
+        "path": "m.acquisition.acquire_camera_image",
+        "args": [
+          "'BM-Ceta'",
+          "1024",
+          "3.5"
+        ],
+        "kwargs": {},
+        "elapsed_s": 1.799,
+        "image": {
+          "shape": [
+            1024,
+            1024
+          ],
+          "dtype": "int32",
+          "requested_size": 1024,
+          "exposure_s": 3.5,
+          "pixel_size_nm": 2.936,
+          "min": 42583.0,
+          "mean": 85704.76,
+          "std": 1400.06,
+          "p99": 87777.0,
+          "max": 115754.0,
+          "contrast": 0.01634,
+          "saturated_frac": 0.0,
+          "elapsed_s": 1.799
+        }
+      },
+      {
+        "t_s": 10.836,
+        "op": "call",
+        "path": "m.specimen.stage.relative_move",
+        "args": [
+          "StagePosition(x=-1.497575e-06, y=1.0756868e-07)"
+        ],
+        "kwargs": {},
+        "elapsed_s": 0.078
+      },
+      {
+        "t_s": 12.943,
+        "op": "call",
+        "path": "m.acquisition.acquire_camera_image",
+        "args": [
+          "'BM-Ceta'",
+          "1024",
+          "3.5"
+        ],
+        "kwargs": {},
+        "elapsed_s": 2.107,
+        "image": {
+          "shape": [
+            1024,
+            1024
+          ],
+          "dtype": "int32",
+          "requested_size": 1024,
+          "exposure_s": 3.5,
+          "pixel_size_nm": 2.936,
+          "min": 45511.0,
+          "mean": 85692.57,
+          "std": 1409.94,
+          "p99": 87798.0,
+          "max": 126286.0,
+          "contrast": 0.01645,
+          "saturated_frac": 0.0,
+          "elapsed_s": 2.107
+        }
+      },
+      {
+        "t_s": 13.891,
+        "op": "call",
+        "path": "m.specimen.stage.absolute_move",
+        "args": [
+          "StagePosition(x=4.7286499e-08, y=1.8018548e-06)"
+        ],
+        "kwargs": {},
+        "elapsed_s": 0.063
+      },
+      {
+        "t_s": 13.924,
+        "op": "set",
+        "path": "m.optics.focusing.tem.defocus",
+        "value": "0.0",
+        "elapsed_s": 0.033
+      },
+      {
+        "t_s": 13.94,
+        "op": "set",
+        "path": "m.optics.intensity",
+        "value": "0.457138",
+        "elapsed_s": 0.016
+      }
+    ]
+  }
+}

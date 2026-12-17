@@ -1,0 +1,680 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-16T06:53:27Z",
+  "git_sha": "125663c",
+  "provenance": "MEASURED",
+  "engine": "chrome",
+  "mode": "isolated",
+  "specimen_override": null,
+  "split": "dev_seeds",
+  "splits_sha256": "49827f309eff627d5db4b67c682ec65c6c8b86b830c359a8ca30463e1edff2ce",
+  "seeds": [
+    1,
+    2,
+    4,
+    12,
+    20,
+    26
+  ],
+  "requested_tasks": [
+    "tem_autofocus"
+  ],
+  "skills_path": "results/speed_opt/tem_autofocus/candidate.py",
+  "official_5task_score": 0.19826,
+  "subset_mean_score": 0.9913,
+  "tasks_passing_all_seeds": 1,
+  "total_wall_seconds": 47.338,
+  "twin_startups": [
+    {
+      "engine": "chrome",
+      "port": 17110,
+      "link_port": 18110,
+      "workbench_port": 19110,
+      "boot_seconds": 1.66,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 17110,
+      "link_port": 18110,
+      "workbench_port": 19110,
+      "boot_seconds": 1.379,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 17110,
+      "link_port": 18110,
+      "workbench_port": 19110,
+      "boot_seconds": 1.381,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 17110,
+      "link_port": 18110,
+      "workbench_port": 19110,
+      "boot_seconds": 1.376,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 17110,
+      "link_port": 18110,
+      "workbench_port": 19110,
+      "boot_seconds": 1.367,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 17110,
+      "link_port": 18110,
+      "workbench_port": 19110,
+      "boot_seconds": 1.371,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    }
+  ],
+  "tasks": {
+    "tem_autofocus": {
+      "score": 0.9913,
+      "success_rate": 1.0,
+      "pass_all_seeds": true,
+      "mean_seconds": 2.62,
+      "official_mean_seconds": 2.633,
+      "compliance": {
+        "ok": true,
+        "path": "results/speed_opt/tem_autofocus/candidate.py",
+        "skill_meta": {
+          "name": "tem_autofocus",
+          "task": "tem_autofocus",
+          "instrument": "TEM",
+          "description": "Bring the objective to Gaussian focus rapidly via physics-calibrated CTF Thon-ring frequency fitting on half-readout BM-Ceta frames.",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "tem_autofocus",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 2.752,
+          "prep_seconds": 3.299,
+          "skill_path": "results/speed_opt/tem_autofocus/candidate.py",
+          "source_sha256_12": "5614c46d057d",
+          "params": {},
+          "returned": {
+            "defocus_m": -3.3547993313850384e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -0.3358456082639067
+          },
+          "metrics_before": {
+            "defocus_nm": 863.407195277495,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -0.3351225168374486,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 5,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.255,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.188
+              },
+              {
+                "t_s": 1.587,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.2603975140000005e-06",
+                "elapsed_s": 0.298
+              },
+              {
+                "t_s": 2.426,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.839
+              },
+              {
+                "t_s": 2.616,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.8335479933138505e-07",
+                "elapsed_s": 0.176
+              },
+              {
+                "t_s": 2.752,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-3.3547993313850384e-09",
+                "elapsed_s": 0.136
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": []
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 2,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 2.868,
+          "prep_seconds": 3.184,
+          "skill_path": "results/speed_opt/tem_autofocus/candidate.py",
+          "source_sha256_12": "5614c46d057d",
+          "params": {},
+          "returned": {
+            "defocus_m": 2.6925632775751186e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -0.28789958686376793
+          },
+          "metrics_before": {
+            "defocus_nm": -2538.555281869307,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -0.2870398588482944,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 5,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.607,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.21
+              },
+              {
+                "t_s": 1.779,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-2.985567e-06",
+                "elapsed_s": 0.151
+              },
+              {
+                "t_s": 2.476,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.696
+              },
+              {
+                "t_s": 2.735,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "1.8269256327757514e-07",
+                "elapsed_s": 0.244
+              },
+              {
+                "t_s": 2.868,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.6925632775751186e-09",
+                "elapsed_s": 0.133
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": []
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 4,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 2.743,
+          "prep_seconds": 3.15,
+          "skill_path": "results/speed_opt/tem_autofocus/candidate.py",
+          "source_sha256_12": "5614c46d057d",
+          "params": {},
+          "returned": {
+            "defocus_m": 2.281726575528865e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -0.6959835136595449
+          },
+          "metrics_before": {
+            "defocus_nm": 2943.6179815062874,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -0.6933010188634333,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": 1772.224,
+            "y_nm": 45.31,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 1772.224,
+            "y_nm": 45.31,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 4,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.628,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.15
+              },
+              {
+                "t_s": 1.849,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.4906066200000002e-06",
+                "elapsed_s": 0.201
+              },
+              {
+                "t_s": 2.561,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.711
+              },
+              {
+                "t_s": 2.743,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.281726575528865e-09",
+                "elapsed_s": 0.167
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": []
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 12,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 2.617,
+          "prep_seconds": 3.16,
+          "skill_path": "results/speed_opt/tem_autofocus/candidate.py",
+          "source_sha256_12": "5614c46d057d",
+          "params": {},
+          "returned": {
+            "defocus_m": 2.0198269872189485e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": 5.038687144649146
+          },
+          "metrics_before": {
+            "defocus_nm": -976.2926146196412,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": 5.041626203190815,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": -996.702,
+            "y_nm": 1787.012,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -996.702,
+            "y_nm": 1787.012,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 4,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.538,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.143
+              },
+              {
+                "t_s": 1.733,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-5.23303993e-07",
+                "elapsed_s": 0.174
+              },
+              {
+                "t_s": 2.431,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.698
+              },
+              {
+                "t_s": 2.617,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.0198269872189485e-09",
+                "elapsed_s": 0.169
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": []
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 20,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 2.388,
+          "prep_seconds": 3.324,
+          "skill_path": "results/speed_opt/tem_autofocus/candidate.py",
+          "source_sha256_12": "5614c46d057d",
+          "params": {},
+          "returned": {
+            "defocus_m": -6.475199349452965e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -3.4500780333580168
+          },
+          "metrics_before": {
+            "defocus_nm": -807.2908128731301,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -3.45281379920562,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": -879.696,
+            "y_nm": -155.413,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -879.696,
+            "y_nm": -155.413,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 5,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.155,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.083
+              },
+              {
+                "t_s": 1.318,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "5.95697676e-07",
+                "elapsed_s": 0.14
+              },
+              {
+                "t_s": 2.058,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.74
+              },
+              {
+                "t_s": 2.249,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.8647519934945299e-07",
+                "elapsed_s": 0.176
+              },
+              {
+                "t_s": 2.388,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-6.475199349452965e-09",
+                "elapsed_s": 0.139
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": []
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 26,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 2.351,
+          "prep_seconds": 3.745,
+          "skill_path": "results/speed_opt/tem_autofocus/candidate.py",
+          "source_sha256_12": "5614c46d057d",
+          "params": {},
+          "returned": {
+            "defocus_m": -1.4868234678987166e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": 1.52307043811148
+          },
+          "metrics_before": {
+            "defocus_nm": -672.0184421762191,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": 1.5237931102600335,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": -33.604,
+            "y_nm": -1062.402,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -33.604,
+            "y_nm": -1062.402,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 5,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.148,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.076
+              },
+              {
+                "t_s": 1.368,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "7.30974646e-07",
+                "elapsed_s": 0.199
+              },
+              {
+                "t_s": 2.028,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image_advanced",
+                "args": [
+                  "CameraAcquisitionSettings(camera_detector=BM-Ceta, size=512, exposure_time=0.16, fixed_readout_area=Half)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.66
+              },
+              {
+                "t_s": 2.217,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.8148682346789873e-07",
+                "elapsed_s": 0.173
+              },
+              {
+                "t_s": 2.35,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.4868234678987166e-09",
+                "elapsed_s": 0.134
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": []
+        }
+      ]
+    }
+  }
+}

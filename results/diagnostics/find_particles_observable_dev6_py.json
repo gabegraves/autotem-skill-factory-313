@@ -1,0 +1,231 @@
+{
+  "provenance": "MEASURED",
+  "skill": "skills/find_particles.py",
+  "engine": "python",
+  "seeds": [
+    1,
+    2,
+    4,
+    12,
+    20,
+    26
+  ],
+  "mean_seconds": 29.15,
+  "official_pass_rate": 0.0,
+  "official_score": 0.0,
+  "observable_frame_pass_rate": 1.0,
+  "observable_frame_score": 0.91143,
+  "observable_frame_mean_f1": 0.8424,
+  "runs": [
+    {
+      "seed": 1,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "seconds": 29.63,
+      "error": null,
+      "hidden_t0_offset_nm": [
+        59.84,
+        -246.2
+      ],
+      "official": {
+        "ok": false,
+        "true": 209,
+        "found": 179,
+        "matched": 1,
+        "f1": 0.005154639175257732
+      },
+      "observable_frame": {
+        "ok": true,
+        "true": 210,
+        "found": 179,
+        "matched": 165,
+        "precision": 0.9218,
+        "recall": 0.7857,
+        "f1": 0.8483
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "seconds": 30.69,
+      "error": null,
+      "hidden_t0_offset_nm": [
+        745.64,
+        -567.42
+      ],
+      "official": {
+        "ok": false,
+        "true": 434,
+        "found": 417,
+        "matched": 10,
+        "f1": 0.023501762632197415
+      },
+      "observable_frame": {
+        "ok": true,
+        "true": 450,
+        "found": 417,
+        "matched": 408,
+        "precision": 0.9784,
+        "recall": 0.9067,
+        "f1": 0.9412
+      }
+    },
+    {
+      "seed": 4,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "seconds": 27.52,
+      "error": null,
+      "hidden_t0_offset_nm": [
+        -243.29,
+        -2170.2
+      ],
+      "official": {
+        "ok": false,
+        "true": 151,
+        "found": 141,
+        "matched": 0,
+        "f1": 0.0
+      },
+      "observable_frame": {
+        "ok": true,
+        "true": 158,
+        "found": 141,
+        "matched": 121,
+        "precision": 0.8582,
+        "recall": 0.7658,
+        "f1": 0.8094
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "seconds": 25.79,
+      "error": null,
+      "hidden_t0_offset_nm": [
+        571.27,
+        -3378.41
+      ],
+      "official": {
+        "ok": false,
+        "true": 283,
+        "found": 350,
+        "matched": 1,
+        "f1": 0.0031595576619273297
+      },
+      "observable_frame": {
+        "ok": true,
+        "true": 315,
+        "found": 350,
+        "matched": 286,
+        "precision": 0.8171,
+        "recall": 0.9079,
+        "f1": 0.8602
+      }
+    },
+    {
+      "seed": 20,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "seconds": 25.42,
+      "error": null,
+      "hidden_t0_offset_nm": [
+        1055.86,
+        -2963.71
+      ],
+      "official": {
+        "ok": false,
+        "true": 37,
+        "found": 39,
+        "matched": 0,
+        "f1": 0.0
+      },
+      "observable_frame": {
+        "ok": true,
+        "true": 47,
+        "found": 39,
+        "matched": 32,
+        "precision": 0.8205,
+        "recall": 0.6809,
+        "f1": 0.7442
+      }
+    },
+    {
+      "seed": 26,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "seconds": 35.87,
+      "error": null,
+      "hidden_t0_offset_nm": [
+        -744.76,
+        -1724.25
+      ],
+      "official": {
+        "ok": false,
+        "true": 326,
+        "found": 278,
+        "matched": 5,
+        "f1": 0.016556291390728475
+      },
+      "observable_frame": {
+        "ok": true,
+        "true": 326,
+        "found": 278,
+        "matched": 257,
+        "precision": 0.9245,
+        "recall": 0.7883,
+        "f1": 0.851
+      }
+    }
+  ]
+}

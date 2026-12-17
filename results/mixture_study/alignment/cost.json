@@ -1,0 +1,226 @@
+{
+  "procedure_hashes": {
+    "previous": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+    "fitted": "80100c7b2417ccf76aeaf5e2cbd0655f7f261a7faebc1024f0b5d7c521797419",
+    "aligned": "a7d21744dc017faf65c12f3b2691b327ca2b4dfb5124069f94153a27863a3e2e"
+  },
+  "measured": "Offline CPU seconds, one thread, only the first three view registrations and four detections. No camera acquisition, movement, tile four registration or filtering.",
+  "runs": [
+    {
+      "seed": 1,
+      "measurements": {
+        "previous": {
+          "align": 0.2728,
+          "detect": 1.8257,
+          "total": 2.0985,
+          "first_center_nm": [
+            -1520.5195445703853,
+            -1261.3842395681786
+          ],
+          "n": 2125
+        },
+        "fitted": {
+          "align": 0.203,
+          "detect": 1.8321,
+          "total": 2.0351,
+          "first_center_nm": [
+            -1520.5195445703853,
+            -1261.3842395681786
+          ],
+          "n": 2125
+        },
+        "aligned": {
+          "align": 0.1451,
+          "detect": 1.7928,
+          "total": 1.9379,
+          "first_center_nm": [
+            -1520.5195445703853,
+            -1261.3842395681786
+          ],
+          "n": 2125
+        }
+      },
+      "source_sha256": "c5a0a38919287904120e980a3947e6a4918c6f770698bb93867a6051de8da53f"
+    },
+    {
+      "seed": 2,
+      "measurements": {
+        "fitted": {
+          "align": 0.1412,
+          "detect": 0.8053,
+          "total": 0.9465,
+          "first_center_nm": [
+            -1513.78919475872,
+            -1250.4700015911717
+          ],
+          "n": 2369
+        },
+        "aligned": {
+          "align": 0.1536,
+          "detect": 0.8115,
+          "total": 0.965,
+          "first_center_nm": [
+            -1513.78919475872,
+            -1250.4700015911717
+          ],
+          "n": 2369
+        },
+        "previous": {
+          "align": 0.1912,
+          "detect": 0.798,
+          "total": 0.9892,
+          "first_center_nm": [
+            -1513.78919475872,
+            -1250.4700015911717
+          ],
+          "n": 2369
+        }
+      },
+      "source_sha256": "199404ad7fc27c2475ff8827a7d57eb38d2917a89e0306bc40d6f2ec3c2bd3f2"
+    },
+    {
+      "seed": 4,
+      "measurements": {
+        "aligned": {
+          "align": 0.1562,
+          "detect": 1.7962,
+          "total": 1.9524,
+          "first_center_nm": [
+            -1515.426358586638,
+            -1256.0492668125223
+          ],
+          "n": 2291
+        },
+        "previous": {
+          "align": 0.1409,
+          "detect": 1.7147,
+          "total": 1.8556,
+          "first_center_nm": [
+            -1515.426358586638,
+            -1256.0492668125223
+          ],
+          "n": 2291
+        },
+        "fitted": {
+          "align": 0.1389,
+          "detect": 1.7619,
+          "total": 1.9008,
+          "first_center_nm": [
+            -1515.426358586638,
+            -1256.0492668125223
+          ],
+          "n": 2291
+        }
+      },
+      "source_sha256": "a4d5dfcdfd98b5d76a370517f13e1a88fd5ad7449d9f08a783be03108473082f"
+    },
+    {
+      "seed": 12,
+      "measurements": {
+        "previous": {
+          "align": 0.1435,
+          "detect": 1.725,
+          "total": 1.8685,
+          "first_center_nm": [
+            -1780.1540968442876,
+            -1559.080599813682
+          ],
+          "n": 2194
+        },
+        "fitted": {
+          "align": 0.1462,
+          "detect": 1.7349,
+          "total": 1.8811,
+          "first_center_nm": [
+            -1780.1540968442876,
+            -1559.080599813682
+          ],
+          "n": 2194
+        },
+        "aligned": {
+          "align": 0.1461,
+          "detect": 1.7412,
+          "total": 1.8873,
+          "first_center_nm": [
+            -1780.1540968442876,
+            -1559.080599813682
+          ],
+          "n": 2194
+        }
+      },
+      "source_sha256": "2c9737ffe052e38aa32b567658781989ed34e316d508ff67d694c7d13ddac1ef"
+    },
+    {
+      "seed": 20,
+      "measurements": {
+        "fitted": {
+          "align": 0.1451,
+          "detect": 0.8201,
+          "total": 0.9651,
+          "first_center_nm": [
+            -1778.3065636349775,
+            -1561.114347899908
+          ],
+          "n": 2327
+        },
+        "aligned": {
+          "align": 0.1368,
+          "detect": 0.8096,
+          "total": 0.9464,
+          "first_center_nm": [
+            -1778.3065636349775,
+            -1561.114347899908
+          ],
+          "n": 2327
+        },
+        "previous": {
+          "align": 0.1381,
+          "detect": 0.8214,
+          "total": 0.9595,
+          "first_center_nm": [
+            -1778.3065636349775,
+            -1561.114347899908
+          ],
+          "n": 2327
+        }
+      },
+      "source_sha256": "55fb47dc71b547d7f170b7d6625274ed7aa4c876cb09afc4bc1432b74acfb27f"
+    },
+    {
+      "seed": 26,
+      "measurements": {
+        "aligned": {
+          "align": 0.1415,
+          "detect": 0.3168,
+          "total": 0.4583,
+          "first_center_nm": [
+            -1778.3496047568012,
+            -1559.8689980356921
+          ],
+          "n": 2329
+        },
+        "previous": {
+          "align": 0.1375,
+          "detect": 0.3096,
+          "total": 0.4471,
+          "first_center_nm": [
+            -1778.3496047568012,
+            -1559.8689980356921
+          ],
+          "n": 2329
+        },
+        "fitted": {
+          "align": 0.1633,
+          "detect": 0.3125,
+          "total": 0.4758,
+          "first_center_nm": [
+            -1778.3496047568012,
+            -1559.8689980356921
+          ],
+          "n": 2329
+        }
+      },
+      "source_sha256": "8f33ddf0770bd33ccf8a2c50d753fdd2d272b52eb97fd50454d2942073518ef2"
+    }
+  ]
+}

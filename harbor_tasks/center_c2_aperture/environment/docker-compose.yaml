@@ -1,0 +1,61 @@
+services:
+  twin:
+    image: autotem-harbor-twin:latest
+    user: "1001:1001"
+    command:
+      - /opt/autotem/.venv/bin/python
+      - -m
+      - autotem.harbor_dev_server
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8090"
+      - --task
+      - center_c2_aperture
+      - --engine
+      - python
+      - --max-workers
+      - "3"
+      - --dev-seeds
+      - "1"
+      - "2"
+      - "4"
+      - "12"
+      - "20"
+      - "26"
+    networks:
+      - tem_internal
+    healthcheck:
+      test: ["CMD", "/opt/autotem/.venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8090/health')"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+      start_period: 2s
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    pids_limit: 512
+    ipc: private
+
+  main:
+    image: autotem-harbor-agent:latest
+    command: ["sleep", "infinity"]
+    depends_on:
+      twin:
+        condition: service_healthy
+    networks:
+      - tem_internal
+    environment:
+      - AUTOTEM_DEV_SERVER=http://twin:8090
+      - AUTOTEM_TASK=center_c2_aperture
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    pids_limit: 256
+    ipc: private
+
+networks:
+  tem_internal:
+    internal: true

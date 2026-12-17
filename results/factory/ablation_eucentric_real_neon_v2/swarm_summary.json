@@ -1,0 +1,18 @@
+[
+  {
+    "task": "eucentric_height",
+    "git_sha": "8c3a300",
+    "best_attempt_id": null,
+    "best_dev_score": null,
+    "val_summary": null,
+    "promoted_path": null,
+    "total_llm_calls": 1,
+    "total_specialist_calls": 1,
+    "total_input_tokens": 1811459,
+    "total_output_tokens": 18435,
+    "total_twin_seconds": 77.386,
+    "log_path": "results/factory/ablation_eucentric_real_neon_v2/eucentric_height/factory_log.jsonl",
+    "pareto_path": "results/factory/ablation_eucentric_real_neon_v2/eucentric_height/pareto_archive.json",
+    "experience_bank_path": "results/factory/ablation_eucentric_real_neon_v2/experience_notes.json"
+  }
+]

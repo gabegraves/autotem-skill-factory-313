@@ -1,0 +1,14 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+results
+jobs
+harbor_tasks
+skills
+vendor/EDMORE/.git
+vendor/MLM3_Challenges/.git
+protocol/splits.json
+protocol/splits.sha256
+docs/preregistration.md

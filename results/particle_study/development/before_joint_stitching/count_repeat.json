@@ -1,0 +1,900 @@
+{
+  "panel": "count",
+  "runner": "df21ec4",
+  "started_at": "2026-12-17T11:26:32.207222+00:00",
+  "mode": "transfer",
+  "engine": "chrome",
+  "task": "raster_count",
+  "grader": "2286959",
+  "twin": "aaf8d5f",
+  "sha256": "0b23de6519c565dc02454734820bec60e91b97f03f75914626f11ac401a9874c",
+  "workers": 3,
+  "total_wall_seconds": 149.959,
+  "runs": [
+    {
+      "seed": 51,
+      "specimen": "FeOx_core_shell",
+      "params": {
+        "region_nm": [
+          -1980.3734623425685,
+          -2109.525900039116,
+          19.626537657431527,
+          -109.5259000391161
+        ]
+      },
+      "ok": true,
+      "seconds": 12.234,
+      "check_details": {
+        "specimen": "FeOx_core_shell",
+        "true": 104,
+        "count": 107,
+        "relative_error": 0.0288
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8184,
+          0.7986
+        ],
+        "camera_to_stage": [
+          [
+            0.1080594,
+            0.9941444
+          ],
+          [
+            0.9941444,
+            -0.1080594
+          ]
+        ],
+        "registration_quality": [
+          212.7,
+          325.8,
+          230.32,
+          179.09
+        ],
+        "tile_centers_nm": [
+          [
+            -323.27,
+            -1022.93
+          ],
+          [
+            -1594.69,
+            -1118.89
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 201,
+        "duplicates": 93
+      }
+    },
+    {
+      "seed": 53,
+      "specimen": "FeOx_core_shell",
+      "params": {
+        "region_nm": [
+          -1675.4912353960192,
+          732.3546544801056,
+          324.5087646039808,
+          2732.3546544801056
+        ]
+      },
+      "ok": true,
+      "seconds": 12.103,
+      "check_details": {
+        "specimen": "FeOx_core_shell",
+        "true": 95,
+        "count": 95,
+        "relative_error": 0.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8175,
+          0.7985
+        ],
+        "camera_to_stage": [
+          [
+            0.1079069,
+            0.994161
+          ],
+          [
+            0.994161,
+            -0.1079069
+          ]
+        ],
+        "registration_quality": [
+          227.49,
+          316.54,
+          329.85,
+          248.88
+        ],
+        "tile_centers_nm": [
+          [
+            -1258.11,
+            1717.3
+          ],
+          [
+            -128.83,
+            1735.41
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 181,
+        "duplicates": 84
+      }
+    },
+    {
+      "seed": 54,
+      "specimen": "FeOx_core_shell",
+      "params": {
+        "region_nm": [
+          -2681.3841122143613,
+          -690.2411609389978,
+          -681.3841122143613,
+          1309.7588390610022
+        ]
+      },
+      "ok": true,
+      "seconds": 12.284,
+      "check_details": {
+        "specimen": "FeOx_core_shell",
+        "true": 97,
+        "count": 98,
+        "relative_error": 0.0103
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8185,
+          0.7984
+        ],
+        "camera_to_stage": [
+          [
+            0.108895,
+            0.9940533
+          ],
+          [
+            0.9940533,
+            -0.108895
+          ]
+        ],
+        "registration_quality": [
+          285.56,
+          294.14,
+          222.03,
+          198.43
+        ],
+        "tile_centers_nm": [
+          [
+            -2301.66,
+            196.8
+          ],
+          [
+            -1138.2,
+            309.11
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 185,
+        "duplicates": 86
+      }
+    },
+    {
+      "seed": 51,
+      "specimen": "MgO_cubes_on_lacey",
+      "params": {
+        "region_nm": [
+          -1980.3734623425685,
+          -2109.525900039116,
+          19.626537657431527,
+          -109.5259000391161
+        ]
+      },
+      "ok": true,
+      "seconds": 29.362,
+      "check_details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 21,
+        "count": 18,
+        "relative_error": 0.1429
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8172,
+          0.7981
+        ],
+        "camera_to_stage": [
+          [
+            0.1078678,
+            0.9941652
+          ],
+          [
+            0.9941652,
+            -0.1078678
+          ]
+        ],
+        "registration_quality": [
+          223.45,
+          305.02,
+          204.34,
+          146.37
+        ],
+        "tile_centers_nm": [
+          [
+            -326.02,
+            -1023.79
+          ],
+          [
+            -1596.81,
+            -1117.7
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 26,
+        "duplicates": 8
+      }
+    },
+    {
+      "seed": 53,
+      "specimen": "MgO_cubes_on_lacey",
+      "params": {
+        "region_nm": [
+          -1675.4912353960192,
+          732.3546544801056,
+          324.5087646039808,
+          2732.3546544801056
+        ]
+      },
+      "ok": false,
+      "seconds": 28.782,
+      "check_details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 21,
+        "count": 17,
+        "relative_error": 0.1905
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8175,
+          0.7983
+        ],
+        "camera_to_stage": [
+          [
+            0.1074927,
+            0.9942059
+          ],
+          [
+            0.9942059,
+            -0.1074927
+          ]
+        ],
+        "registration_quality": [
+          258.45,
+          357.09,
+          340.56,
+          270.03
+        ],
+        "tile_centers_nm": [
+          [
+            -1258.82,
+            1717.76
+          ],
+          [
+            -129.66,
+            1736.13
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 31,
+        "duplicates": 12
+      }
+    },
+    {
+      "seed": 54,
+      "specimen": "MgO_cubes_on_lacey",
+      "params": {
+        "region_nm": [
+          -2681.3841122143613,
+          -690.2411609389978,
+          -681.3841122143613,
+          1309.7588390610022
+        ]
+      },
+      "ok": true,
+      "seconds": 28.67,
+      "check_details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 18,
+        "count": 16,
+        "relative_error": 0.1111
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8186,
+          0.7989
+        ],
+        "camera_to_stage": [
+          [
+            0.1088281,
+            0.9940606
+          ],
+          [
+            0.9940606,
+            -0.1088281
+          ]
+        ],
+        "registration_quality": [
+          310.22,
+          296.18,
+          239.39,
+          207.88
+        ],
+        "tile_centers_nm": [
+          [
+            -2302.41,
+            196.83
+          ],
+          [
+            -1138.57,
+            308.66
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 28,
+        "duplicates": 11
+      }
+    },
+    {
+      "seed": 51,
+      "specimen": "MgO_small_cubes",
+      "params": {
+        "region_nm": [
+          -1980.3734623425685,
+          -2109.525900039116,
+          19.626537657431527,
+          -109.5259000391161
+        ]
+      },
+      "ok": false,
+      "seconds": 27.367,
+      "check_details": {
+        "specimen": "MgO_small_cubes",
+        "true": 19,
+        "count": 16,
+        "relative_error": 0.1579
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.818,
+          0.7983
+        ],
+        "camera_to_stage": [
+          [
+            0.1081713,
+            0.9941323
+          ],
+          [
+            0.9941323,
+            -0.1081713
+          ]
+        ],
+        "registration_quality": [
+          195.28,
+          276.91,
+          178.06,
+          152.46
+        ],
+        "tile_centers_nm": [
+          [
+            -324.39,
+            -1022.87
+          ],
+          [
+            -1596.71,
+            -1118.87
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 30,
+        "duplicates": 14
+      }
+    },
+    {
+      "seed": 53,
+      "specimen": "MgO_small_cubes",
+      "params": {
+        "region_nm": [
+          -1675.4912353960192,
+          732.3546544801056,
+          324.5087646039808,
+          2732.3546544801056
+        ]
+      },
+      "ok": false,
+      "seconds": 27.593,
+      "check_details": {
+        "specimen": "MgO_small_cubes",
+        "true": 23,
+        "count": 18,
+        "relative_error": 0.2174
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8174,
+          0.7983
+        ],
+        "camera_to_stage": [
+          [
+            0.1074734,
+            0.994208
+          ],
+          [
+            0.994208,
+            -0.1074734
+          ]
+        ],
+        "registration_quality": [
+          185.76,
+          290.3,
+          257.03,
+          188.74
+        ],
+        "tile_centers_nm": [
+          [
+            -1258.2,
+            1717.39
+          ],
+          [
+            -129.18,
+            1736.41
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 34,
+        "duplicates": 16
+      }
+    },
+    {
+      "seed": 54,
+      "specimen": "MgO_small_cubes",
+      "params": {
+        "region_nm": [
+          -2681.3841122143613,
+          -690.2411609389978,
+          -681.3841122143613,
+          1309.7588390610022
+        ]
+      },
+      "ok": true,
+      "seconds": 28.504,
+      "check_details": {
+        "specimen": "MgO_small_cubes",
+        "true": 17,
+        "count": 16,
+        "relative_error": 0.0588
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8184,
+          0.7984
+        ],
+        "camera_to_stage": [
+          [
+            0.1092542,
+            0.9940138
+          ],
+          [
+            0.9940138,
+            -0.1092542
+          ]
+        ],
+        "registration_quality": [
+          231.25,
+          186.36,
+          170.48,
+          175.55
+        ],
+        "tile_centers_nm": [
+          [
+            -2302.78,
+            197.76
+          ],
+          [
+            -1138.8,
+            307.32
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 32,
+        "duplicates": 16
+      }
+    },
+    {
+      "seed": 51,
+      "specimen": "Ag_nanoprisms",
+      "params": {
+        "region_nm": [
+          -1980.3734623425685,
+          -2109.525900039116,
+          19.626537657431527,
+          -109.5259000391161
+        ]
+      },
+      "ok": false,
+      "seconds": 28.415,
+      "check_details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 1,
+        "count": 3,
+        "relative_error": 2.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8184,
+          0.7983
+        ],
+        "camera_to_stage": [
+          [
+            0.1078778,
+            0.9941642
+          ],
+          [
+            0.9941642,
+            -0.1078778
+          ]
+        ],
+        "registration_quality": [
+          245.61,
+          346.77,
+          268.89,
+          156.89
+        ],
+        "tile_centers_nm": [
+          [
+            -322.69,
+            -1024.03
+          ],
+          [
+            -1595.27,
+            -1117.08
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 4,
+        "duplicates": 1
+      }
+    },
+    {
+      "seed": 53,
+      "specimen": "Ag_nanoprisms",
+      "params": {
+        "region_nm": [
+          -1675.4912353960192,
+          732.3546544801056,
+          324.5087646039808,
+          2732.3546544801056
+        ]
+      },
+      "ok": false,
+      "seconds": 26.487,
+      "check_details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 2,
+        "count": 0,
+        "relative_error": 1.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8172,
+          0.7986
+        ],
+        "camera_to_stage": [
+          [
+            0.1073144,
+            0.9942251
+          ],
+          [
+            0.9942251,
+            -0.1073144
+          ]
+        ],
+        "registration_quality": [
+          254.66,
+          331.39,
+          297.92,
+          207.07
+        ],
+        "tile_centers_nm": [
+          [
+            -1258.37,
+            1717.55
+          ],
+          [
+            -128.61,
+            1736.39
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "seed": 54,
+      "specimen": "Ag_nanoprisms",
+      "params": {
+        "region_nm": [
+          -2681.3841122143613,
+          -690.2411609389978,
+          -681.3841122143613,
+          1309.7588390610022
+        ]
+      },
+      "ok": false,
+      "seconds": 29.306,
+      "check_details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 1,
+        "count": 0,
+        "relative_error": 1.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8186,
+          0.7987
+        ],
+        "camera_to_stage": [
+          [
+            0.1088939,
+            0.9940534
+          ],
+          [
+            0.9940534,
+            -0.1088939
+          ]
+        ],
+        "registration_quality": [
+          312.93,
+          281.03,
+          241.44,
+          255.41
+        ],
+        "tile_centers_nm": [
+          [
+            -2300.07,
+            198.99
+          ],
+          [
+            -1140.03,
+            307.58
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "seed": 51,
+      "specimen": "needles_on_holey",
+      "params": {
+        "region_nm": [
+          -1980.3734623425685,
+          -2109.525900039116,
+          19.626537657431527,
+          -109.5259000391161
+        ]
+      },
+      "ok": true,
+      "seconds": 10.503,
+      "check_details": {
+        "specimen": "needles_on_holey",
+        "true": 2,
+        "count": 2,
+        "relative_error": 0.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.818,
+          0.7989
+        ],
+        "camera_to_stage": [
+          [
+            0.1079499,
+            0.9941563
+          ],
+          [
+            0.9941563,
+            -0.1079499
+          ]
+        ],
+        "registration_quality": [
+          114.32,
+          187.85,
+          130.95,
+          94.83
+        ],
+        "tile_centers_nm": [
+          [
+            -323.29,
+            -1023.82
+          ],
+          [
+            -1596.63,
+            -1115.58
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 23,
+        "duplicates": 17
+      }
+    },
+    {
+      "seed": 53,
+      "specimen": "needles_on_holey",
+      "params": {
+        "region_nm": [
+          -1675.4912353960192,
+          732.3546544801056,
+          324.5087646039808,
+          2732.3546544801056
+        ]
+      },
+      "ok": true,
+      "seconds": 11.139,
+      "check_details": {
+        "specimen": "needles_on_holey",
+        "true": 5,
+        "count": 5,
+        "relative_error": 0.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.8173,
+          0.7985
+        ],
+        "camera_to_stage": [
+          [
+            0.1077196,
+            0.9941813
+          ],
+          [
+            0.9941813,
+            -0.1077196
+          ]
+        ],
+        "registration_quality": [
+          159.48,
+          182.3,
+          188.09,
+          158.13
+        ],
+        "tile_centers_nm": [
+          [
+            -1257.79,
+            1717.63
+          ],
+          [
+            -128.23,
+            1736.8
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 61,
+        "duplicates": 49
+      }
+    },
+    {
+      "seed": 54,
+      "specimen": "needles_on_holey",
+      "params": {
+        "region_nm": [
+          -2681.3841122143613,
+          -690.2411609389978,
+          -681.3841122143613,
+          1309.7588390610022
+        ]
+      },
+      "ok": true,
+      "seconds": 10.365,
+      "check_details": {
+        "specimen": "needles_on_holey",
+        "true": 2,
+        "count": 2,
+        "relative_error": 0.0
+      },
+      "frames": 5,
+      "diagnostics": {
+        "frames": 5,
+        "tiles": 2,
+        "pixel_nm": 2.936,
+        "stage_gains": [
+          0.818,
+          0.7981
+        ],
+        "camera_to_stage": [
+          [
+            0.1088278,
+            0.9940606
+          ],
+          [
+            0.9940606,
+            -0.1088278
+          ]
+        ],
+        "registration_quality": [
+          171.44,
+          147.3,
+          139.08,
+          147.5
+        ],
+        "tile_centers_nm": [
+          [
+            -2301.96,
+            197.08
+          ],
+          [
+            -1138.33,
+            309.61
+          ]
+        ],
+        "coverage": 1.0,
+        "candidates": 43,
+        "duplicates": 34
+      }
+    }
+  ]
+}

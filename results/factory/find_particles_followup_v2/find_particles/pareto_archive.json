@@ -1,0 +1,20 @@
+{
+  "best_official": null,
+  "frontier": [],
+  "candidates": [
+    {
+      "attempt_id": "find_particles_baseline",
+      "task": "find_particles",
+      "code_path": "results/factory/find_particles_followup_v2/seed_r3/skills/find_particles.py",
+      "code_sha12": "d0d1813282a4",
+      "dev_pass_rate": 0.0,
+      "dev_mean_seconds": 0.193,
+      "dev_score": 0.0,
+      "passed_all_dev": false,
+      "val_score": null,
+      "val_pass_rate": null,
+      "stage": "seed_baseline",
+      "timestamp_utc": "2026-12-16T02:04:28Z"
+    }
+  ]
+}

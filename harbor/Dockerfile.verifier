@@ -1,0 +1,68 @@
+# Private EDMORE twin sidecar & separate Harbor verifier image for Challenge 3.13.
+FROM python:3.12-slim AS runtime
+
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      bash \
+      ca-certificates \
+      libatomic1 \
+      libgl1 \
+      libglib2.0-0 \
+      libxcb1 \
+      procps \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /opt/autotem
+
+# Install dependencies without installing the factory or its package metadata.
+RUN --mount=type=bind,source=pyproject.toml,target=pyproject.toml \
+    --mount=type=bind,source=vendor/EDMORE/vendor/talos-twin/wheels,target=/wheels \
+    uv venv --python 3.12 .venv && \
+    uv pip install --no-cache --python .venv/bin/python -r pyproject.toml /wheels/*.whl
+
+# Copy only the runtime import graph. New factory files stay outside both images.
+COPY vendor/EDMORE/vendor/emtwin/ vendor/EDMORE/vendor/emtwin/
+COPY vendor/EDMORE/vendor/talos-twin/ vendor/EDMORE/vendor/talos-twin/
+COPY vendor/MLM3_Challenges/mlm3/__init__.py vendor/MLM3_Challenges/mlm3/edmore.py \
+     vendor/MLM3_Challenges/mlm3/skills.py vendor/MLM3_Challenges/mlm3/
+COPY autotem/__init__.py autotem/paths.py autotem/compliance.py autotem/diagnostics.py \
+     autotem/twin_manager.py autotem/evaluator.py autotem/parallel.py autotem/
+RUN chmod -R a-w autotem vendor
+
+ENV PYTHONPATH=/opt/autotem \
+    PATH="/opt/autotem/.venv/bin:${PATH}" \
+    EDMORE=/opt/autotem/vendor/EDMORE \
+    MLM3_CHALLENGES=/opt/autotem/vendor/MLM3_Challenges \
+    MPLCONFIGDIR=/tmp/mpl \
+    OPENBLAS_NUM_THREADS=1 \
+    OMP_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    NUMEXPR_NUM_THREADS=1 \
+    NUMBA_NUM_THREADS=1 \
+    OPENCV_FOR_THREADS_NUM=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+FROM runtime AS twin
+COPY --chmod=0444 autotem/harbor_dev_server.py /opt/autotem/autotem/
+RUN groupadd -g 1001 twinuser && useradd -m -u 1001 -g 1001 -s /bin/bash twinuser
+USER twinuser
+
+FROM runtime AS verifier
+COPY --chmod=0444 autotem/harbor_grade.py /opt/autotem/autotem/
+# Validate the source lock without copying it into a layer. Keep only the validation seeds.
+RUN --mount=type=bind,source=protocol/replay.json,target=/opt/autotem/protocol/replay.json \
+    --mount=type=bind,source=protocol/replay.sha256,target=/opt/autotem/protocol/replay.sha256 \
+    python - <<'PYTHON'
+import json
+from pathlib import Path
+from autotem.paths import load_verified_splits
+
+seeds = load_verified_splits()["splits"]["val_seeds"]
+Path("/tmp/val.json").write_text(json.dumps({"splits": {"val_seeds": seeds}}))
+PYTHON
+RUN mkdir -p /app/skills /logs/verifier /opt/autotem/protocol && \
+    cd /opt/autotem/protocol && mv /tmp/val.json replay.json && \
+    sha256sum replay.json > replay.sha256 && chmod 0600 replay.json replay.sha256

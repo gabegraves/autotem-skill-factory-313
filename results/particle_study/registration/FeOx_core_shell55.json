@@ -1,0 +1,43 @@
+{
+  "specimen": "FeOx_core_shell",
+  "seed": 55,
+  "parameters": {
+    "size_nm": [
+      10,
+      30
+    ],
+    "aspect": [
+      1,
+      1.6
+    ]
+  },
+  "reference_frame": {
+    "centre_nm": [
+      1329.0087338198025,
+      1482.5824468653652
+    ],
+    "offset_nm": [
+      -26.34198859544199,
+      -18.22591166786856
+    ],
+    "specimen": "FeOx_core_shell"
+  },
+  "base": {
+    "specimen": "FeOx_core_shell",
+    "true": 770,
+    "found": 684,
+    "matched": 682,
+    "precision": 0.9971,
+    "recall": 0.8857,
+    "f1": 0.9381
+  },
+  "inverted": {
+    "specimen": "FeOx_core_shell",
+    "true": 770,
+    "found": 517,
+    "matched": 6,
+    "precision": 0.0116,
+    "recall": 0.0078,
+    "f1": 0.0093
+  }
+}

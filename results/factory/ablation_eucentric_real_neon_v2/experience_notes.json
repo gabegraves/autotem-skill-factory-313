@@ -1,0 +1,19 @@
+[
+  {
+    "id": "exp_001",
+    "timestamp_utc": "2026-12-15T20:08:35Z",
+    "task": "eucentric_height",
+    "source_attempt": "eucentric_height_r1",
+    "analyst_model": "claude-cli:claude-opus-5-5:high",
+    "failure_tags": [
+      "illuminated_fov_clipping",
+      "detector_saturation",
+      "zero_net_actuation"
+    ],
+    "note": "Before any image-registration-based tilt/height measurement, verify the beam overfills the FOV unsaturated with visible specimen texture; a static beam envelope always registers as zero shift.",
+    "status": "candidate",
+    "val_score_before": null,
+    "val_score_after": null,
+    "val_delta": null
+  }
+]

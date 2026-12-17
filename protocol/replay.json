@@ -1,0 +1,14 @@
+{
+  "official_tasks": [
+    "tem_autofocus",
+    "eucentric_height",
+    "center_c2_aperture",
+    "find_particles",
+    "raster_count"
+  ],
+  "splits": {
+    "smoke_seeds": [1, 2],
+    "dev_seeds": [1, 2, 4, 12, 20, 26],
+    "val_seeds": [51, 53, 54, 55, 57, 68]
+  }
+}

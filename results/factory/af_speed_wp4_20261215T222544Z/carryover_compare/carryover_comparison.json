@@ -1,0 +1,133 @@
+{
+  "timestamp_utc": "2026-12-15T22:43:40Z",
+  "engine": "chrome",
+  "seeds": [
+    1,
+    2
+  ],
+  "mode": "official-sequential",
+  "baseline": {
+    "label": "baseline",
+    "eucentric_ok": [
+      false,
+      false
+    ],
+    "autofocus_ok": [
+      false,
+      false
+    ],
+    "autofocus_pass_all": false,
+    "autofocus_mean_seconds": 76.623,
+    "autofocus_score": 0.0,
+    "runs": [
+      {
+        "seed": 1,
+        "ok": false,
+        "seconds": 76.981,
+        "check_details": {
+          "defocus_nm": -2250.267085401507
+        },
+        "metrics_before": {
+          "defocus_nm": 863.3947550559085,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "metrics_after": {
+          "defocus_nm": -2250.264133861764,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "n_images": 37
+      },
+      {
+        "seed": 2,
+        "ok": false,
+        "seconds": 76.264,
+        "check_details": {
+          "defocus_nm": -1692.2810211553904
+        },
+        "metrics_before": {
+          "defocus_nm": -2529.5578119573506,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "metrics_after": {
+          "defocus_nm": -1692.2832672116938,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "n_images": 37
+      }
+    ]
+  },
+  "candidate": {
+    "label": "candidate",
+    "eucentric_ok": [
+      false,
+      false
+    ],
+    "autofocus_ok": [
+      false,
+      false
+    ],
+    "autofocus_pass_all": false,
+    "autofocus_mean_seconds": 71.315,
+    "autofocus_score": 0.0,
+    "runs": [
+      {
+        "seed": 1,
+        "ok": false,
+        "seconds": 70.947,
+        "check_details": {
+          "defocus_nm": -301.4354678347017
+        },
+        "metrics_before": {
+          "defocus_nm": 863.3978948703221,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "metrics_after": {
+          "defocus_nm": -301.4310807635061,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "n_images": 35
+      },
+      {
+        "seed": 2,
+        "ok": false,
+        "seconds": 71.683,
+        "check_details": {
+          "defocus_nm": -141.37556937939635
+        },
+        "metrics_before": {
+          "defocus_nm": -2529.5688374248216,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "metrics_after": {
+          "defocus_nm": -141.3737531548092,
+          "eucentricZ_um": -18.420951711013913,
+          "c2Aperture": 1.2578930890677604,
+          "beamShift": 0.7069878305192105,
+          "c2Stig": 0.5625863841036334
+        },
+        "n_images": 35
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "type": "powder",
+    "seed": 7,
+    "number_per_um2": 12,
+    "fraction_basis": "number",
+    "support": {
+      "kind": "lacey",
+      "hole_um": 1.0,
+      "strand_nm": 40,
+      "filled_fraction": 0.04
+    },
+    "phases": [
+      {
+        "material": "MgO",
+        "fraction": 0.4,
+        "shape": "cube",
+        "size_nm": 25,
+        "orientation": "facet"
+      },
+      {
+        "material": "Au",
+        "fraction": 0.3,
+        "shape": "sphere",
+        "size_nm": 25
+      },
+      {
+        "material": "ZnO",
+        "fraction": 0.3,
+        "shape": "rod",
+        "size_nm": 20,
+        "aspect": 6
+      }
+    ]
+  },
+  {
+    "type": "powder",
+    "seed": 11,
+    "number_per_um2": 16,
+    "fraction_basis": "number",
+    "support": {
+      "kind": "lacey",
+      "hole_um": 1.0,
+      "strand_nm": 30,
+      "filled_fraction": 0.04
+    },
+    "phases": [
+      {
+        "material": "MgO",
+        "fraction": 0.25,
+        "shape": "cube",
+        "size_nm": 22,
+        "orientation": "facet"
+      },
+      {
+        "material": "Au",
+        "fraction": 0.25,
+        "shape": "sphere",
+        "size_nm": 32
+      },
+      {
+        "material": "ZnO",
+        "fraction": 0.5,
+        "shape": "rod",
+        "size_nm": 17,
+        "aspect": 5
+      }
+    ]
+  },
+  {
+    "type": "powder",
+    "seed": 64,
+    "number_per_um2": 11,
+    "fraction_basis": "number",
+    "support": {
+      "kind": "lacey",
+      "hole_um": 1.0,
+      "strand_nm": 55,
+      "filled_fraction": 0.04
+    },
+    "phases": [
+      {
+        "material": "MgO",
+        "fraction": 0.25,
+        "shape": "cube",
+        "size_nm": 34,
+        "orientation": "facet"
+      },
+      {
+        "material": "Au",
+        "fraction": 0.25,
+        "shape": "sphere",
+        "size_nm": 22
+      },
+      {
+        "material": "ZnO",
+        "fraction": 0.5,
+        "shape": "rod",
+        "size_nm": 24,
+        "aspect": 7
+      }
+    ]
+  }
+]

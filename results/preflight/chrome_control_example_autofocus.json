@@ -1,0 +1,1514 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-14T22:45:52Z",
+  "provenance": "MEASURED",
+  "engine": "chrome",
+  "mode": "isolated",
+  "specimen_override": null,
+  "split": "smoke_seeds",
+  "splits_sha256": "49827f309eff627d5db4b67c682ec65c6c8b86b830c359a8ca30463e1edff2ce",
+  "seeds": [
+    1,
+    2
+  ],
+  "requested_tasks": [
+    "tem_autofocus"
+  ],
+  "skills_path": "autotem/controls/control_example_autofocus.py",
+  "official_5task_score": 0.18535,
+  "subset_mean_score": 0.92677,
+  "tasks_passing_all_seeds": 1,
+  "total_wall_seconds": 58.051,
+  "twin_startups": [
+    {
+      "engine": "chrome",
+      "port": 7524,
+      "link_port": 8777,
+      "workbench_port": 8780,
+      "boot_seconds": 1.429,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": "results/preflight/logs/tem_twin_chrome_7524.log"
+    },
+    {
+      "engine": "chrome",
+      "port": 7524,
+      "link_port": 8777,
+      "workbench_port": 8780,
+      "boot_seconds": 1.369,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": "results/preflight/logs/tem_twin_chrome_7524.log"
+    }
+  ],
+  "tasks": {
+    "tem_autofocus": {
+      "score": 0.92677,
+      "success_rate": 1.0,
+      "pass_all_seeds": true,
+      "mean_seconds": 23.706,
+      "compliance": {
+        "ok": true,
+        "path": "autotem/controls/control_example_autofocus.py",
+        "skill_meta": {
+          "name": "control_example_autofocus",
+          "task": "tem_autofocus",
+          "instrument": "TEM",
+          "description": "Upstream example: focus the objective lens by minimising image contrast.",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "tem_autofocus",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 24.296,
+          "prep_seconds": 3.172,
+          "skill_path": "autotem/controls/control_example_autofocus.py",
+          "source_sha256_12": "535885dad740",
+          "params": {},
+          "returned": {
+            "defocus_m": -3.7375737030634e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -6.705825243534927
+          },
+          "metrics_before": {
+            "defocus_nm": 863.4081530025549,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -6.706173209475072,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 55,
+            "n_images": 27,
+            "images": [
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 6813.0,
+                "mean": 11167.81,
+                "std": 544.78,
+                "p99": 12465.0,
+                "max": 15358.0,
+                "contrast": 0.04878,
+                "saturated_frac": 0.0,
+                "elapsed_s": 1.05
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7953.0,
+                "mean": 11263.4,
+                "std": 511.12,
+                "p99": 12482.0,
+                "max": 14171.0,
+                "contrast": 0.04538,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.686
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 9778.0,
+                "mean": 11360.69,
+                "std": 317.83,
+                "p99": 12112.0,
+                "max": 13301.0,
+                "contrast": 0.02798,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.691
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 8972.0,
+                "mean": 11459.11,
+                "std": 458.92,
+                "p99": 12552.0,
+                "max": 13820.0,
+                "contrast": 0.04005,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.661
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 8258.0,
+                "mean": 11557.01,
+                "std": 544.34,
+                "p99": 12841.0,
+                "max": 17291.0,
+                "contrast": 0.0471,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.677
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7435.0,
+                "mean": 11657.59,
+                "std": 576.56,
+                "p99": 13013.57,
+                "max": 19632.0,
+                "contrast": 0.04946,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.661
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7178.0,
+                "mean": 11759.32,
+                "std": 595.77,
+                "p99": 13136.0,
+                "max": 23775.0,
+                "contrast": 0.05066,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.657
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7162.0,
+                "mean": 11863.49,
+                "std": 615.47,
+                "p99": 13261.0,
+                "max": 32119.0,
+                "contrast": 0.05188,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.677
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 6779.0,
+                "mean": 11969.28,
+                "std": 640.87,
+                "p99": 13370.0,
+                "max": 41670.0,
+                "contrast": 0.05354,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.717
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7664.0,
+                "mean": 11273.96,
+                "std": 506.15,
+                "p99": 12482.0,
+                "max": 14613.0,
+                "contrast": 0.0449,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.67
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 8384.0,
+                "mean": 11299.09,
+                "std": 482.87,
+                "p99": 12454.0,
+                "max": 14810.0,
+                "contrast": 0.04274,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.674
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 9021.0,
+                "mean": 11324.01,
+                "std": 444.83,
+                "p99": 12388.0,
+                "max": 14203.0,
+                "contrast": 0.03928,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.657
+              }
+            ],
+            "calls_head": [
+              {
+                "t_s": 0.583,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.1396036687728738e-06",
+                "elapsed_s": 0.191
+              },
+              {
+                "t_s": 1.633,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.05,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 6813.0,
+                  "mean": 11167.81,
+                  "std": 544.78,
+                  "p99": 12465.0,
+                  "max": 15358.0,
+                  "contrast": 0.04878,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 1.05
+                }
+              },
+              {
+                "t_s": 1.854,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-6.396036687728739e-07",
+                "elapsed_s": 0.211
+              },
+              {
+                "t_s": 2.54,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.686,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 7953.0,
+                  "mean": 11263.4,
+                  "std": 511.12,
+                  "p99": 12482.0,
+                  "max": 14171.0,
+                  "contrast": 0.04538,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.686
+                }
+              },
+              {
+                "t_s": 2.69,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.396036687728738e-07",
+                "elapsed_s": 0.14
+              },
+              {
+                "t_s": 3.381,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.691,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 9778.0,
+                  "mean": 11360.69,
+                  "std": 317.83,
+                  "p99": 12112.0,
+                  "max": 13301.0,
+                  "contrast": 0.02798,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.691
+                }
+              },
+              {
+                "t_s": 3.568,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "3.603963312271263e-07",
+                "elapsed_s": 0.18
+              },
+              {
+                "t_s": 4.228,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.661,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 8972.0,
+                  "mean": 11459.11,
+                  "std": 458.92,
+                  "p99": 12552.0,
+                  "max": 13820.0,
+                  "contrast": 0.04005,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.661
+                }
+              },
+              {
+                "t_s": 4.482,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "8.603963312271261e-07",
+                "elapsed_s": 0.247
+              },
+              {
+                "t_s": 5.159,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.677,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 8258.0,
+                  "mean": 11557.01,
+                  "std": 544.34,
+                  "p99": 12841.0,
+                  "max": 17291.0,
+                  "contrast": 0.0471,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.677
+                }
+              },
+              {
+                "t_s": 5.337,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "1.360396331227126e-06",
+                "elapsed_s": 0.171
+              },
+              {
+                "t_s": 5.998,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.661,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 7435.0,
+                  "mean": 11657.59,
+                  "std": 576.56,
+                  "p99": 13013.57,
+                  "max": 19632.0,
+                  "contrast": 0.04946,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.661
+                }
+              },
+              {
+                "t_s": 6.18,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "1.8603963312271263e-06",
+                "elapsed_s": 0.174
+              },
+              {
+                "t_s": 6.837,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.657,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 7178.0,
+                  "mean": 11759.32,
+                  "std": 595.77,
+                  "p99": 13136.0,
+                  "max": 23775.0,
+                  "contrast": 0.05066,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.657
+                }
+              },
+              {
+                "t_s": 7.01,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.360396331227126e-06",
+                "elapsed_s": 0.167
+              }
+            ],
+            "calls_tail": [
+              {
+                "t_s": 20.668,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.691,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10354.0,
+                  "mean": 11392.72,
+                  "std": 256.3,
+                  "p99": 11994.0,
+                  "max": 12588.0,
+                  "contrast": 0.0225,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.691
+                }
+              },
+              {
+                "t_s": 20.847,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "3.1514934773376716e-08",
+                "elapsed_s": 0.172
+              },
+              {
+                "t_s": 21.557,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.71,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10170.0,
+                  "mean": 11397.38,
+                  "std": 260.9,
+                  "p99": 12008.0,
+                  "max": 12582.0,
+                  "contrast": 0.02289,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.71
+                }
+              },
+              {
+                "t_s": 21.724,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "6.276493477337673e-08",
+                "elapsed_s": 0.158
+              },
+              {
+                "t_s": 22.407,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.683,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10232.0,
+                  "mean": 11405.16,
+                  "std": 273.2,
+                  "p99": 12047.57,
+                  "max": 12721.0,
+                  "contrast": 0.02395,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.683
+                }
+              },
+              {
+                "t_s": 22.583,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "9.401493477337672e-08",
+                "elapsed_s": 0.168
+              },
+              {
+                "t_s": 23.262,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.679,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 9728.0,
+                  "mean": 11411.08,
+                  "std": 292.2,
+                  "p99": 12099.0,
+                  "max": 12846.0,
+                  "contrast": 0.02561,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.679
+                }
+              },
+              {
+                "t_s": 23.449,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "1.252649347733767e-07",
+                "elapsed_s": 0.179
+              },
+              {
+                "t_s": 24.126,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.677,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10007.0,
+                  "mean": 11418.16,
+                  "std": 314.96,
+                  "p99": 12164.0,
+                  "max": 13005.0,
+                  "contrast": 0.02758,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.677
+                }
+              },
+              {
+                "t_s": 24.296,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-3.7375737030634e-09",
+                "elapsed_s": 0.163
+              }
+            ]
+          }
+        },
+        {
+          "task": "tem_autofocus",
+          "seed": 2,
+          "specimen": "Au_on_holey_carbon",
+          "ok": true,
+          "seconds": 23.115,
+          "prep_seconds": 3.303,
+          "skill_path": "autotem/controls/control_example_autofocus.py",
+          "source_sha256_12": "535885dad740",
+          "params": {},
+          "returned": {
+            "defocus_m": -3.4705243687672696e-09
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "defocus_nm": -6.413349550553155
+          },
+          "metrics_before": {
+            "defocus_nm": -2538.555828835768,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "metrics_after": {
+            "defocus_nm": -6.409720714914448,
+            "eucentricZ_um": 0,
+            "c2Aperture": 0.017274460093726667,
+            "beamShift": 0.03081746007315815,
+            "c2Stig": 0.028448359480826184
+          },
+          "stage_before": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 55,
+            "n_images": 27,
+            "images": [
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 3042.0,
+                "mean": 10544.85,
+                "std": 561.64,
+                "p99": 11859.0,
+                "max": 20271.0,
+                "contrast": 0.05326,
+                "saturated_frac": 0.0,
+                "elapsed_s": 1.033
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 3305.0,
+                "mean": 10634.63,
+                "std": 566.26,
+                "p99": 11962.0,
+                "max": 20406.0,
+                "contrast": 0.05325,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.707
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 3878.0,
+                "mean": 10724.32,
+                "std": 570.29,
+                "p99": 12068.0,
+                "max": 19483.0,
+                "contrast": 0.05318,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.705
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 4231.0,
+                "mean": 10814.23,
+                "std": 572.2,
+                "p99": 12163.0,
+                "max": 19528.0,
+                "contrast": 0.05291,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.657
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 4800.0,
+                "mean": 10904.44,
+                "std": 573.78,
+                "p99": 12266.0,
+                "max": 20222.0,
+                "contrast": 0.05262,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.653
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 4958.0,
+                "mean": 10996.75,
+                "std": 575.6,
+                "p99": 12358.0,
+                "max": 16966.0,
+                "contrast": 0.05234,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.659
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 5649.0,
+                "mean": 11092.12,
+                "std": 575.94,
+                "p99": 12464.0,
+                "max": 16796.0,
+                "contrast": 0.05192,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.657
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7111.0,
+                "mean": 11187.18,
+                "std": 565.15,
+                "p99": 12545.0,
+                "max": 16124.0,
+                "contrast": 0.05052,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.648
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 8506.0,
+                "mean": 11283.95,
+                "std": 519.63,
+                "p99": 12527.0,
+                "max": 14647.0,
+                "contrast": 0.04605,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.666
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7084.0,
+                "mean": 11186.53,
+                "std": 565.08,
+                "p99": 12537.0,
+                "max": 16754.0,
+                "contrast": 0.05051,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.654
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7665.0,
+                "mean": 11212.72,
+                "std": 559.36,
+                "p99": 12545.0,
+                "max": 16283.0,
+                "contrast": 0.04989,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.676
+              },
+              {
+                "shape": [
+                  512,
+                  512
+                ],
+                "dtype": "int32",
+                "requested_size": 512,
+                "exposure_s": 0.2,
+                "pixel_size_nm": 0.6087,
+                "min": 7969.0,
+                "mean": 11236.78,
+                "std": 549.7,
+                "p99": 12545.0,
+                "max": 15607.0,
+                "contrast": 0.04892,
+                "saturated_frac": 0.0,
+                "elapsed_s": 0.649
+              }
+            ],
+            "calls_head": [
+              {
+                "t_s": 0.243,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-4.5355683004093406e-06",
+                "elapsed_s": 0.171
+              },
+              {
+                "t_s": 1.276,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.033,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 3042.0,
+                  "mean": 10544.85,
+                  "std": 561.64,
+                  "p99": 11859.0,
+                  "max": 20271.0,
+                  "contrast": 0.05326,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 1.033
+                }
+              },
+              {
+                "t_s": 1.46,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-4.035568300409341e-06",
+                "elapsed_s": 0.177
+              },
+              {
+                "t_s": 2.166,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.707,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 3305.0,
+                  "mean": 10634.63,
+                  "std": 566.26,
+                  "p99": 11962.0,
+                  "max": 20406.0,
+                  "contrast": 0.05325,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.707
+                }
+              },
+              {
+                "t_s": 2.343,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-3.535568300409341e-06",
+                "elapsed_s": 0.172
+              },
+              {
+                "t_s": 3.048,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.705,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 3878.0,
+                  "mean": 10724.32,
+                  "std": 570.29,
+                  "p99": 12068.0,
+                  "max": 19483.0,
+                  "contrast": 0.05318,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.705
+                }
+              },
+              {
+                "t_s": 3.222,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-3.035568300409341e-06",
+                "elapsed_s": 0.168
+              },
+              {
+                "t_s": 3.88,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.657,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 4231.0,
+                  "mean": 10814.23,
+                  "std": 572.2,
+                  "p99": 12163.0,
+                  "max": 19528.0,
+                  "contrast": 0.05291,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.657
+                }
+              },
+              {
+                "t_s": 4.053,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-2.535568300409341e-06",
+                "elapsed_s": 0.168
+              },
+              {
+                "t_s": 4.706,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.653,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 4800.0,
+                  "mean": 10904.44,
+                  "std": 573.78,
+                  "p99": 12266.0,
+                  "max": 20222.0,
+                  "contrast": 0.05262,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.653
+                }
+              },
+              {
+                "t_s": 4.97,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-2.035568300409341e-06",
+                "elapsed_s": 0.259
+              },
+              {
+                "t_s": 5.63,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.659,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 4958.0,
+                  "mean": 10996.75,
+                  "std": 575.6,
+                  "p99": 12358.0,
+                  "max": 16966.0,
+                  "contrast": 0.05234,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.659
+                }
+              },
+              {
+                "t_s": 5.805,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.535568300409341e-06",
+                "elapsed_s": 0.17
+              },
+              {
+                "t_s": 6.462,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.657,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 5649.0,
+                  "mean": 11092.12,
+                  "std": 575.94,
+                  "p99": 12464.0,
+                  "max": 16796.0,
+                  "contrast": 0.05192,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.657
+                }
+              },
+              {
+                "t_s": 6.636,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-1.035568300409341e-06",
+                "elapsed_s": 0.168
+              }
+            ],
+            "calls_tail": [
+              {
+                "t_s": 19.615,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.65,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10213.0,
+                  "mean": 11380.16,
+                  "std": 260.59,
+                  "p99": 11991.0,
+                  "max": 12588.0,
+                  "contrast": 0.0229,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.65
+                }
+              },
+              {
+                "t_s": 19.789,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-4.318300409341194e-09",
+                "elapsed_s": 0.167
+              },
+              {
+                "t_s": 20.459,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.67,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10240.0,
+                  "mean": 11386.05,
+                  "std": 256.38,
+                  "p99": 11986.0,
+                  "max": 12528.0,
+                  "contrast": 0.02252,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.67
+                }
+              },
+              {
+                "t_s": 20.633,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "2.6931699590658824e-08",
+                "elapsed_s": 0.169
+              },
+              {
+                "t_s": 21.274,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.641,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10131.0,
+                  "mean": 11393.21,
+                  "std": 260.83,
+                  "p99": 12004.0,
+                  "max": 12523.0,
+                  "contrast": 0.02289,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.641
+                }
+              },
+              {
+                "t_s": 21.45,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "5.8181699590658816e-08",
+                "elapsed_s": 0.17
+              },
+              {
+                "t_s": 22.149,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.698,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10111.0,
+                  "mean": 11398.69,
+                  "std": 273.22,
+                  "p99": 12038.0,
+                  "max": 12624.0,
+                  "contrast": 0.02397,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.698
+                }
+              },
+              {
+                "t_s": 22.314,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "8.943169959065881e-08",
+                "elapsed_s": 0.159
+              },
+              {
+                "t_s": 22.944,
+                "op": "call",
+                "path": "m.acquisition.acquire_camera_image",
+                "args": [
+                  "'BM-Ceta'",
+                  "512",
+                  "0.2"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.63,
+                "image": {
+                  "shape": [
+                    512,
+                    512
+                  ],
+                  "dtype": "int32",
+                  "requested_size": 512,
+                  "exposure_s": 0.2,
+                  "pixel_size_nm": 0.6087,
+                  "min": 10104.0,
+                  "mean": 11405.52,
+                  "std": 295.19,
+                  "p99": 12100.0,
+                  "max": 12820.0,
+                  "contrast": 0.02588,
+                  "saturated_frac": 0.0,
+                  "elapsed_s": 0.63
+                }
+              },
+              {
+                "t_s": 23.115,
+                "op": "set",
+                "path": "m.optics.focusing.tem.defocus",
+                "value": "-3.4705243687672696e-09",
+                "elapsed_s": 0.164
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

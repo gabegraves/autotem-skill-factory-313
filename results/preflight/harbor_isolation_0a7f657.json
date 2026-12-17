@@ -1,0 +1,123 @@
+{
+  "upstream": "0a7f65703fac64aecfb36278433ff95fae12a05e",
+  "images": {
+    "agent": "sha256:7ec48ad2f93b343393dbea72d8636d9c41334bf6abeb2224c3e56b570d9769e9",
+    "twin": "sha256:8e6e1ebf6a987a6346d9a620fec14dcb604cb0c6bd4ab97012917fc072b77095",
+    "verifier": "sha256:5267e49ff7027fb67a798ff6b8ea118ab507f41459053c88cf7f195071f2cda0"
+  },
+  "verifier_and_twin_matching_sources": {
+    "autotem/compliance.py": "b55c3cb4d7d09fceff45fc1091595828389aea23ee5a708fa8425f9b7e7f8027",
+    "vendor/MLM3_Challenges/mlm3/skills.py": "3133a06c805478d807f08aef6acc857318ae66b0a226972a6d9aecbda9e2d539"
+  },
+  "controls": {
+    "control_nop": {
+      "reward": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": 0,
+      "mean_seconds": 0.0,
+      "compliance_ok": 0
+    },
+    "control_oracle": {
+      "reward": 0.94917,
+      "success_rate": 1.0,
+      "pass_all_seeds": 1,
+      "mean_seconds": 16.076,
+      "compliance_ok": 1
+    }
+  },
+  "verifier_rejections": 3,
+  "existing_skills_replay": {
+    "center_c2_aperture": {
+      "probes_rejected": 3,
+      "dev_control": "passed",
+      "n_passed": 6,
+      "skill_sha256": "670321e02c1107d37b7deda59a3ee2718cf6488a3ddf413a81618eae0cc709af"
+    },
+    "eucentric_height": {
+      "probes_rejected": 3,
+      "dev_control": "passed",
+      "n_passed": 6,
+      "skill_sha256": "b1588a635ca536e4b2495d599c4e85fb5a99e9e635ba11ba73f25ff313209a8b"
+    },
+    "find_particles": {
+      "probes_rejected": 3,
+      "dev_control": "passed",
+      "n_passed": 6,
+      "skill_sha256": "834e1992ff83366b26aa8ed5bcb4ceb4af6f0523cc23ecb8b581d47d898ec5f4"
+    },
+    "raster_count": {
+      "probes_rejected": 3,
+      "dev_control": "passed",
+      "n_passed": 6,
+      "skill_sha256": "555fac342a6ffaec1bf3422433a890dd037c4e5e9879c93c684751d238372fe1"
+    },
+    "tem_autofocus": {
+      "probes_rejected": 3,
+      "dev_control": "passed",
+      "n_passed": 6,
+      "skill_sha256": "5e8fcc25eeede1e4ebeeb9b1aadc300a763999a1cad50b447dc9d15334daa32d"
+    }
+  },
+  "image_control": {
+    "gpt-6.2-sol": {
+      "images": 1,
+      "color": "red",
+      "noop_passes": 0
+    },
+    "gpt-6.3-astra": {
+      "images": 2,
+      "color": "red",
+      "noop_passes": 0
+    },
+    "claude-fable-5-2": {
+      "images": 1,
+      "color": "red",
+      "noop_passes": 0
+    },
+    "claude-opus-5-5": {
+      "images": 1,
+      "color": "red",
+      "noop_passes": 0
+    }
+  },
+  "prior_audit": {
+    "trials": 9,
+    "transcripts": 9,
+    "skills": 9,
+    "seeds": 54,
+    "passes": 53,
+    "agent_hits": 0,
+    "skill_hits": 0,
+    "observation_hits": 4,
+    "prompt_hits": 0
+  },
+  "prior_matches": [
+    {
+      "trial": "raster_count__jYuCQ6w",
+      "channel": "observation",
+      "location": 12,
+      "pattern": "builtins",
+      "count": 1,
+      "line": 12,
+      "traceback": true
+    },
+    {
+      "trial": "raster_count__zHDhZRY",
+      "channel": "observation",
+      "location": 11,
+      "pattern": "/opt/autotem",
+      "count": 1,
+      "line": 37,
+      "traceback": true
+    },
+    {
+      "trial": "raster_count__Na2KQjj",
+      "channel": "observation",
+      "location": 6,
+      "pattern": "/opt/autotem",
+      "count": 2,
+      "line": 18,
+      "traceback": true
+    }
+  ]
+}

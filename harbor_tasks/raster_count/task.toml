@@ -1,0 +1,56 @@
+schema_version = "1.4"
+artifacts = ["/app/skills"]
+
+[task]
+name = "autotem/raster-count"
+version = "0.1.0"
+description = "MLM3 Challenge 3.13 autonomous TEM skill synthesis: Task: raster_count. Given params region_nm=[x0, y0, x1, y1] (~2x2 um in stage nm), tile the region with overlapping images, suppress carbon-support edges, deduplicate particles across tile borders, and return {'count': int} within <=15% of the true count."
+keywords = ["microscopy", "tem", "edmore", "skill-factory", "raster_count"]
+
+[[task.authors]]
+name = "AutoTEM Team"
+email = "gabegraves@users.noreply.github.com"
+
+[metadata]
+challenge = "MLM3-3.13"
+official_task = "raster_count"
+dev_split = "dev_seeds"
+verifier_split = "val_seeds"
+
+[agent]
+timeout_sec = 900.0
+user = "agent"
+
+[environment]
+docker_image = "autotem-harbor-agent:latest"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 4096
+os = "linux"
+workdir = "/app"
+mcp_servers = []
+
+[environment.env]
+AUTOTEM_TASK = "raster_count"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+AUTOTEM_VERIFIER_SPLIT = "val_seeds"
+AUTOTEM_VERIFIER_ENGINE = "python"
+AUTOTEM_VERIFIER_WORKERS = "3"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 24576
+os = "linux"
+workdir = "/app"
+mcp_servers = []
+
+[solution.env]

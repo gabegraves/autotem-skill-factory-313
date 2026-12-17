@@ -1,0 +1,51 @@
+{
+  "provenance": "MEASURED",
+  "harbor_version": "0.28.0",
+  "schema_version": "1.4",
+  "nop_trial": {
+    "reward_json": {
+      "reward": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": 0,
+      "mean_seconds": 0.0,
+      "compliance_ok": 0
+    },
+    "reason": "missing_skill_file"
+  },
+  "oracle_trial": {
+    "task": "tem_autofocus",
+    "split": "val_seeds",
+    "seeds": [
+      51,
+      53,
+      54,
+      55,
+      57,
+      68
+    ],
+    "reward_json": {
+      "reward": 0.95021,
+      "success_rate": 1.0,
+      "pass_all_seeds": 1,
+      "mean_seconds": 15.719,
+      "compliance_ok": 1
+    },
+    "total_wall_seconds": 36.34
+  },
+  "sidecar_isolation_proof": {
+    "agent_whoami": "agent",
+    "external_internet_blocked": true,
+    "dev_seed_1_eval_ok": true,
+    "val_seed_51_rejected": true,
+    "dev_probe_ok": true,
+    "dev_probe_returned": {
+      "shape": [
+        512,
+        512
+      ],
+      "mean": 5782.673057556152
+    },
+    "dev_probe_images_acquired": 1,
+    "dev_probe_call_count": 1
+  }
+}

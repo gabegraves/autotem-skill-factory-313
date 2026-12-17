@@ -1,0 +1,801 @@
+[
+  {
+    "name": "Area estimate",
+    "utc": "2026-12-17T03:36:37Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "555fac342a6f",
+        "ok": true,
+        "seconds": 5.494,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 201,
+          "relative_error": 0.0945945945945946
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "555fac342a6f",
+        "ok": true,
+        "seconds": 5.469,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 211,
+          "relative_error": 0.004761904761904762
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "555fac342a6f",
+        "ok": true,
+        "seconds": 5.564,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 205,
+          "relative_error": 0.055299539170506916
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "555fac342a6f",
+        "ok": true,
+        "seconds": 5.649,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 231,
+          "relative_error": 0.03125
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "555fac342a6f",
+        "ok": true,
+        "seconds": 5.731,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 210,
+          "relative_error": 0.07079646017699115
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "555fac342a6f",
+        "ok": true,
+        "seconds": 5.322,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 227,
+          "relative_error": 0.0861244019138756
+        },
+        "coverage": null,
+        "images": 4
+      }
+    ],
+    "mean_seconds": 5.538,
+    "score": 0.98189,
+    "passes": 6,
+    "wall_seconds": null
+  },
+  {
+    "name": "Cross-magnification",
+    "utc": "2026-12-17T04:14:51Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "28e67dbee430",
+        "ok": true,
+        "seconds": 8.723,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 221,
+          "relative_error": 0.0045045045045045045
+        },
+        "coverage": 0.9982,
+        "images": 8
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "28e67dbee430",
+        "ok": false,
+        "seconds": 14.683,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 80,
+          "relative_error": 0.6190476190476191
+        },
+        "coverage": 0.3361,
+        "images": 9
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "28e67dbee430",
+        "ok": false,
+        "seconds": 23.318,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 291,
+          "relative_error": 0.34101382488479265
+        },
+        "coverage": 0.9227,
+        "images": 13
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "28e67dbee430",
+        "ok": false,
+        "seconds": 12.726,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 107,
+          "relative_error": 0.5223214285714286
+        },
+        "coverage": 0.4039,
+        "images": 9
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "28e67dbee430",
+        "ok": false,
+        "seconds": 10.595,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 179,
+          "relative_error": 0.2079646017699115
+        },
+        "coverage": 0.8281,
+        "images": 7
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "28e67dbee430",
+        "ok": true,
+        "seconds": 9.907,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 225,
+          "relative_error": 0.07655502392344497
+        },
+        "coverage": 0.8465,
+        "images": 9
+      }
+    ],
+    "mean_seconds": 13.325,
+    "score": 0.31917,
+    "passes": 2,
+    "wall_seconds": 60.331
+  },
+  {
+    "name": "Adjusted moves",
+    "utc": "2026-12-17T04:19:29Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "479432e9b010",
+        "ok": true,
+        "seconds": 15.361,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 228,
+          "relative_error": 0.02702702702702703
+        },
+        "coverage": 0.9982,
+        "images": 13
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "479432e9b010",
+        "ok": false,
+        "seconds": 15.651,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 129,
+          "relative_error": 0.38571428571428573
+        },
+        "coverage": 0.6449,
+        "images": 9
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "479432e9b010",
+        "ok": true,
+        "seconds": 14.158,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 200,
+          "relative_error": 0.07834101382488479
+        },
+        "coverage": 0.9292,
+        "images": 8
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "479432e9b010",
+        "ok": false,
+        "seconds": 15.924,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 112,
+          "relative_error": 0.5
+        },
+        "coverage": 0.4378,
+        "images": 10
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "479432e9b010",
+        "ok": false,
+        "seconds": 13.81,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 176,
+          "relative_error": 0.22123893805309736
+        },
+        "coverage": 0.815,
+        "images": 7
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "479432e9b010",
+        "ok": false,
+        "seconds": 11.602,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 343,
+          "relative_error": 0.6411483253588517
+        },
+        "coverage": 0.7008,
+        "images": 10
+      }
+    ],
+    "mean_seconds": 14.418,
+    "score": 0.31803,
+    "passes": 2,
+    "wall_seconds": 62.093
+  },
+  {
+    "name": "Fixed magnification smoke",
+    "utc": "2026-12-17T04:19:18Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 14.046,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 225,
+          "relative_error": 0.013513513513513514
+        },
+        "coverage": null,
+        "images": 5
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 14.901,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 209,
+          "relative_error": 0.004761904761904762
+        },
+        "coverage": null,
+        "images": 5
+      }
+    ],
+    "mean_seconds": 14.473,
+    "score": 0.95405,
+    "passes": 2,
+    "wall_seconds": 21.69
+  },
+  {
+    "name": "Fixed magnification",
+    "utc": "2026-12-17T04:20:40Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 14.971,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 228,
+          "relative_error": 0.02702702702702703
+        },
+        "coverage": null,
+        "images": 5
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 15.497,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 210,
+          "relative_error": 0.0
+        },
+        "coverage": null,
+        "images": 5
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 15.043,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 217,
+          "relative_error": 0.0
+        },
+        "coverage": null,
+        "images": 5
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 19.494,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 223,
+          "relative_error": 0.004464285714285714
+        },
+        "coverage": null,
+        "images": 7
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 15.079,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 224,
+          "relative_error": 0.008849557522123894
+        },
+        "coverage": null,
+        "images": 5
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "e3426a68fcb2",
+        "ok": true,
+        "seconds": 17.905,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 209,
+          "relative_error": 0.0
+        },
+        "coverage": null,
+        "images": 6
+      }
+    ],
+    "mean_seconds": 16.332,
+    "score": 0.94837,
+    "passes": 6,
+    "wall_seconds": 46.532
+  },
+  {
+    "name": "Mixed camera readout",
+    "utc": "2026-12-17T04:23:00Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "dd6591da5ba9",
+        "ok": true,
+        "seconds": 8.864,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 224,
+          "relative_error": 0.009009009009009009
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "dd6591da5ba9",
+        "ok": false,
+        "seconds": 5.763,
+        "error": "ValueError('Insufficient shared image texture')",
+        "check_details": {
+          "true": 210,
+          "count": -1,
+          "relative_error": 1.0047619047619047
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "dd6591da5ba9",
+        "ok": false,
+        "seconds": 5.854,
+        "error": "ValueError('Insufficient shared image texture')",
+        "check_details": {
+          "true": 217,
+          "count": -1,
+          "relative_error": 1.0046082949308757
+        },
+        "coverage": null,
+        "images": 4
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "dd6591da5ba9",
+        "ok": false,
+        "seconds": 6.491,
+        "error": "ValueError('Insufficient shared image texture')",
+        "check_details": {
+          "true": 224,
+          "count": -1,
+          "relative_error": 1.0044642857142858
+        },
+        "coverage": null,
+        "images": 5
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "dd6591da5ba9",
+        "ok": true,
+        "seconds": 8.823,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 221,
+          "relative_error": 0.022123893805309734
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "dd6591da5ba9",
+        "ok": true,
+        "seconds": 8.904,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 208,
+          "relative_error": 0.004784688995215311
+        },
+        "coverage": 1.0,
+        "images": 5
+      }
+    ],
+    "mean_seconds": 7.45,
+    "score": 0.48786,
+    "passes": 3,
+    "wall_seconds": 30.073
+  },
+  {
+    "name": "Constant camera readout",
+    "utc": "2026-12-17T04:23:56Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "86b943a66d35",
+        "ok": true,
+        "seconds": 12.148,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 223,
+          "relative_error": 0.0045045045045045045
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "86b943a66d35",
+        "ok": true,
+        "seconds": 12.224,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 209,
+          "relative_error": 0.004761904761904762
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "86b943a66d35",
+        "ok": true,
+        "seconds": 12.422,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 216,
+          "relative_error": 0.004608294930875576
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "86b943a66d35",
+        "ok": true,
+        "seconds": 14.073,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 222,
+          "relative_error": 0.008928571428571428
+        },
+        "coverage": 1.0,
+        "images": 6
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "86b943a66d35",
+        "ok": true,
+        "seconds": 12.011,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 222,
+          "relative_error": 0.017699115044247787
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "86b943a66d35",
+        "ok": true,
+        "seconds": 12.435,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 209,
+          "relative_error": 0.0
+        },
+        "coverage": 1.0,
+        "images": 5
+      }
+    ],
+    "mean_seconds": 12.552,
+    "score": 0.9599,
+    "passes": 6,
+    "wall_seconds": 38.07
+  },
+  {
+    "name": "First replay with diagnostics",
+    "utc": "2026-12-17T04:27:12Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "348b0aa9a4b2",
+        "ok": true,
+        "seconds": 12.648,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 224,
+          "relative_error": 0.009009009009009009
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "348b0aa9a4b2",
+        "ok": true,
+        "seconds": 12.652,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 209,
+          "relative_error": 0.004761904761904762
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "348b0aa9a4b2",
+        "ok": true,
+        "seconds": 12.897,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 217,
+          "relative_error": 0.0
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "348b0aa9a4b2",
+        "ok": true,
+        "seconds": 14.792,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 223,
+          "relative_error": 0.004464285714285714
+        },
+        "coverage": 1.0,
+        "images": 6
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "348b0aa9a4b2",
+        "ok": true,
+        "seconds": 12.354,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 222,
+          "relative_error": 0.017699115044247787
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "348b0aa9a4b2",
+        "ok": true,
+        "seconds": 12.912,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 209,
+          "relative_error": 0.0
+        },
+        "coverage": 1.0,
+        "images": 5
+      }
+    ],
+    "mean_seconds": 13.042,
+    "score": 0.95831,
+    "passes": 6,
+    "wall_seconds": null
+  },
+  {
+    "name": "Subpixel refinement",
+    "utc": "2026-12-17T04:35:06Z",
+    "engine": "chrome",
+    "cases": [
+      {
+        "seed": 1,
+        "source_sha256_12": "b92e4fff95e5",
+        "ok": true,
+        "seconds": 13.337,
+        "error": null,
+        "check_details": {
+          "true": 222,
+          "count": 227,
+          "relative_error": 0.02252252252252252
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 2,
+        "source_sha256_12": "b92e4fff95e5",
+        "ok": true,
+        "seconds": 13.8,
+        "error": null,
+        "check_details": {
+          "true": 210,
+          "count": 209,
+          "relative_error": 0.004761904761904762
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 4,
+        "source_sha256_12": "b92e4fff95e5",
+        "ok": true,
+        "seconds": 13.435,
+        "error": null,
+        "check_details": {
+          "true": 217,
+          "count": 216,
+          "relative_error": 0.004608294930875576
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 12,
+        "source_sha256_12": "b92e4fff95e5",
+        "ok": true,
+        "seconds": 14.953,
+        "error": null,
+        "check_details": {
+          "true": 224,
+          "count": 222,
+          "relative_error": 0.008928571428571428
+        },
+        "coverage": 1.0,
+        "images": 6
+      },
+      {
+        "seed": 20,
+        "source_sha256_12": "b92e4fff95e5",
+        "ok": true,
+        "seconds": 12.272,
+        "error": null,
+        "check_details": {
+          "true": 226,
+          "count": 223,
+          "relative_error": 0.01327433628318584
+        },
+        "coverage": 1.0,
+        "images": 5
+      },
+      {
+        "seed": 26,
+        "source_sha256_12": "b92e4fff95e5",
+        "ok": true,
+        "seconds": 12.67,
+        "error": null,
+        "check_details": {
+          "true": 209,
+          "count": 208,
+          "relative_error": 0.004784688995215311
+        },
+        "coverage": 1.0,
+        "images": 5
+      }
+    ],
+    "mean_seconds": 13.411,
+    "score": 0.95719,
+    "passes": 6,
+    "wall_seconds": 41.601
+  }
+]

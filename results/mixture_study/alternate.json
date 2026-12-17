@@ -1,0 +1,885 @@
+{
+  "version": "separate_development_prototype",
+  "author": "Gemini 4 Neon",
+  "sha256": "f1550f443ef2ce4549ff8637401e4584f71c624f476724e2335931fa684b63ad",
+  "capture_trials": 12,
+  "capture_batch_seconds": 139.5,
+  "evaluation_trials": 34,
+  "evaluation_batch_seconds": 525.63,
+  "summary": {
+    "official_6": {
+      "pass": "6/6",
+      "mean_f1": 0.8071,
+      "mean_seconds": 18.83,
+      "matched": 1109,
+      "true": 1443,
+      "found": 1234
+    },
+    "powder_t40_cmp20_60": {
+      "pass": "0/2",
+      "mean_f1": 0.5265,
+      "mean_seconds": 36.89,
+      "matched": 170,
+      "true": 467,
+      "found": 178
+    },
+    "powder_t40_rod20_60": {
+      "pass": "6/6",
+      "mean_f1": 0.7337,
+      "mean_seconds": 37.73,
+      "matched": 34,
+      "true": 55,
+      "found": 39
+    },
+    "powder_t40_rod40_120": {
+      "pass": "2/6",
+      "mean_f1": 0.4917,
+      "mean_seconds": 42.18,
+      "matched": 13,
+      "true": 31,
+      "found": 14
+    },
+    "powder_t8_cmp20_60": {
+      "pass": "2/2",
+      "mean_f1": 0.8057,
+      "mean_seconds": 33.79,
+      "matched": 321,
+      "true": 467,
+      "found": 329
+    },
+    "powder_t8_rod20_60": {
+      "pass": "6/6",
+      "mean_f1": 0.8069,
+      "mean_seconds": 49.76,
+      "matched": 38,
+      "true": 55,
+      "found": 40
+    },
+    "powder_t8_rod40_120": {
+      "pass": "6/6",
+      "mean_f1": 0.7746,
+      "mean_seconds": 51.37,
+      "matched": 23,
+      "true": 31,
+      "found": 28
+    }
+  },
+  "runs": [
+    {
+      "seed": 1,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "official_s1",
+      "seconds": 20.044,
+      "prep_seconds": 5.484,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 212,
+        "found": 180,
+        "matched": 163,
+        "f1": 0.8316326530612245
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "official_s12",
+      "seconds": 19.38,
+      "prep_seconds": 2.887,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 279,
+        "found": 249,
+        "matched": 210,
+        "f1": 0.7954545454545455
+      }
+    },
+    {
+      "seed": 1,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s1_rod20_60",
+      "seconds": 46.527,
+      "prep_seconds": 3.886,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 12,
+        "found": 9,
+        "matched": 9,
+        "f1": 0.8571
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s2_rod40_120",
+      "seconds": 87.747,
+      "prep_seconds": 3.323,
+      "n_images": 7,
+      "ok": true,
+      "check": {
+        "true": 3,
+        "found": 2,
+        "matched": 2,
+        "f1": 0.8
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s12_rod20_60",
+      "seconds": 36.909,
+      "prep_seconds": 3.821,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 13,
+        "found": 8,
+        "matched": 8,
+        "f1": 0.7619
+      }
+    },
+    {
+      "seed": 20,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s20_rod40_120",
+      "seconds": 33.504,
+      "prep_seconds": 2.325,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 5,
+        "found": 7,
+        "matched": 4,
+        "f1": 0.6667
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "powder_t8_s2_cmp20_60",
+      "seconds": 33.718,
+      "prep_seconds": 3.458,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 229,
+        "found": 153,
+        "matched": 150,
+        "f1": 0.7853
+      }
+    },
+    {
+      "seed": 1,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s1_rod40_120",
+      "seconds": 33.813,
+      "prep_seconds": 2.599,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 8,
+        "found": 4,
+        "matched": 4,
+        "f1": 0.6667
+      }
+    },
+    {
+      "seed": 4,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s4_rod20_60",
+      "seconds": 43.541,
+      "prep_seconds": 3.051,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 7,
+        "found": 5,
+        "matched": 5,
+        "f1": 0.8333
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s12_rod40_120",
+      "seconds": 55.811,
+      "prep_seconds": 2.956,
+      "n_images": 5,
+      "ok": false,
+      "check": {
+        "true": 8,
+        "found": 3,
+        "matched": 3,
+        "f1": 0.5455
+      }
+    },
+    {
+      "seed": 26,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s26_rod20_60",
+      "seconds": 34.916,
+      "prep_seconds": 3.865,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 5,
+        "found": 6,
+        "matched": 4,
+        "f1": 0.7273
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "powder_t40_s12_cmp20_60",
+      "seconds": 32.07,
+      "prep_seconds": 2.675,
+      "n_images": 5,
+      "ok": false,
+      "check": {
+        "true": 238,
+        "found": 96,
+        "matched": 91,
+        "f1": 0.5449
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "official_s2",
+      "seconds": 18.744,
+      "prep_seconds": 5.732,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 437,
+        "found": 380,
+        "matched": 364,
+        "f1": 0.8910648714810282
+      }
+    },
+    {
+      "seed": 20,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "official_s20",
+      "seconds": 20.223,
+      "prep_seconds": 2.416,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 38,
+        "found": 33,
+        "matched": 27,
+        "f1": 0.7605633802816901
+      }
+    },
+    {
+      "seed": 1,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s1_rod40_120",
+      "seconds": 46.762,
+      "prep_seconds": 3.973,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 8,
+        "found": 7,
+        "matched": 6,
+        "f1": 0.8
+      }
+    },
+    {
+      "seed": 4,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s4_rod20_60",
+      "seconds": 56.795,
+      "prep_seconds": 3.336,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 7,
+        "found": 5,
+        "matched": 5,
+        "f1": 0.8333
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s12_rod40_120",
+      "seconds": 51.158,
+      "prep_seconds": 3.196,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 8,
+        "found": 6,
+        "matched": 5,
+        "f1": 0.7143
+      }
+    },
+    {
+      "seed": 26,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s26_rod20_60",
+      "seconds": 40.579,
+      "prep_seconds": 2.98,
+      "n_images": 6,
+      "ok": true,
+      "check": {
+        "true": 5,
+        "found": 4,
+        "matched": 4,
+        "f1": 0.8889
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "powder_t8_s12_cmp20_60",
+      "seconds": 33.857,
+      "prep_seconds": 4.33,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 238,
+        "found": 176,
+        "matched": 171,
+        "f1": 0.8261
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s2_rod20_60",
+      "seconds": 33.154,
+      "prep_seconds": 3.655,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 8,
+        "found": 5,
+        "matched": 5,
+        "f1": 0.7692
+      }
+    },
+    {
+      "seed": 4,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s4_rod40_120",
+      "seconds": 43.071,
+      "prep_seconds": 2.547,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 5,
+        "found": 4,
+        "matched": 3,
+        "f1": 0.6667
+      }
+    },
+    {
+      "seed": 20,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s20_rod20_60",
+      "seconds": 36.783,
+      "prep_seconds": 2.966,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 10,
+        "found": 7,
+        "matched": 6,
+        "f1": 0.7059
+      }
+    },
+    {
+      "seed": 26,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s26_rod40_120",
+      "seconds": 50.38,
+      "prep_seconds": 2.265,
+      "n_images": 5,
+      "ok": false,
+      "check": {
+        "true": 2,
+        "found": 0,
+        "matched": 0,
+        "f1": 0.0
+      }
+    },
+    {
+      "seed": 4,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "official_s4",
+      "seconds": 17.32,
+      "prep_seconds": 5.312,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 150,
+        "found": 152,
+        "matched": 112,
+        "f1": 0.7417218543046358
+      }
+    },
+    {
+      "seed": 26,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "official_s26",
+      "seconds": 17.255,
+      "prep_seconds": 3.208,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 327,
+        "found": 240,
+        "matched": 233,
+        "f1": 0.8218694885361552
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s2_rod20_60",
+      "seconds": 83.793,
+      "prep_seconds": 3.032,
+      "n_images": 8,
+      "ok": true,
+      "check": {
+        "true": 8,
+        "found": 8,
+        "matched": 6,
+        "f1": 0.75
+      }
+    },
+    {
+      "seed": 4,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s4_rod40_120",
+      "seconds": 57.85,
+      "prep_seconds": 4.173,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 5,
+        "found": 5,
+        "matched": 5,
+        "f1": 1.0
+      }
+    },
+    {
+      "seed": 20,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s20_rod20_60",
+      "seconds": 33.932,
+      "prep_seconds": 4.734,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 10,
+        "found": 6,
+        "matched": 6,
+        "f1": 0.75
+      }
+    },
+    {
+      "seed": 26,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t8_s26_rod40_120",
+      "seconds": 31.217,
+      "prep_seconds": 3.061,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 2,
+        "found": 1,
+        "matched": 1,
+        "f1": 0.6667
+      }
+    },
+    {
+      "seed": 1,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s1_rod20_60",
+      "seconds": 34.782,
+      "prep_seconds": 2.874,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 12,
+        "found": 9,
+        "matched": 7,
+        "f1": 0.6667
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s2_rod40_120",
+      "seconds": 32.252,
+      "prep_seconds": 3.796,
+      "n_images": 5,
+      "ok": false,
+      "check": {
+        "true": 3,
+        "found": 1,
+        "matched": 1,
+        "f1": 0.5
+      }
+    },
+    {
+      "seed": 12,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s12_rod20_60",
+      "seconds": 43.181,
+      "prep_seconds": 2.781,
+      "n_images": 5,
+      "ok": true,
+      "check": {
+        "true": 13,
+        "found": 7,
+        "matched": 7,
+        "f1": 0.7
+      }
+    },
+    {
+      "seed": 20,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "label": "powder_t40_s20_rod40_120",
+      "seconds": 37.734,
+      "prep_seconds": 3.547,
+      "n_images": 5,
+      "ok": false,
+      "check": {
+        "true": 5,
+        "found": 2,
+        "matched": 2,
+        "f1": 0.5714
+      }
+    },
+    {
+      "seed": 2,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "label": "powder_t40_s2_cmp20_60",
+      "seconds": 41.716,
+      "prep_seconds": 3.978,
+      "n_images": 5,
+      "ok": false,
+      "check": {
+        "true": 229,
+        "found": 82,
+        "matched": 79,
+        "f1": 0.508
+      }
+    }
+  ]
+}

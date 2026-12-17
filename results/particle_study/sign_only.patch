@@ -1,0 +1,16 @@
+--- find_particles.py
++++ find_particles.py
+@@ -62,0 +63,10 @@
++def _align_anchor(anchor, first):
++    """A focus change can reverse the contrast between the anchor and survey."""
++    positive, q_pos = _linear_shift(anchor, first)
++    negative, q_neg = _linear_shift(-anchor, first)
++    # Survey tiles share one focus setting. Use the same sign for all anchor matches.
++    if q_neg > q_pos:
++        return -anchor, negative, q_neg
++    return anchor, positive, q_pos
++
++
+@@ -364 +374 @@
+-        sh_a1, q_a1 = _linear_shift(s_anc, s1, _REG_N)
++        s_anc, sh_a1, q_a1 = _align_anchor(s_anc, s1)

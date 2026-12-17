@@ -1,0 +1,373 @@
+{
+  "total_pass": 26,
+  "total": 36,
+  "wall_s": 62.05,
+  "by_specimen": {
+    "Au_on_holey_carbon": {
+      "passed": 6,
+      "total": 6,
+      "offline_s": 9.46,
+      "cases": [
+        {
+          "seed": 1,
+          "pred": 223,
+          "true": 222,
+          "ok": true,
+          "cand": 417,
+          "dup": 188,
+          "err": 0.0045
+        },
+        {
+          "seed": 2,
+          "pred": 209,
+          "true": 210,
+          "ok": true,
+          "cand": 397,
+          "dup": 185,
+          "err": 0.0048
+        },
+        {
+          "seed": 4,
+          "pred": 217,
+          "true": 217,
+          "ok": true,
+          "cand": 404,
+          "dup": 187,
+          "err": 0.0
+        },
+        {
+          "seed": 12,
+          "pred": 223,
+          "true": 224,
+          "ok": true,
+          "cand": 437,
+          "dup": 209,
+          "err": 0.0045
+        },
+        {
+          "seed": 20,
+          "pred": 220,
+          "true": 226,
+          "ok": true,
+          "cand": 394,
+          "dup": 169,
+          "err": 0.0265
+        },
+        {
+          "seed": 26,
+          "pred": 207,
+          "true": 209,
+          "ok": true,
+          "cand": 394,
+          "dup": 185,
+          "err": 0.0096
+        }
+      ]
+    },
+    "FeOx_core_shell": {
+      "passed": 6,
+      "total": 6,
+      "offline_s": 8.38,
+      "cases": [
+        {
+          "seed": 1,
+          "pred": 103,
+          "true": 103,
+          "ok": true,
+          "cand": 207,
+          "dup": 103,
+          "err": 0.0
+        },
+        {
+          "seed": 2,
+          "pred": 54,
+          "true": 54,
+          "ok": true,
+          "cand": 103,
+          "dup": 47,
+          "err": 0.0
+        },
+        {
+          "seed": 4,
+          "pred": 75,
+          "true": 75,
+          "ok": true,
+          "cand": 151,
+          "dup": 74,
+          "err": 0.0
+        },
+        {
+          "seed": 12,
+          "pred": 106,
+          "true": 103,
+          "ok": true,
+          "cand": 192,
+          "dup": 84,
+          "err": 0.0291
+        },
+        {
+          "seed": 20,
+          "pred": 99,
+          "true": 100,
+          "ok": true,
+          "cand": 190,
+          "dup": 91,
+          "err": 0.01
+        },
+        {
+          "seed": 26,
+          "pred": 101,
+          "true": 102,
+          "ok": true,
+          "cand": 196,
+          "dup": 93,
+          "err": 0.0098
+        }
+      ]
+    },
+    "MgO_cubes_on_lacey": {
+      "passed": 2,
+      "total": 6,
+      "offline_s": 12.53,
+      "cases": [
+        {
+          "seed": 1,
+          "pred": 15,
+          "true": 21,
+          "ok": false,
+          "cand": 25,
+          "dup": 10,
+          "err": 0.2857
+        },
+        {
+          "seed": 2,
+          "pred": 14,
+          "true": 19,
+          "ok": false,
+          "cand": 26,
+          "dup": 12,
+          "err": 0.2632
+        },
+        {
+          "seed": 4,
+          "pred": 32,
+          "true": 28,
+          "ok": true,
+          "cand": 52,
+          "dup": 19,
+          "err": 0.1429
+        },
+        {
+          "seed": 12,
+          "pred": 15,
+          "true": 19,
+          "ok": false,
+          "cand": 24,
+          "dup": 9,
+          "err": 0.2105
+        },
+        {
+          "seed": 20,
+          "pred": 14,
+          "true": 20,
+          "ok": false,
+          "cand": 23,
+          "dup": 9,
+          "err": 0.3
+        },
+        {
+          "seed": 26,
+          "pred": 15,
+          "true": 16,
+          "ok": true,
+          "cand": 28,
+          "dup": 12,
+          "err": 0.0625
+        }
+      ]
+    },
+    "MgO_small_cubes": {
+      "passed": 3,
+      "total": 6,
+      "offline_s": 12.87,
+      "cases": [
+        {
+          "seed": 1,
+          "pred": 22,
+          "true": 28,
+          "ok": false,
+          "cand": 46,
+          "dup": 22,
+          "err": 0.2143
+        },
+        {
+          "seed": 2,
+          "pred": 39,
+          "true": 43,
+          "ok": true,
+          "cand": 54,
+          "dup": 15,
+          "err": 0.093
+        },
+        {
+          "seed": 4,
+          "pred": 21,
+          "true": 27,
+          "ok": false,
+          "cand": 37,
+          "dup": 15,
+          "err": 0.2222
+        },
+        {
+          "seed": 12,
+          "pred": 21,
+          "true": 20,
+          "ok": true,
+          "cand": 37,
+          "dup": 16,
+          "err": 0.05
+        },
+        {
+          "seed": 20,
+          "pred": 18,
+          "true": 19,
+          "ok": true,
+          "cand": 34,
+          "dup": 15,
+          "err": 0.0526
+        },
+        {
+          "seed": 26,
+          "pred": 20,
+          "true": 26,
+          "ok": false,
+          "cand": 39,
+          "dup": 15,
+          "err": 0.2308
+        }
+      ]
+    },
+    "Ag_nanoprisms": {
+      "passed": 4,
+      "total": 6,
+      "offline_s": 13.12,
+      "cases": [
+        {
+          "seed": 1,
+          "pred": 0,
+          "true": 0,
+          "ok": true,
+          "cand": 0,
+          "dup": 0,
+          "err": 0.0
+        },
+        {
+          "seed": 2,
+          "pred": 1,
+          "true": 1,
+          "ok": true,
+          "cand": 2,
+          "dup": 1,
+          "err": 0.0
+        },
+        {
+          "seed": 4,
+          "pred": 1,
+          "true": 1,
+          "ok": true,
+          "cand": 2,
+          "dup": 1,
+          "err": 0.0
+        },
+        {
+          "seed": 12,
+          "pred": 1,
+          "true": 1,
+          "ok": true,
+          "cand": 1,
+          "dup": 0,
+          "err": 0.0
+        },
+        {
+          "seed": 20,
+          "pred": 0,
+          "true": 1,
+          "ok": false,
+          "cand": 0,
+          "dup": 0,
+          "err": 1.0
+        },
+        {
+          "seed": 26,
+          "pred": 0,
+          "true": 1,
+          "ok": false,
+          "cand": 0,
+          "dup": 0,
+          "err": 1.0
+        }
+      ]
+    },
+    "needles_on_holey": {
+      "passed": 5,
+      "total": 6,
+      "offline_s": 5.7,
+      "cases": [
+        {
+          "seed": 1,
+          "pred": 6,
+          "true": 5,
+          "ok": false,
+          "cand": 63,
+          "dup": 53,
+          "err": 0.2
+        },
+        {
+          "seed": 2,
+          "pred": 1,
+          "true": 1,
+          "ok": true,
+          "cand": 48,
+          "dup": 37,
+          "err": 0.0
+        },
+        {
+          "seed": 4,
+          "pred": 5,
+          "true": 5,
+          "ok": true,
+          "cand": 65,
+          "dup": 55,
+          "err": 0.0
+        },
+        {
+          "seed": 12,
+          "pred": 2,
+          "true": 2,
+          "ok": true,
+          "cand": 26,
+          "dup": 19,
+          "err": 0.0
+        },
+        {
+          "seed": 20,
+          "pred": 1,
+          "true": 1,
+          "ok": true,
+          "cand": 62,
+          "dup": 54,
+          "err": 0.0
+        },
+        {
+          "seed": 26,
+          "pred": 4,
+          "true": 4,
+          "ok": true,
+          "cand": 55,
+          "dup": 44,
+          "err": 0.0
+        }
+      ]
+    }
+  }
+}

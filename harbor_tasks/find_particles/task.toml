@@ -1,0 +1,56 @@
+schema_version = "1.4"
+artifacts = ["/app/skills"]
+
+[task]
+name = "autotem/find-particles"
+version = "0.1.0"
+description = "MLM3 Challenge 3.13 autonomous TEM skill synthesis: Task: find_particles. Given params size_nm=[min, max] and aspect=[min, max], locate all matching particles inside the 6x6 um square (+/-3 um in stage X and Y) around the starting stage position. Account for camera-to-stage rotation and stage motion errors. Return {'positions_nm': [[x_nm, y_nm], ...]}."
+keywords = ["microscopy", "tem", "edmore", "skill-factory", "find_particles"]
+
+[[task.authors]]
+name = "AutoTEM Team"
+email = "gabegraves@users.noreply.github.com"
+
+[metadata]
+challenge = "MLM3-3.13"
+official_task = "find_particles"
+dev_split = "dev_seeds"
+verifier_split = "val_seeds"
+
+[agent]
+timeout_sec = 900.0
+user = "agent"
+
+[environment]
+docker_image = "autotem-harbor-agent:latest"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 4096
+os = "linux"
+workdir = "/app"
+mcp_servers = []
+
+[environment.env]
+AUTOTEM_TASK = "find_particles"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+AUTOTEM_VERIFIER_SPLIT = "val_seeds"
+AUTOTEM_VERIFIER_ENGINE = "python"
+AUTOTEM_VERIFIER_WORKERS = "3"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 24576
+os = "linux"
+workdir = "/app"
+mcp_servers = []
+
+[solution.env]

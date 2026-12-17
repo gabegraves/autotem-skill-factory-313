@@ -1,0 +1,38 @@
+{
+  "split": "val_seeds",
+  "seeds": [
+    51,
+    53,
+    54,
+    55,
+    57,
+    68
+  ],
+  "engine": "chrome",
+  "mode": "isolated",
+  "tuning": "none",
+  "candidates": {
+    "baseline": {
+      "pass_n": "6/6",
+      "pass_rate": 1.0,
+      "mean_seconds": 57.561,
+      "score": 0.839,
+      "mean_abs_residual_nm": 7.164,
+      "max_abs_residual_nm": 8.918,
+      "images_per_seed_stdout": 23
+    },
+    "speed2": {
+      "pass_n": "6/6",
+      "pass_rate": 1.0,
+      "mean_seconds": 42.173,
+      "score": 0.87668,
+      "mean_abs_residual_nm": 5.512,
+      "max_abs_residual_nm": 6.713,
+      "images_per_seed_stdout_note": "mostly 17; one seed 21"
+    }
+  },
+  "receipts": [
+    "val_baseline_chrome.json",
+    "val_speed2_chrome.json"
+  ]
+}

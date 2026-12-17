@@ -1,0 +1,6 @@
+1. **Illumination & FOV geometry:** The beam underfills the frame in both seeds (`2.00` and `1.00 nm/px`). A clipped, slightly downward-shifted circular beam disc leaves pitch-black corners (`min=0`, `6–8%` dark). This sharp rim inflates global contrast (`c=0.39–0.44`) while the illuminated interior remains flat.
+2. **Specimen & contrast cues:** No saturation (`p99 ~40k`), but `2.00 nm/px` frames show only tiny, faint nanoparticle specks and thin curved holey-carbon edges (seed 1 `#1–#5`). At `1.00 nm/px` (`#34`, `#36`, mean `~20k`), particles emerge alongside visible shot noise/grain; noise speckles, carbon rims, and the dark beam edge explain `severe_overdetection`.
+3. **Frame-to-frame motion / focus change:** Stage rastering visibly translates specimen features (e.g., the carbon hole edge shifts across seed 1 `#1→#5`), while the circular beam border stays stationary across all steps and the `2.00 → 1.00 nm/px` mag jump. No focus progression is apparent.
+4. **Actionable optical fix:**
+   - **Spread and center the beam** to fill the full detector, and **crop/erode inside the bright disc interior** before computing stats or running detection.
+   - **Increase magnification (`≤0.5–1.0 nm/px`)** and **raise exposure** (recovering from the `~20k` mean drop) so particles cleanly separate from shot noise; filter out elongated carbon edges.

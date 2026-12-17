@@ -1,0 +1,744 @@
+{
+  "started_at": "2026-12-17T13:16:38.148875+00:00",
+  "runner": "b949de9",
+  "grader": "2286959",
+  "twin": "aaf8d5f",
+  "engine": "chrome",
+  "recipe": {
+    "type": "powder",
+    "seed": 81,
+    "number_per_um2": 8,
+    "fraction_basis": "number",
+    "support": {
+      "kind": "lacey",
+      "hole_um": 1.0,
+      "strand_nm": 70,
+      "filled_fraction": 0.04
+    },
+    "phases": [
+      {
+        "material": "MgO",
+        "fraction": 0.3,
+        "shape": "cube",
+        "size_nm": 40,
+        "orientation": "facet"
+      },
+      {
+        "material": "Au",
+        "fraction": 0.2,
+        "shape": "sphere",
+        "size_nm": 18
+      },
+      {
+        "material": "ZnO",
+        "fraction": 0.5,
+        "shape": "rod",
+        "size_nm": 28,
+        "aspect": 4
+      }
+    ]
+  },
+  "recipes_sha256": "af02a7175ecce21f2031fdd008879005bc376d36e6805d05175c61e9b8d138b4",
+  "sources": {
+    "previous": "fc9aa22ab4daa0e8447c4694851c5b05127be59a552293cf8928022a62e00667",
+    "revised": "80100c7b2417ccf76aeaf5e2cbd0655f7f261a7faebc1024f0b5d7c521797419"
+  },
+  "runs": [
+    {
+      "version": "previous",
+      "repeat": 1,
+      "thickness_nm": 8,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 46.377,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 70,
+        "found": 46,
+        "matched": 42,
+        "precision": 0.913,
+        "recall": 0.6,
+        "f1": 0.7241
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 1,
+      "thickness_nm": 8,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 42.373,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 18,
+        "found": 10,
+        "matched": 8,
+        "precision": 0.8,
+        "recall": 0.4444,
+        "f1": 0.5714
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 1,
+      "thickness_nm": 8,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 44.258,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 13,
+        "found": 4,
+        "matched": 3,
+        "precision": 0.75,
+        "recall": 0.2308,
+        "f1": 0.3529
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 1,
+      "thickness_nm": 8,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 50.61,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 70,
+        "found": 49,
+        "matched": 46,
+        "precision": 0.9388,
+        "recall": 0.6571,
+        "f1": 0.7731
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 1,
+      "thickness_nm": 8,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 51.33,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 18,
+        "found": 11,
+        "matched": 11,
+        "precision": 1.0,
+        "recall": 0.6111,
+        "f1": 0.7586
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 1,
+      "thickness_nm": 8,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 50.978,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 13,
+        "found": 11,
+        "matched": 10,
+        "precision": 0.9091,
+        "recall": 0.7692,
+        "f1": 0.8333
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 1,
+      "thickness_nm": 40,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 48.005,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 70,
+        "found": 41,
+        "matched": 39,
+        "precision": 0.9512,
+        "recall": 0.5571,
+        "f1": 0.7027
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 1,
+      "thickness_nm": 40,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 51.107,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 18,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 1,
+      "thickness_nm": 40,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 52.501,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 13,
+        "found": 14,
+        "matched": 1,
+        "precision": 0.0714,
+        "recall": 0.0769,
+        "f1": 0.0741
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 1,
+      "thickness_nm": 40,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 57.693,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 70,
+        "found": 47,
+        "matched": 44,
+        "precision": 0.9362,
+        "recall": 0.6286,
+        "f1": 0.7521
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 1,
+      "thickness_nm": 40,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 54.747,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 18,
+        "found": 5,
+        "matched": 5,
+        "precision": 1.0,
+        "recall": 0.2778,
+        "f1": 0.4348
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 1,
+      "thickness_nm": 40,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 56.471,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 13,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.2308,
+        "f1": 0.375
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 2,
+      "thickness_nm": 8,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 43.648,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 70,
+        "found": 58,
+        "matched": 53,
+        "precision": 0.9138,
+        "recall": 0.7571,
+        "f1": 0.8281
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 2,
+      "thickness_nm": 8,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 40.046,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 18,
+        "found": 12,
+        "matched": 12,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 2,
+      "thickness_nm": 8,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 44.976,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 13,
+        "found": 11,
+        "matched": 10,
+        "precision": 0.9091,
+        "recall": 0.7692,
+        "f1": 0.8333
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 2,
+      "thickness_nm": 8,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 39.254,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 70,
+        "found": 53,
+        "matched": 51,
+        "precision": 0.9623,
+        "recall": 0.7286,
+        "f1": 0.8293
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 2,
+      "thickness_nm": 8,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 39.22,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 18,
+        "found": 8,
+        "matched": 7,
+        "precision": 0.875,
+        "recall": 0.3889,
+        "f1": 0.5385
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 2,
+      "thickness_nm": 8,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 41.793,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 13,
+        "found": 7,
+        "matched": 3,
+        "precision": 0.4286,
+        "recall": 0.2308,
+        "f1": 0.3
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 2,
+      "thickness_nm": 40,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 146.825,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 70,
+        "found": 50,
+        "matched": 46,
+        "precision": 0.92,
+        "recall": 0.6571,
+        "f1": 0.7667
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 2,
+      "thickness_nm": 40,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 145.457,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 18,
+        "found": 4,
+        "matched": 4,
+        "precision": 1.0,
+        "recall": 0.2222,
+        "f1": 0.3636
+      },
+      "error": null
+    },
+    {
+      "version": "revised",
+      "repeat": 2,
+      "thickness_nm": 40,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 148.75,
+      "frames": 5,
+      "source_sha256_12": "80100c7b2417",
+      "check_details": {
+        "true": 13,
+        "found": 4,
+        "matched": 4,
+        "precision": 1.0,
+        "recall": 0.3077,
+        "f1": 0.4706
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 2,
+      "thickness_nm": 40,
+      "seed": 51,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 35.851,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 70,
+        "found": 38,
+        "matched": 37,
+        "precision": 0.9737,
+        "recall": 0.5286,
+        "f1": 0.6852
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 2,
+      "thickness_nm": 40,
+      "seed": 53,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 36.515,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 18,
+        "found": 3,
+        "matched": 3,
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "error": null
+    },
+    {
+      "version": "previous",
+      "repeat": 2,
+      "thickness_nm": 40,
+      "seed": 54,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 38.361,
+      "frames": 5,
+      "source_sha256_12": "fc9aa22ab4da",
+      "check_details": {
+        "true": 13,
+        "found": 11,
+        "matched": 1,
+        "precision": 0.0909,
+        "recall": 0.0769,
+        "f1": 0.0833
+      },
+      "error": null
+    }
+  ]
+}

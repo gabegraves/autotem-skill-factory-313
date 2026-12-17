@@ -1,0 +1,182 @@
+{
+  "grader": "22869598d4662abd09d95ef509d1f6e68bbcf054",
+  "twin": "aaf8d5f9cf0cb6f18fd68546ea89dbd1fcdcf0ae",
+  "sha256": {
+    "tem_autofocus": "5e8fcc25eeede1e4ebeeb9b1aadc300a763999a1cad50b447dc9d15334daa32d",
+    "eucentric_height": "b1588a635ca536e4b2495d599c4e85fb5a99e9e635ba11ba73f25ff313209a8b",
+    "center_c2_aperture": "670321e02c1107d37b7deda59a3ee2718cf6488a3ddf413a81618eae0cc709af",
+    "find_particles": "80100c7b2417ccf76aeaf5e2cbd0655f7f261a7faebc1024f0b5d7c521797419",
+    "raster_count": "5a5a5b26a79c7f23e46516e060f7c8eaba42fd66e26bcb634eb76ba83359b584"
+  },
+  "engine": "chrome",
+  "split": "val_seeds",
+  "seeds": [
+    51,
+    53,
+    54
+  ],
+  "score": 0.9669323689881798,
+  "tasks": {
+    "tem_autofocus": {
+      "score": 0.992172858560247,
+      "success_rate": 1.0,
+      "mean_seconds": 2.3666666666666667,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 2.4,
+          "error": null,
+          "defocus_nm": -2.0053198677168567
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 2.3,
+          "error": null,
+          "defocus_nm": -2.9709076213516408
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 2.4,
+          "error": null,
+          "defocus_nm": 0.47733419868884946
+        }
+      ]
+    },
+    "eucentric_height": {
+      "score": 0.9760329682247044,
+      "success_rate": 1.0,
+      "mean_seconds": 7.366666666666667,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 6.7,
+          "error": null,
+          "start_um": -14.48751285430044,
+          "end_um": 0.0037346805157696394
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 7.7,
+          "error": null,
+          "start_um": -14.391726328781807,
+          "end_um": 0.003043558049910189
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 7.7,
+          "error": null,
+          "start_um": -9.22052701287903,
+          "end_um": -0.005486310581432008
+        }
+      ]
+    },
+    "center_c2_aperture": {
+      "score": 0.9769865392965696,
+      "success_rate": 1.0,
+      "mean_seconds": 7.066666666666666,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 6.8,
+          "error": null,
+          "start": 0.3150070199021139,
+          "end": 0.00020162190365716442
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 7.8,
+          "error": null,
+          "start": 0.23413094972027462,
+          "end": 0.00015792425894258264
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 6.6,
+          "error": null,
+          "start": 0.2941493531735614,
+          "end": 0.0002855994703528263
+        }
+      ]
+    },
+    "find_particles": {
+      "score": 0.9459743535841917,
+      "success_rate": 1.0,
+      "mean_seconds": 17.133333333333336,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 16.8,
+          "error": null,
+          "true": 394,
+          "found": 344,
+          "matched": 334,
+          "f1": 0.9051490514905148
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 16.6,
+          "error": null,
+          "true": 47,
+          "found": 37,
+          "matched": 30,
+          "f1": 0.7142857142857143
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 18.0,
+          "error": null,
+          "true": 303,
+          "found": 222,
+          "matched": 216,
+          "f1": 0.8228571428571428
+        }
+      ]
+    },
+    "raster_count": {
+      "score": 0.9434951252751861,
+      "success_rate": 1.0,
+      "mean_seconds": 17.96666666666667,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 19.7,
+          "error": null,
+          "true": 229,
+          "count": 226,
+          "relative_error": 0.013100436681222707
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 17.0,
+          "error": null,
+          "true": 216,
+          "count": 217,
+          "relative_error": 0.004629629629629629
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 17.2,
+          "error": null,
+          "true": 225,
+          "count": 224,
+          "relative_error": 0.0044444444444444444
+        }
+      ]
+    }
+  }
+}

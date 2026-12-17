@@ -1,0 +1,18 @@
+{
+  "python_dev6_example_autofocus": {
+    "workers": 6,
+    "success_rate": 0.83333,
+    "score": 0.78839,
+    "sum_trial_seconds": 102.623,
+    "total_wall_seconds": 20.626,
+    "effective_parallel_speedup": 4.98
+  },
+  "chrome_dev6_vendor_c2": {
+    "workers": 6,
+    "success_rate": 0.0,
+    "sum_trial_seconds": 14.63,
+    "total_wall_seconds": 8.612,
+    "effective_parallel_speedup": 1.7,
+    "chart_png": "results/preflight/c2_silent_failure_dev6.png"
+  }
+}

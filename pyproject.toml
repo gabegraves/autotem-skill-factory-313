@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autotem-skill-factory"
+version = "0.1.0"
+description = "AutoTEM: Eval-first AI Skill Factory for Microscopy Hackathon 3 (Challenge 3.13, EDMORE TEM twin)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pillow",
+    "lxml",
+    "cryptography",
+    "opencv-python>=4.10",
+    "pyyaml",
+    "h5py",
+    "numba",
+    "matplotlib",
+    "websockets>=12",
+    "playwright",
+    "scikit-image",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["autotem*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

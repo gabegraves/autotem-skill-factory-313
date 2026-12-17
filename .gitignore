@@ -1,0 +1,29 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Upstream twin & challenge clones (pinned & installed by scripts/setup_env.sh)
+vendor/
+
+# Local secrets & env
+.env
+.env.*
+!.env.example
+
+# Temporary logs, images, and raw scratch runs
+*.log
+.tmp/
+scratch/
+results/tmp/
+results/harbor_jobs/
+jobs/
+!results/preflight/*.json
+!results/preflight/*.md
+
+# OS / editor noise
+.DS_Store
+*.swp

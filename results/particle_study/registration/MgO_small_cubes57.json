@@ -1,0 +1,63 @@
+{
+  "specimen": "MgO_small_cubes",
+  "seed": 57,
+  "parameters": {
+    "size_nm": [
+      10,
+      30
+    ],
+    "aspect": [
+      1,
+      1.6
+    ]
+  },
+  "reference_frame": {
+    "centre_nm": [
+      736.6668126221668,
+      -126.75212712972612
+    ],
+    "offset_nm": [
+      42.814229338812765,
+      30.04420904456991
+    ],
+    "specimen": "MgO_small_cubes"
+  },
+  "base": {
+    "specimen": "MgO_small_cubes",
+    "true": 196,
+    "found": 54,
+    "matched": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "inverted": {
+    "specimen": "MgO_small_cubes",
+    "true": 196,
+    "found": 48,
+    "matched": 46,
+    "precision": 0.9583,
+    "recall": 0.2347,
+    "f1": 0.377
+  },
+  "revised_segmentation": {
+    "base": {
+      "specimen": "MgO_small_cubes",
+      "true": 196,
+      "found": 152,
+      "matched": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "inverted": {
+      "specimen": "MgO_small_cubes",
+      "true": 196,
+      "found": 143,
+      "matched": 137,
+      "precision": 0.958,
+      "recall": 0.699,
+      "f1": 0.8083
+    }
+  }
+}

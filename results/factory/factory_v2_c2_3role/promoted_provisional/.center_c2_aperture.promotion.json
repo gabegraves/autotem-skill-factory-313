@@ -1,0 +1,17 @@
+{
+  "task": "center_c2_aperture",
+  "dev_score": 0.97582,
+  "dev_mean_seconds": 7.44,
+  "passed_all_dev": true,
+  "val_summary": {
+    "attempt_id": "center_c2_aperture_r2",
+    "val_score": 0.97646,
+    "val_pass_rate": 1.0,
+    "val_mean_seconds": 7.241,
+    "val_pass_all": true,
+    "val_receipt": "results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r2_val.json"
+  },
+  "attempt_id": "center_c2_aperture_r2",
+  "git_sha": "9634488",
+  "timestamp_utc": "2026-12-16T01:17:30Z"
+}

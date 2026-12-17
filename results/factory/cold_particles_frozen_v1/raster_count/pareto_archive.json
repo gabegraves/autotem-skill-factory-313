@@ -1,0 +1,62 @@
+{
+  "best_official": {
+    "attempt_id": "raster_count_r2",
+    "task": "raster_count",
+    "code_path": "results/factory/cold_particles_frozen_v1/raster_count/raster_count_r2.py",
+    "code_sha12": "2cdb0713c704",
+    "dev_pass_rate": 1.0,
+    "dev_mean_seconds": 89.622,
+    "dev_score": 0.77002,
+    "passed_all_dev": true,
+    "val_score": 0.74414,
+    "val_pass_rate": 1.0,
+    "stage": "repair_2",
+    "timestamp_utc": "2026-12-16T01:42:50Z"
+  },
+  "frontier": [
+    {
+      "attempt_id": "raster_count_r2",
+      "task": "raster_count",
+      "code_path": "results/factory/cold_particles_frozen_v1/raster_count/raster_count_r2.py",
+      "code_sha12": "2cdb0713c704",
+      "dev_pass_rate": 1.0,
+      "dev_mean_seconds": 89.622,
+      "dev_score": 0.77002,
+      "passed_all_dev": true,
+      "val_score": 0.74414,
+      "val_pass_rate": 1.0,
+      "stage": "repair_2",
+      "timestamp_utc": "2026-12-16T01:42:50Z"
+    }
+  ],
+  "candidates": [
+    {
+      "attempt_id": "raster_count_baseline",
+      "task": "raster_count",
+      "code_path": "results/baselines/oneshot_codex_gpt63astra_dev6/skills/raster_count.py",
+      "code_sha12": "9d1b9851a496",
+      "dev_pass_rate": 0.0,
+      "dev_mean_seconds": 78.436,
+      "dev_score": 0.0,
+      "passed_all_dev": false,
+      "val_score": null,
+      "val_pass_rate": null,
+      "stage": "seed_baseline",
+      "timestamp_utc": "2026-12-16T01:19:39Z"
+    },
+    {
+      "attempt_id": "raster_count_r2",
+      "task": "raster_count",
+      "code_path": "results/factory/cold_particles_frozen_v1/raster_count/raster_count_r2.py",
+      "code_sha12": "2cdb0713c704",
+      "dev_pass_rate": 1.0,
+      "dev_mean_seconds": 89.622,
+      "dev_score": 0.77002,
+      "passed_all_dev": true,
+      "val_score": 0.74414,
+      "val_pass_rate": 1.0,
+      "stage": "repair_2",
+      "timestamp_utc": "2026-12-16T01:42:50Z"
+    }
+  ]
+}

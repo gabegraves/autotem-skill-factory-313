@@ -1,0 +1,66 @@
+# Lightweight, non-root Harbor agent image for Challenge 3.13.
+# Contains ZERO EDMORE simulator source code and ZERO MLM3 grader/truth files.
+FROM python:3.12-slim
+
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      bash \
+      ca-certificates \
+      curl \
+      git \
+      libatomic1 \
+      libgl1 \
+      libglib2.0-0 \
+      libxcb1 \
+      procps \
+      tmux \
+    && rm -rf /var/lib/apt/lists/*
+
+# Public scientific Python stack + public AutoScript client wheels only (no simulator source).
+# Note: autoscript-tem-microscope-client declares opencv-python; do NOT install opencv-python-headless alongside it.
+COPY vendor/EDMORE/vendor/talos-twin/wheels/ /tmp/wheels/
+RUN uv venv --python 3.12 /opt/agent-venv && \
+    uv pip install --python /opt/agent-venv/bin/python \
+      numpy \
+      scipy \
+      pillow \
+      scikit-image \
+      matplotlib \
+      pytest \
+      /tmp/wheels/*.whl && \
+    rm -rf /tmp/wheels && \
+    /opt/agent-venv/bin/python -c "\
+from autoscript_tem_microscope_client.enumerations import CameraType; \
+from autoscript_tem_microscope_client.structures import Point, StagePosition; \
+import cv2, numpy, scipy, skimage, PIL, matplotlib; \
+print('Agent imports OK:', CameraType.BM_CETA, Point.__name__, StagePosition.__name__, cv2.__version__)"
+
+# Copy ONLY the thin HTTP client CLI and the clean 1-page AutoScript API contract.
+RUN mkdir -p /opt/agent-tools /app /app/skills /app/debug
+COPY autotem/harbor_client.py /opt/agent-tools/harbor_client.py
+COPY autotem/prompts/autoscript_contract.md /app/autoscript_contract.md
+
+RUN printf '#!/usr/bin/env bash\nexec /opt/agent-venv/bin/python /opt/agent-tools/harbor_client.py eval "$@"\n' > /usr/local/bin/tem-dev-eval && \
+    printf '#!/usr/bin/env bash\nexec /opt/agent-venv/bin/python /opt/agent-tools/harbor_client.py probe "$@"\n' > /usr/local/bin/tem-dev-probe && \
+    chmod +x /usr/local/bin/tem-dev-eval /usr/local/bin/tem-dev-probe && \
+    chmod -R a+rX /opt/agent-venv /opt/agent-tools
+
+# Create dedicated non-root agent user (clears Harbor root-agent lint).
+RUN groupadd -g 1000 agent && \
+    useradd -m -u 1000 -g agent -s /bin/bash agent && \
+    chown -R agent:agent /app /app/skills /app/debug
+
+ENV PATH="/opt/agent-venv/bin:${PATH}" \
+    HOME=/home/agent \
+    MPLCONFIGDIR=/tmp/mpl \
+    OPENBLAS_NUM_THREADS=1 \
+    OMP_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    NUMEXPR_NUM_THREADS=1 \
+    NUMBA_NUM_THREADS=1 \
+    OPENCV_FOR_THREADS_NUM=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+USER agent

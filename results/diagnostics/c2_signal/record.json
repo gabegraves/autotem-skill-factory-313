@@ -1,0 +1,28 @@
+{
+  "twin": "82263a15a1d7be477c970e7fa24680b154ec2aea",
+  "grader": "7043f1dde98d5efa0c4d75bc4a541c51acc56750",
+  "development_start": 1,
+  "engine": "python",
+  "utc": "2026-12-17T14:54:18.692468+00:00",
+  "exposure_s": 0.04,
+  "intensities": [
+    0.35,
+    0.85
+  ],
+  "source_sha256": "8af2ea3d26bce28bbe3abca44a7e2a97b5f3e6ffcce6d52fe6547191a508179b",
+  "shift_m": [
+    0.0,
+    1e-05,
+    2e-05
+  ],
+  "aperture_error": {
+    "no_shift": 0.5505067490929213,
+    "shift_10": 0.5505067490929213,
+    "shift_20": 0.5505067490929213,
+    "blanked": 0.5505067490929213,
+    "restored": 0.5505067490929213
+  },
+  "seconds": 55.442,
+  "acquisitions": 48,
+  "frames_sha256": "f1e854a96fdf484ffd174c8351affe9f75f287f25325229e5964de78f3dafb7d"
+}

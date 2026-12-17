@@ -1,0 +1,17 @@
+[
+  {
+    "task": "tem_autofocus",
+    "git_sha": "03c5372",
+    "best_attempt_id": "tem_autofocus_speed2",
+    "best_dev_score": 0.84646,
+    "best_dev_mean_seconds": 54.397,
+    "best_passed_all_dev": true,
+    "promoted_path": "results/factory/af_speed_wp4_20261215T222544Z/promoted_provisional/tem_autofocus.py",
+    "total_llm_calls": 2,
+    "total_input_tokens": 120840,
+    "total_output_tokens": 9940,
+    "total_twin_seconds": 502.601,
+    "log_path": "~/AI Hackathon/autotem-skill-factory/results/factory/af_speed_wp4_20261215T222544Z/tem_autofocus/factory_log.jsonl",
+    "pareto_path": "~/AI Hackathon/autotem-skill-factory/results/factory/af_speed_wp4_20261215T222544Z/tem_autofocus/pareto_archive.json"
+  }
+]

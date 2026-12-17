@@ -1,0 +1,213 @@
+{
+  "provenance": "MEASURED",
+  "engine": "chrome",
+  "mode": "transfer",
+  "task": "raster_count",
+  "seeds": [
+    51,
+    53,
+    54
+  ],
+  "specimens": {
+    "MgO_small_cubes": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "mean_seconds": 181.047,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 178.499,
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 18,
+            "count": 49,
+            "relative_error": 1.7222
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 186.357,
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 24,
+            "count": 76,
+            "relative_error": 2.1667
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 178.286,
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 16,
+            "count": 22,
+            "relative_error": 0.375
+          }
+        }
+      ]
+    },
+    "MgO_cubes_on_lacey": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "mean_seconds": 169.81,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 169.447,
+          "check_details": {
+            "specimen": "MgO_cubes_on_lacey",
+            "true": 21,
+            "count": 60,
+            "relative_error": 1.8571
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 170.405,
+          "check_details": {
+            "specimen": "MgO_cubes_on_lacey",
+            "true": 24,
+            "count": 109,
+            "relative_error": 3.5417
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 169.579,
+          "check_details": {
+            "specimen": "MgO_cubes_on_lacey",
+            "true": 18,
+            "count": 157,
+            "relative_error": 7.7222
+          }
+        }
+      ]
+    },
+    "FeOx_core_shell": {
+      "score": 0.65555,
+      "success_rate": 1.0,
+      "mean_seconds": 157.632,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 158.502,
+          "check_details": {
+            "specimen": "FeOx_core_shell",
+            "true": 100,
+            "count": 98,
+            "relative_error": 0.02
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 157.398,
+          "check_details": {
+            "specimen": "FeOx_core_shell",
+            "true": 94,
+            "count": 103,
+            "relative_error": 0.0957
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 156.997,
+          "check_details": {
+            "specimen": "FeOx_core_shell",
+            "true": 99,
+            "count": 92,
+            "relative_error": 0.0707
+          }
+        }
+      ]
+    },
+    "needles_on_holey": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "mean_seconds": 113.572,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 107.119,
+          "check_details": {
+            "specimen": "needles_on_holey",
+            "true": 2,
+            "count": 0,
+            "relative_error": 1.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 122.153,
+          "check_details": {
+            "specimen": "needles_on_holey",
+            "true": 4,
+            "count": 33,
+            "relative_error": 7.25
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 111.444,
+          "check_details": {
+            "specimen": "needles_on_holey",
+            "true": 3,
+            "count": 11,
+            "relative_error": 2.6667
+          }
+        }
+      ]
+    },
+    "Ag_nanoprisms": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "mean_seconds": 116.742,
+      "runs": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 110.319,
+          "check_details": {
+            "specimen": "Ag_nanoprisms",
+            "true": 1,
+            "count": 16,
+            "relative_error": 15.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 122.794,
+          "check_details": {
+            "specimen": "Ag_nanoprisms",
+            "true": 2,
+            "count": 98,
+            "relative_error": 48.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 117.114,
+          "check_details": {
+            "specimen": "Ag_nanoprisms",
+            "true": 1,
+            "count": 88,
+            "relative_error": 87.0
+          }
+        }
+      ]
+    }
+  }
+}

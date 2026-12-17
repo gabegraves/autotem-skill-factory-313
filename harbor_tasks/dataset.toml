@@ -1,0 +1,21 @@
+schema_version = "1.0"
+
+[dataset]
+name = "autotem-mlm3-challenge-313"
+version = "0.1.0"
+description = "MLM3 Challenge 3.13 — AI Skill Factory for Autonomous Microscopy (EDMORE TEM Twin)"
+
+[[tasks]]
+path = "tem_autofocus"
+
+[[tasks]]
+path = "eucentric_height"
+
+[[tasks]]
+path = "center_c2_aperture"
+
+[[tasks]]
+path = "find_particles"
+
+[[tasks]]
+path = "raster_count"

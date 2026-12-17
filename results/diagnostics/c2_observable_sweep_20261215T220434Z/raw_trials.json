@@ -1,0 +1,3602 @@
+[
+  {
+    "seed": 1,
+    "analysis": {
+      "n_sweep": 12,
+      "n_reference": 7,
+      "c2Aperture_min": 0.3809956821627322,
+      "c2Aperture_max": 3.5575600468891984,
+      "c2Aperture_at_start": 0.5505067490929213,
+      "c2Aperture_at_origin": 0.3809956821627322,
+      "repeatability": {
+        "n_ref": 7,
+        "c2Aperture_std": 0.0,
+        "c2Aperture_range": 0.0,
+        "wobble_px_std": 0.1354201412946625,
+        "wobble_px_range": 0.39628043663607215
+      },
+      "per_feature": {
+        "wobble_px": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.6293706293706295,
+            "pvalue": 0.02831967129576001,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.7649169893465294,
+            "pvalue": 0.0037511694194951235,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.5524475524475525,
+            "pvalue": 0.06251148327961524,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.7087762928807289,
+            "pvalue": 0.009865190080435387,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.14285714285714285,
+            "anti_track_agreement": 0.8571428571428571,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.8571428571428571,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.3426573426573427,
+            "pvalue": 0.2755674509567803,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.3543881464403644,
+            "pvalue": 0.25837037435796384,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.2857142857142857,
+            "anti_track_agreement": 0.7142857142857143,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "contrast_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.5104895104895105,
+            "pvalue": 0.08991373630263919,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.5614069646580032,
+            "pvalue": 0.05751824698426693,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "contrast_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.26580555795136135,
+            "pvalue": 0.4037022031309951,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.29737888795945466,
+            "pvalue": 0.3478771961571612,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.3333333333333333,
+            "anti_track_agreement": 0.6666666666666666,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.6666666666666666,
+              "n_steps": 6
+            },
+            "actionable": false
+          }
+        },
+        "saturated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.665500144921429,
+            "pvalue": 0.018175123857075,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.7012313114177633,
+            "pvalue": 0.01105371035755672,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.8571428571428571,
+            "anti_track_agreement": 0.14285714285714285,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.8571428571428571,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "illuminated_frac_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.06993006993006995,
+            "pvalue": 0.8290236405313092,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.1403517411645008,
+            "pvalue": 0.6635155931484616,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "illuminated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.27272727272727276,
+            "pvalue": 0.39109677094189615,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.26315951468343896,
+            "pvalue": 0.40857434836459233,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "asymmetry_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.5664335664335665,
+            "pvalue": 0.054842119775407906,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.6245652481820285,
+            "pvalue": 0.029924190588592803,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "asymmetry_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.32867132867132864,
+            "pvalue": 0.2969041156887641,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.41052884290616476,
+            "pvalue": 0.18497541415019822,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "centroid_mid_x": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.14685314685314685,
+            "pvalue": 0.6487957097846665,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.3333353852656894,
+            "pvalue": 0.28968845957204364,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "centroid_mid_y": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.27272727272727276,
+            "pvalue": 0.39109677094189615,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.1789484699847385,
+            "pvalue": 0.5778881413305827,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        }
+      },
+      "hypotheses": {
+        "H1": {
+          "claim": "API (0,0) is not the c2Aperture minimum on the swept range",
+          "supported": false,
+          "detail": {
+            "best_label": "api_origin",
+            "best_c2Aperture": 0.3809956821627322,
+            "origin_c2Aperture": 0.3809956821627322
+          }
+        },
+        "H2": {
+          "claim": "Intensity-pair wobble minimum \u2260 grader minimum on swept range",
+          "supported": true,
+          "detail": {
+            "wobble_min_label": "radial_k2",
+            "wobble_min_px": 0.6787855559593802,
+            "wobble_min_c2Aperture": 1.5746890435922791,
+            "error_min_label": "api_origin",
+            "error_min_c2Aperture": 0.3809956821627322
+          }
+        },
+        "H3": {
+          "claim": "At least one permitted feature correlates with c2Aperture on this seed's sweep",
+          "supported": true,
+          "correlative_features": [
+            "wobble_px",
+            "mean_lo",
+            "contrast_lo",
+            "saturated_frac_hi",
+            "asymmetry_lo"
+          ],
+          "actionable_directional_features": [
+            "wobble_px",
+            "mean_lo",
+            "mean_hi",
+            "saturated_frac_hi",
+            "asymmetry_hi"
+          ]
+        },
+        "H4": {
+          "claim": "beam_shift changes image centroids/wobble without fixing c2Aperture",
+          "supported": true,
+          "detail": {
+            "c2Aperture_range": 0.0,
+            "wobble_px_range": 135.6073649886929
+          }
+        }
+      },
+      "start_xy_m": [
+        1.2326358238283266e-05,
+        -5.710342306966546e-06
+      ],
+      "sweep_scale_m": 2e-05,
+      "n_poses_planned": 12,
+      "budget_exhausted": false
+    },
+    "trials": [
+      {
+        "kind": "reference",
+        "phase": "begin",
+        "rep": 0,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1535.0865020751953,
+              "contrast": 2211.0,
+              "saturated_frac": 0.001007080078125,
+              "illuminated_frac": 0.9050979614257812,
+              "centroid_y": 241.090803033165,
+              "centroid_x": 233.07355551469325,
+              "asymmetry": 0.5983386955158241
+            },
+            "0.85": {
+              "mean": 166.64564895629883,
+              "contrast": 173.0,
+              "saturated_frac": 0.00104522705078125,
+              "illuminated_frac": 0.7277297973632812,
+              "centroid_y": 255.13755890118165,
+              "centroid_x": 255.6346135060207,
+              "asymmetry": 0.2277325348883735
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1535.0865020751953,
+            "mean_hi": 166.64564895629883,
+            "mean_delta": -1368.4408531188965,
+            "contrast_lo": 2211.0,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2038.0,
+            "saturated_frac_lo": 0.001007080078125,
+            "saturated_frac_hi": 0.00104522705078125,
+            "saturated_frac_delta": 3.814697265625e-05,
+            "illuminated_frac_lo": 0.9050979614257812,
+            "illuminated_frac_hi": 0.7277297973632812,
+            "illuminated_frac_delta": -0.1773681640625,
+            "asymmetry_lo": 0.5983386955158241,
+            "asymmetry_hi": 0.2277325348883735,
+            "asymmetry_delta": -0.37060616062745055,
+            "wobble_px": 26.576543945812457,
+            "centroid_mid_x": 244.35408451035698,
+            "centroid_mid_y": 248.11418096717333
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:43Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "begin",
+        "rep": 1,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1534.702075958252,
+              "contrast": 2206.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9050521850585938,
+              "centroid_y": 241.06189618444316,
+              "centroid_x": 233.12491312080363,
+              "asymmetry": 0.5435728180332045
+            },
+            "0.85": {
+              "mean": 166.2325897216797,
+              "contrast": 173.0,
+              "saturated_frac": 0.001026153564453125,
+              "illuminated_frac": 0.7214317321777344,
+              "centroid_y": 255.08515941405707,
+              "centroid_x": 255.57433221295872,
+              "asymmetry": 0.3005376658320751
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1534.702075958252,
+            "mean_hi": 166.2325897216797,
+            "mean_delta": -1368.4694862365723,
+            "contrast_lo": 2206.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2033.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001026153564453125,
+            "saturated_frac_delta": 2.288818359375e-05,
+            "illuminated_frac_lo": 0.9050521850585938,
+            "illuminated_frac_hi": 0.7214317321777344,
+            "illuminated_frac_delta": -0.18362045288085938,
+            "asymmetry_lo": 0.5435728180332045,
+            "asymmetry_hi": 0.3005376658320751,
+            "asymmetry_delta": -0.24303515220112937,
+            "wobble_px": 26.469384752620517,
+            "centroid_mid_x": 244.34962266688117,
+            "centroid_mid_y": 248.07352779925012
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:44Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "begin",
+        "rep": 2,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1533.3557929992676,
+              "contrast": 2214.0,
+              "saturated_frac": 0.001007080078125,
+              "illuminated_frac": 0.9050559997558594,
+              "centroid_y": 241.0468272863385,
+              "centroid_x": 233.1445086400769,
+              "asymmetry": 0.5289718990937018
+            },
+            "0.85": {
+              "mean": 166.02421188354492,
+              "contrast": 173.0,
+              "saturated_frac": 0.001068115234375,
+              "illuminated_frac": 0.7199058532714844,
+              "centroid_y": 255.31304379300266,
+              "centroid_x": 255.8728252578086,
+              "asymmetry": 0.3463009722055338
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1533.3557929992676,
+            "mean_hi": 166.02421188354492,
+            "mean_delta": -1367.3315811157227,
+            "contrast_lo": 2214.0,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2041.0,
+            "saturated_frac_lo": 0.001007080078125,
+            "saturated_frac_hi": 0.001068115234375,
+            "saturated_frac_delta": 6.103515625e-05,
+            "illuminated_frac_lo": 0.9050559997558594,
+            "illuminated_frac_hi": 0.7199058532714844,
+            "illuminated_frac_delta": -0.185150146484375,
+            "asymmetry_lo": 0.5289718990937018,
+            "asymmetry_hi": 0.3463009722055338,
+            "asymmetry_delta": -0.182670926888168,
+            "wobble_px": 26.834703458225068,
+            "centroid_mid_x": 244.50866694894276,
+            "centroid_mid_y": 248.17993553967057
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:45Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k-2",
+        "family": "radial",
+        "coord": -4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            4.862088554258555e-05,
+            -2.252424392905463e-05
+          ],
+          "readback_xy_m": [
+            4.862088554258555e-05,
+            -2.252424392905463e-05
+          ],
+          "c2Aperture": 2.4751706562546643,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 440.3966293334961,
+              "contrast": 2047.0,
+              "saturated_frac": 0.00101470947265625,
+              "illuminated_frac": 0.26160430908203125,
+              "centroid_y": 172.93640167559002,
+              "centroid_x": 88.81187680782651,
+              "asymmetry": 0.6761360374995221
+            },
+            "0.85": {
+              "mean": 165.85628128051758,
+              "contrast": 173.0,
+              "saturated_frac": 0.0010986328125,
+              "illuminated_frac": 0.7299537658691406,
+              "centroid_y": 255.1149397919988,
+              "centroid_x": 255.59550277077045,
+              "asymmetry": 0.3450830018390096
+            }
+          },
+          "pair_features": {
+            "mean_lo": 440.3966293334961,
+            "mean_hi": 165.85628128051758,
+            "mean_delta": -274.5403480529785,
+            "contrast_lo": 2047.0,
+            "contrast_hi": 173.0,
+            "contrast_delta": -1874.0,
+            "saturated_frac_lo": 0.00101470947265625,
+            "saturated_frac_hi": 0.0010986328125,
+            "saturated_frac_delta": 8.392333984375e-05,
+            "illuminated_frac_lo": 0.26160430908203125,
+            "illuminated_frac_hi": 0.7299537658691406,
+            "illuminated_frac_delta": 0.4683494567871094,
+            "asymmetry_lo": 0.6761360374995221,
+            "asymmetry_hi": 0.3450830018390096,
+            "asymmetry_delta": -0.33105303566051253,
+            "wobble_px": 185.93033646045296,
+            "centroid_mid_x": 172.2036897892985,
+            "centroid_mid_y": 214.0256707337944
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:46Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k-1",
+        "family": "radial",
+        "coord": -2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            3.0473621890434407e-05,
+            -1.4117293118010587e-05
+          ],
+          "readback_xy_m": [
+            3.0473621890434407e-05,
+            -1.4117293118010587e-05
+          ],
+          "c2Aperture": 1.4882082277660278,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 993.0622291564941,
+              "contrast": 2154.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.5886306762695312,
+              "centroid_y": 225.39324064174247,
+              "centroid_x": 156.57789289827204,
+              "asymmetry": 0.29089154960306357
+            },
+            "0.85": {
+              "mean": 165.9817237854004,
+              "contrast": 173.85700000001816,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.7295722961425781,
+              "centroid_y": 255.48932236873816,
+              "centroid_x": 255.60853414121834,
+              "asymmetry": 0.27790549112916557
+            }
+          },
+          "pair_features": {
+            "mean_lo": 993.0622291564941,
+            "mean_hi": 165.9817237854004,
+            "mean_delta": -827.0805053710938,
+            "contrast_lo": 2154.0,
+            "contrast_hi": 173.85700000001816,
+            "contrast_delta": -1980.1429999999818,
+            "saturated_frac_lo": 0.001010894775390625,
+            "saturated_frac_hi": 0.001003265380859375,
+            "saturated_frac_delta": -7.62939453125e-06,
+            "illuminated_frac_lo": 0.5886306762695312,
+            "illuminated_frac_hi": 0.7295722961425781,
+            "illuminated_frac_delta": 0.14094161987304688,
+            "asymmetry_lo": 0.29089154960306357,
+            "asymmetry_hi": 0.27790549112916557,
+            "asymmetry_delta": -0.012986058473897999,
+            "wobble_px": 103.50286005858554,
+            "centroid_mid_x": 206.09321351974518,
+            "centroid_mid_y": 240.4412815052403
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:48Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k0",
+        "family": "radial",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1531.124496459961,
+              "contrast": 2220.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9049911499023438,
+              "centroid_y": 241.03269437491264,
+              "centroid_x": 233.16183936422564,
+              "asymmetry": 0.49681409820713
+            },
+            "0.85": {
+              "mean": 166.16255950927734,
+              "contrast": 173.0,
+              "saturated_frac": 0.0010528564453125,
+              "illuminated_frac": 0.7218132019042969,
+              "centroid_y": 255.23433816580607,
+              "centroid_x": 255.39884037746378,
+              "asymmetry": 0.1956783665479753
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1531.124496459961,
+            "mean_hi": 166.16255950927734,
+            "mean_delta": -1364.9619369506836,
+            "contrast_lo": 2220.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2047.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.0010528564453125,
+            "saturated_frac_delta": 4.9591064453125e-05,
+            "illuminated_frac_lo": 0.9049911499023438,
+            "illuminated_frac_hi": 0.7218132019042969,
+            "illuminated_frac_delta": -0.18317794799804688,
+            "asymmetry_lo": 0.49681409820713,
+            "asymmetry_hi": 0.1956783665479753,
+            "asymmetry_delta": -0.30113573165915475,
+            "wobble_px": 26.385050699708273,
+            "centroid_mid_x": 244.28033987084473,
+            "centroid_mid_y": 248.13351627035934
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:49Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k1",
+        "family": "radial",
+        "coord": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -5.820905413867875e-06,
+            2.696608504077495e-06
+          ],
+          "readback_xy_m": [
+            -5.820905413867875e-06,
+            2.696608504077495e-06
+          ],
+          "c2Aperture": 0.625581035840451,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1696.959285736084,
+              "contrast": 751.8570000000182,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.6261825561523438,
+              "centroid_y": 254.7753589277769,
+              "centroid_x": 256.0687180508475,
+              "asymmetry": 2.4576835487333297
+            },
+            "0.85": {
+              "mean": 165.99766540527344,
+              "contrast": 174.0,
+              "saturated_frac": 0.001026153564453125,
+              "illuminated_frac": 0.7199821472167969,
+              "centroid_y": 255.39617494632142,
+              "centroid_x": 255.61384543648083,
+              "asymmetry": 0.29059295562348875
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1696.959285736084,
+            "mean_hi": 165.99766540527344,
+            "mean_delta": -1530.9616203308105,
+            "contrast_lo": 751.8570000000182,
+            "contrast_hi": 174.0,
+            "contrast_delta": -577.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001026153564453125,
+            "saturated_frac_delta": 2.288818359375e-05,
+            "illuminated_frac_lo": 0.6261825561523438,
+            "illuminated_frac_hi": 0.7199821472167969,
+            "illuminated_frac_delta": 0.09379959106445312,
+            "asymmetry_lo": 2.4576835487333297,
+            "asymmetry_hi": 0.29059295562348875,
+            "asymmetry_delta": -2.167090593109841,
+            "wobble_px": 0.7696243396503648,
+            "centroid_mid_x": 255.84128174366418,
+            "centroid_mid_y": 255.08576693704916
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:50Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k2",
+        "family": "radial",
+        "coord": 4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -2.3968169066019016e-05,
+            1.1103559315121536e-05
+          ],
+          "readback_xy_m": [
+            -2.3968169066019016e-05,
+            1.1103559315121536e-05
+          ],
+          "c2Aperture": 1.5746890435922791,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1696.4790153503418,
+              "contrast": 759.8570000000182,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.6265411376953125,
+              "centroid_y": 254.8951270925634,
+              "centroid_x": 256.4419566554865,
+              "asymmetry": 2.495716277880393
+            },
+            "0.85": {
+              "mean": 165.97528076171875,
+              "contrast": 174.0,
+              "saturated_frac": 0.001041412353515625,
+              "illuminated_frac": 0.7301521301269531,
+              "centroid_y": 254.9981722884328,
+              "centroid_x": 255.77103824123083,
+              "asymmetry": 0.17527659885069602
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1696.4790153503418,
+            "mean_hi": 165.97528076171875,
+            "mean_delta": -1530.503734588623,
+            "contrast_lo": 759.8570000000182,
+            "contrast_hi": 174.0,
+            "contrast_delta": -585.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001041412353515625,
+            "saturated_frac_delta": 3.814697265625e-05,
+            "illuminated_frac_lo": 0.6265411376953125,
+            "illuminated_frac_hi": 0.7301521301269531,
+            "illuminated_frac_delta": 0.10361099243164062,
+            "asymmetry_lo": 2.495716277880393,
+            "asymmetry_hi": 0.17527659885069602,
+            "asymmetry_delta": -2.3204396790296973,
+            "wobble_px": 0.6787855559593802,
+            "centroid_mid_x": 256.10649744835865,
+            "centroid_mid_y": 254.9466496904981
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:51Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k3",
+        "family": "radial",
+        "coord": 6.000000000000001e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -4.211543271817016e-05,
+            1.9510510126165577e-05
+          ],
+          "readback_xy_m": [
+            -4.211543271817016e-05,
+            1.9510510126165577e-05
+          ],
+          "c2Aperture": 2.562799160218358,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1532.8451499938965,
+              "contrast": 2224.0,
+              "saturated_frac": 0.001007080078125,
+              "illuminated_frac": 0.9075202941894531,
+              "centroid_y": 274.13443344040724,
+              "centroid_x": 274.46924724977896,
+              "asymmetry": 0.33027105716762406
+            },
+            "0.85": {
+              "mean": 165.88637161254883,
+              "contrast": 172.0,
+              "saturated_frac": 0.001049041748046875,
+              "illuminated_frac": 0.7285003662109375,
+              "centroid_y": 255.0434543856018,
+              "centroid_x": 255.82153696757732,
+              "asymmetry": 0.1919251261249811
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1532.8451499938965,
+            "mean_hi": 165.88637161254883,
+            "mean_delta": -1366.9587783813477,
+            "contrast_lo": 2224.0,
+            "contrast_hi": 172.0,
+            "contrast_delta": -2052.0,
+            "saturated_frac_lo": 0.001007080078125,
+            "saturated_frac_hi": 0.001049041748046875,
+            "saturated_frac_delta": 4.1961669921875e-05,
+            "illuminated_frac_lo": 0.9075202941894531,
+            "illuminated_frac_hi": 0.7285003662109375,
+            "illuminated_frac_delta": -0.17901992797851562,
+            "asymmetry_lo": 0.33027105716762406,
+            "asymmetry_hi": 0.1919251261249811,
+            "asymmetry_delta": -0.13834593104264295,
+            "wobble_px": 26.687123862266407,
+            "centroid_mid_x": 265.14539210867815,
+            "centroid_mid_y": 264.5889439130045
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:52Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k4",
+        "family": "radial",
+        "coord": 8e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -6.02626963703213e-05,
+            2.791746093720962e-05
+          ],
+          "readback_xy_m": [
+            -6.02626963703213e-05,
+            2.791746093720962e-05
+          ],
+          "c2Aperture": 3.5575600468891984,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1030.3624839782715,
+              "contrast": 2156.7140000000363,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.6112403869628906,
+              "centroid_y": 313.11785800074307,
+              "centroid_x": 330.6234081005062,
+              "asymmetry": 0.4033852366615147
+            },
+            "0.85": {
+              "mean": 111.75667953491211,
+              "contrast": 271.0,
+              "saturated_frac": 0.001068115234375,
+              "illuminated_frac": 0.6726951599121094,
+              "centroid_y": 239.64224084214197,
+              "centroid_x": 175.3693452114484,
+              "asymmetry": 1.4600694022630014
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1030.3624839782715,
+            "mean_hi": 111.75667953491211,
+            "mean_delta": -918.6058044433594,
+            "contrast_lo": 2156.7140000000363,
+            "contrast_hi": 271.0,
+            "contrast_delta": -1885.7140000000363,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001068115234375,
+            "saturated_frac_delta": 6.4849853515625e-05,
+            "illuminated_frac_lo": 0.6112403869628906,
+            "illuminated_frac_hi": 0.6726951599121094,
+            "illuminated_frac_delta": 0.06145477294921875,
+            "asymmetry_lo": 0.4033852366615147,
+            "asymmetry_hi": 1.4600694022630014,
+            "asymmetry_delta": 1.0566841656014867,
+            "wobble_px": 171.7628899395816,
+            "centroid_mid_x": 252.99637665597731,
+            "centroid_mid_y": 276.38004942144255
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:54Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "api_origin",
+        "family": "radial",
+        "coord": 1.358481198549416e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            0.0,
+            0.0
+          ],
+          "readback_xy_m": [
+            0.0,
+            0.0
+          ],
+          "c2Aperture": 0.3809956821627322,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1683.4964637756348,
+              "contrast": 771.8570000000182,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.6629753112792969,
+              "centroid_y": 253.31536663849928,
+              "centroid_x": 254.44831022747945,
+              "asymmetry": 2.839852064850804
+            },
+            "0.85": {
+              "mean": 165.7817268371582,
+              "contrast": 175.0,
+              "saturated_frac": 0.001018524169921875,
+              "illuminated_frac": 0.7280731201171875,
+              "centroid_y": 255.514639220151,
+              "centroid_x": 255.8820498890829,
+              "asymmetry": 0.21746656030474187
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1683.4964637756348,
+            "mean_hi": 165.7817268371582,
+            "mean_delta": -1517.7147369384766,
+            "contrast_lo": 771.8570000000182,
+            "contrast_hi": 175.0,
+            "contrast_delta": -596.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001018524169921875,
+            "saturated_frac_delta": 1.52587890625e-05,
+            "illuminated_frac_lo": 0.6629753112792969,
+            "illuminated_frac_hi": 0.7280731201171875,
+            "illuminated_frac_delta": 0.06509780883789062,
+            "asymmetry_lo": 2.839852064850804,
+            "asymmetry_hi": 0.21746656030474187,
+            "asymmetry_delta": -2.6223855045460622,
+            "wobble_px": 2.6253398457456463,
+            "centroid_mid_x": 255.16518005828118,
+            "centroid_mid_y": 254.41500292932514
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:55Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k-2",
+        "family": "orthogonal",
+        "coord": -4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.6813901622088082e-05,
+            3.629452730430228e-05
+          ],
+          "readback_xy_m": [
+            1.6813901622088082e-05,
+            3.629452730430228e-05
+          ],
+          "c2Aperture": 1.70605299337353,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1343.7287864685059,
+              "contrast": 2191.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.7977943420410156,
+              "centroid_y": 284.53427007652357,
+              "centroid_x": 216.51205889341702,
+              "asymmetry": 0.6736702323990428
+            },
+            "0.85": {
+              "mean": 165.75221633911133,
+              "contrast": 173.0,
+              "saturated_frac": 0.001056671142578125,
+              "illuminated_frac": 0.7290725708007812,
+              "centroid_y": 255.48089827924355,
+              "centroid_x": 255.74977351247142,
+              "asymmetry": 0.32327690278980103
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1343.7287864685059,
+            "mean_hi": 165.75221633911133,
+            "mean_delta": -1177.9765701293945,
+            "contrast_lo": 2191.0,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2018.0,
+            "saturated_frac_lo": 0.001010894775390625,
+            "saturated_frac_hi": 0.001056671142578125,
+            "saturated_frac_delta": 4.57763671875e-05,
+            "illuminated_frac_lo": 0.7977943420410156,
+            "illuminated_frac_hi": 0.7290725708007812,
+            "illuminated_frac_delta": -0.06872177124023438,
+            "asymmetry_lo": 0.6736702323990428,
+            "asymmetry_hi": 0.32327690278980103,
+            "asymmetry_delta": -0.35039332960924174,
+            "wobble_px": 48.823116054972786,
+            "centroid_mid_x": 236.1309162029442,
+            "centroid_mid_y": 270.0075841778836
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:56Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k-1",
+        "family": "orthogonal",
+        "coord": -2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            8.406950811044041e-06,
+            1.814726365215114e-05
+          ],
+          "readback_xy_m": [
+            8.406950811044041e-06,
+            1.814726365215114e-05
+          ],
+          "c2Aperture": 0.7265585062558375,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1670.7149047851562,
+              "contrast": 832.7140000000363,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.7872848510742188,
+              "centroid_y": 256.05006564352715,
+              "centroid_x": 251.87573965879668,
+              "asymmetry": 1.8472462541932906
+            },
+            "0.85": {
+              "mean": 165.84445190429688,
+              "contrast": 173.0,
+              "saturated_frac": 0.00103759765625,
+              "illuminated_frac": 0.7186508178710938,
+              "centroid_y": 255.14581938229506,
+              "centroid_x": 255.97787179583804,
+              "asymmetry": 0.5247633245287844
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1670.7149047851562,
+            "mean_hi": 165.84445190429688,
+            "mean_delta": -1504.8704528808594,
+            "contrast_lo": 832.7140000000363,
+            "contrast_hi": 173.0,
+            "contrast_delta": -659.7140000000363,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.00103759765625,
+            "saturated_frac_delta": 3.4332275390625e-05,
+            "illuminated_frac_lo": 0.7872848510742188,
+            "illuminated_frac_hi": 0.7186508178710938,
+            "illuminated_frac_delta": -0.068634033203125,
+            "asymmetry_lo": 1.8472462541932906,
+            "asymmetry_hi": 0.5247633245287844,
+            "asymmetry_delta": -1.3224829296645062,
+            "wobble_px": 4.20061297559056,
+            "centroid_mid_x": 253.92680572731734,
+            "centroid_mid_y": 255.59794251291112
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:58Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k1",
+        "family": "orthogonal",
+        "coord": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -8.406950811044041e-06,
+            -1.814726365215114e-05
+          ],
+          "readback_xy_m": [
+            -8.406950811044041e-06,
+            -1.814726365215114e-05
+          ],
+          "c2Aperture": 1.327564746684913,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1664.9497756958008,
+              "contrast": 893.7140000000363,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.8817253112792969,
+              "centroid_y": 250.77433833779307,
+              "centroid_x": 251.70379426402312,
+              "asymmetry": 1.2817908349479483
+            },
+            "0.85": {
+              "mean": 165.77925872802734,
+              "contrast": 174.0,
+              "saturated_frac": 0.001049041748046875,
+              "illuminated_frac": 0.7289047241210938,
+              "centroid_y": 255.59349656895185,
+              "centroid_x": 255.78472530748272,
+              "asymmetry": 0.31472012455263104
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1664.9497756958008,
+            "mean_hi": 165.77925872802734,
+            "mean_delta": -1499.1705169677734,
+            "contrast_lo": 893.7140000000363,
+            "contrast_hi": 174.0,
+            "contrast_delta": -719.7140000000363,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001049041748046875,
+            "saturated_frac_delta": 4.57763671875e-05,
+            "illuminated_frac_lo": 0.8817253112792969,
+            "illuminated_frac_hi": 0.7289047241210938,
+            "illuminated_frac_delta": -0.15282058715820312,
+            "asymmetry_lo": 1.2817908349479483,
+            "asymmetry_hi": 0.31472012455263104,
+            "asymmetry_delta": -0.9670707103953173,
+            "wobble_px": 6.314925513291324,
+            "centroid_mid_x": 253.74425978575292,
+            "centroid_mid_y": 253.18391745337246
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:04:59Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k2",
+        "family": "orthogonal",
+        "coord": 4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -1.6813901622088082e-05,
+            -3.629452730430228e-05
+          ],
+          "readback_xy_m": [
+            -1.6813901622088082e-05,
+            -3.629452730430228e-05
+          ],
+          "c2Aperture": 2.319417729399883,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1594.0855560302734,
+              "contrast": 2225.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9421310424804688,
+              "centroid_y": 242.6122458912627,
+              "centroid_x": 243.7055330870087,
+              "asymmetry": 0.3447471732916711
+            },
+            "0.85": {
+              "mean": 165.88390350341797,
+              "contrast": 172.0,
+              "saturated_frac": 0.00106048583984375,
+              "illuminated_frac": 0.7302093505859375,
+              "centroid_y": 255.03785106272497,
+              "centroid_x": 255.80404195950544,
+              "asymmetry": 0.3203283900714638
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1594.0855560302734,
+            "mean_hi": 165.88390350341797,
+            "mean_delta": -1428.2016525268555,
+            "contrast_lo": 2225.857000000018,
+            "contrast_hi": 172.0,
+            "contrast_delta": -2053.857000000018,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.00106048583984375,
+            "saturated_frac_delta": 5.7220458984375e-05,
+            "illuminated_frac_lo": 0.9421310424804688,
+            "illuminated_frac_hi": 0.7302093505859375,
+            "illuminated_frac_delta": -0.21192169189453125,
+            "asymmetry_lo": 0.3447471732916711,
+            "asymmetry_hi": 0.3203283900714638,
+            "asymmetry_delta": -0.024418783220207296,
+            "wobble_px": 17.34270973103548,
+            "centroid_mid_x": 249.75478752325705,
+            "centroid_mid_y": 248.82504847699383
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:00Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "mid",
+        "rep": 0,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1531.38041305542,
+              "contrast": 2200.0,
+              "saturated_frac": 0.001007080078125,
+              "illuminated_frac": 0.9051437377929688,
+              "centroid_y": 241.0832013402717,
+              "centroid_x": 233.13794538988,
+              "asymmetry": 0.5482220196911853
+            },
+            "0.85": {
+              "mean": 166.53410720825195,
+              "contrast": 172.0,
+              "saturated_frac": 0.001068115234375,
+              "illuminated_frac": 0.7358551025390625,
+              "centroid_y": 255.25545150010888,
+              "centroid_x": 255.68825418537537,
+              "asymmetry": 0.3338236964260298
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1531.38041305542,
+            "mean_hi": 166.53410720825195,
+            "mean_delta": -1364.846305847168,
+            "contrast_lo": 2200.0,
+            "contrast_hi": 172.0,
+            "contrast_delta": -2028.0,
+            "saturated_frac_lo": 0.001007080078125,
+            "saturated_frac_hi": 0.001068115234375,
+            "saturated_frac_delta": 6.103515625e-05,
+            "illuminated_frac_lo": 0.9051437377929688,
+            "illuminated_frac_hi": 0.7358551025390625,
+            "illuminated_frac_delta": -0.16928863525390625,
+            "asymmetry_lo": 0.5482220196911853,
+            "asymmetry_hi": 0.3338236964260298,
+            "asymmetry_delta": -0.2143983232651555,
+            "wobble_px": 26.63398395593871,
+            "centroid_mid_x": 244.4130997876277,
+            "centroid_mid_y": 248.1693264201903
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:01Z"
+      },
+      {
+        "kind": "beam_shift_confounder",
+        "label": "beam_shift_k0",
+        "family": "beam_shift",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1536.1219596862793,
+              "contrast": 2206.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9050636291503906,
+              "centroid_y": 241.05045652353388,
+              "centroid_x": 233.11678970137353,
+              "asymmetry": 0.5526255540927252
+            },
+            "0.85": {
+              "mean": 166.4988784790039,
+              "contrast": 173.0,
+              "saturated_frac": 0.00102996826171875,
+              "illuminated_frac": 0.7250862121582031,
+              "centroid_y": 255.31134431532888,
+              "centroid_x": 255.5774786067588,
+              "asymmetry": 0.2033065588826089
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1536.1219596862793,
+            "mean_hi": 166.4988784790039,
+            "mean_delta": -1369.6230812072754,
+            "contrast_lo": 2206.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2033.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.00102996826171875,
+            "saturated_frac_delta": 2.6702880859375e-05,
+            "illuminated_frac_lo": 0.9050636291503906,
+            "illuminated_frac_hi": 0.7250862121582031,
+            "illuminated_frac_delta": -0.1799774169921875,
+            "asymmetry_lo": 0.5526255540927252,
+            "asymmetry_hi": 0.2033065588826089,
+            "asymmetry_delta": -0.3493189952101163,
+            "wobble_px": 26.605553305929657,
+            "centroid_mid_x": 244.34713415406617,
+            "centroid_mid_y": 248.1809004194314
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:03Z"
+      },
+      {
+        "kind": "beam_shift_confounder",
+        "label": "beam_shift_k1",
+        "family": "beam_shift",
+        "coord": 1e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.18243408203125,
+              "contrast": 25.0,
+              "saturated_frac": 0.001071929931640625,
+              "illuminated_frac": 0.20824813842773438,
+              "centroid_y": 255.20083883124605,
+              "centroid_x": 255.25908833739282,
+              "asymmetry": 0.5869421111596071
+            },
+            "0.85": {
+              "mean": 75.93717575073242,
+              "contrast": 265.0,
+              "saturated_frac": 0.001064300537109375,
+              "illuminated_frac": 0.4495849609375,
+              "centroid_y": 255.60068610841446,
+              "centroid_x": 391.2539785170403,
+              "asymmetry": 4.990285404626117
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.18243408203125,
+            "mean_hi": 75.93717575073242,
+            "mean_delta": 72.75474166870117,
+            "contrast_lo": 25.0,
+            "contrast_hi": 265.0,
+            "contrast_delta": 240.0,
+            "saturated_frac_lo": 0.001071929931640625,
+            "saturated_frac_hi": 0.001064300537109375,
+            "saturated_frac_delta": -7.62939453125e-06,
+            "illuminated_frac_lo": 0.20824813842773438,
+            "illuminated_frac_hi": 0.4495849609375,
+            "illuminated_frac_delta": 0.24133682250976562,
+            "asymmetry_lo": 0.5869421111596071,
+            "asymmetry_hi": 4.990285404626117,
+            "asymmetry_delta": 4.403343293466509,
+            "wobble_px": 135.99547798665748,
+            "centroid_mid_x": 323.2565334272166,
+            "centroid_mid_y": 255.40076246983025
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:04Z"
+      },
+      {
+        "kind": "beam_shift_confounder",
+        "label": "beam_shift_k2",
+        "family": "beam_shift",
+        "coord": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.187885284423828,
+              "contrast": 25.0,
+              "saturated_frac": 0.00115966796875,
+              "illuminated_frac": 0.20894622802734375,
+              "centroid_y": 255.26186541579662,
+              "centroid_x": 255.1226957525862,
+              "asymmetry": 0.14603737416070586
+            },
+            "0.85": {
+              "mean": 3.1846084594726562,
+              "contrast": 25.0,
+              "saturated_frac": 0.0010986328125,
+              "illuminated_frac": 0.20764541625976562,
+              "centroid_y": 255.33049761267617,
+              "centroid_x": 254.7406992594864,
+              "asymmetry": 0.13707100864880828
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.187885284423828,
+            "mean_hi": 3.1846084594726562,
+            "mean_delta": -0.003276824951171875,
+            "contrast_lo": 25.0,
+            "contrast_hi": 25.0,
+            "contrast_delta": 0.0,
+            "saturated_frac_lo": 0.00115966796875,
+            "saturated_frac_hi": 0.0010986328125,
+            "saturated_frac_delta": -6.103515625e-05,
+            "illuminated_frac_lo": 0.20894622802734375,
+            "illuminated_frac_hi": 0.20764541625976562,
+            "illuminated_frac_delta": -0.001300811767578125,
+            "asymmetry_lo": 0.14603737416070586,
+            "asymmetry_hi": 0.13707100864880828,
+            "asymmetry_delta": -0.008966365511897584,
+            "wobble_px": 0.3881129979645772,
+            "centroid_mid_x": 254.9316975060363,
+            "centroid_mid_y": 255.2961815142364
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:05Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "end",
+        "rep": 0,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1542.1757316589355,
+              "contrast": 2216.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9050941467285156,
+              "centroid_y": 241.0539124495391,
+              "centroid_x": 233.15136910939307,
+              "asymmetry": 0.5266210673038406
+            },
+            "0.85": {
+              "mean": 167.7480010986328,
+              "contrast": 173.0,
+              "saturated_frac": 0.0010528564453125,
+              "illuminated_frac": 0.7276611328125,
+              "centroid_y": 255.22661122586712,
+              "centroid_x": 255.47007922588406,
+              "asymmetry": 0.05258819376364264
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1542.1757316589355,
+            "mean_hi": 167.7480010986328,
+            "mean_delta": -1374.4277305603027,
+            "contrast_lo": 2216.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2043.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.0010528564453125,
+            "saturated_frac_delta": 4.9591064453125e-05,
+            "illuminated_frac_lo": 0.9050941467285156,
+            "illuminated_frac_hi": 0.7276611328125,
+            "illuminated_frac_delta": -0.17743301391601562,
+            "asymmetry_lo": 0.5266210673038406,
+            "asymmetry_hi": 0.05258819376364264,
+            "asymmetry_delta": -0.47403287354019796,
+            "wobble_px": 26.438423021588996,
+            "centroid_mid_x": 244.31072416763857,
+            "centroid_mid_y": 248.14026183770312
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:06Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "end",
+        "rep": 1,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1546.604892730713,
+              "contrast": 2214.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9051742553710938,
+              "centroid_y": 241.07114210059262,
+              "centroid_x": 233.17228653747648,
+              "asymmetry": 0.5255238742432484
+            },
+            "0.85": {
+              "mean": 167.71256637573242,
+              "contrast": 173.0,
+              "saturated_frac": 0.00110626220703125,
+              "illuminated_frac": 0.7278633117675781,
+              "centroid_y": 254.9830273288227,
+              "centroid_x": 255.703229522569,
+              "asymmetry": 0.14116782685547064
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1546.604892730713,
+            "mean_hi": 167.71256637573242,
+            "mean_delta": -1378.8923263549805,
+            "contrast_lo": 2214.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2041.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.00110626220703125,
+            "saturated_frac_delta": 0.000102996826171875,
+            "illuminated_frac_lo": 0.9051742553710938,
+            "illuminated_frac_hi": 0.7278633117675781,
+            "illuminated_frac_delta": -0.17731094360351562,
+            "asymmetry_lo": 0.5255238742432484,
+            "asymmetry_hi": 0.14116782685547064,
+            "asymmetry_delta": -0.3843560473877778,
+            "wobble_px": 26.479878066202176,
+            "centroid_mid_x": 244.43775803002274,
+            "centroid_mid_y": 248.02708471470766
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:08Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "end",
+        "rep": 2,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1546.7094841003418,
+              "contrast": 2215.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9051361083984375,
+              "centroid_y": 241.02816285155748,
+              "centroid_x": 233.1340452229526,
+              "asymmetry": 0.5608868907617152
+            },
+            "0.85": {
+              "mean": 167.86365509033203,
+              "contrast": 173.0,
+              "saturated_frac": 0.001049041748046875,
+              "illuminated_frac": 0.7183723449707031,
+              "centroid_y": 255.28341305631588,
+              "centroid_x": 255.7332710835775,
+              "asymmetry": 0.14710312251083535
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1546.7094841003418,
+            "mean_hi": 167.86365509033203,
+            "mean_delta": -1378.8458290100098,
+            "contrast_lo": 2215.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2042.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001049041748046875,
+            "saturated_frac_delta": 4.57763671875e-05,
+            "illuminated_frac_lo": 0.9051361083984375,
+            "illuminated_frac_hi": 0.7183723449707031,
+            "illuminated_frac_delta": -0.18676376342773438,
+            "asymmetry_lo": 0.5608868907617152,
+            "asymmetry_hi": 0.14710312251083535,
+            "asymmetry_delta": -0.4137837682508798,
+            "wobble_px": 26.719602689781926,
+            "centroid_mid_x": 244.43365815326507,
+            "centroid_mid_y": 248.15578795393668
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:09Z"
+      }
+    ],
+    "confounder": [
+      {
+        "beam_shift_x_m": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1536.1219596862793,
+              "contrast": 2206.857000000018,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9050636291503906,
+              "centroid_y": 241.05045652353388,
+              "centroid_x": 233.11678970137353,
+              "asymmetry": 0.5526255540927252
+            },
+            "0.85": {
+              "mean": 166.4988784790039,
+              "contrast": 173.0,
+              "saturated_frac": 0.00102996826171875,
+              "illuminated_frac": 0.7250862121582031,
+              "centroid_y": 255.31134431532888,
+              "centroid_x": 255.5774786067588,
+              "asymmetry": 0.2033065588826089
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1536.1219596862793,
+            "mean_hi": 166.4988784790039,
+            "mean_delta": -1369.6230812072754,
+            "contrast_lo": 2206.857000000018,
+            "contrast_hi": 173.0,
+            "contrast_delta": -2033.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.00102996826171875,
+            "saturated_frac_delta": 2.6702880859375e-05,
+            "illuminated_frac_lo": 0.9050636291503906,
+            "illuminated_frac_hi": 0.7250862121582031,
+            "illuminated_frac_delta": -0.1799774169921875,
+            "asymmetry_lo": 0.5526255540927252,
+            "asymmetry_hi": 0.2033065588826089,
+            "asymmetry_delta": -0.3493189952101163,
+            "wobble_px": 26.605553305929657,
+            "centroid_mid_x": 244.34713415406617,
+            "centroid_mid_y": 248.1809004194314
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:03Z"
+      },
+      {
+        "beam_shift_x_m": 1e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.18243408203125,
+              "contrast": 25.0,
+              "saturated_frac": 0.001071929931640625,
+              "illuminated_frac": 0.20824813842773438,
+              "centroid_y": 255.20083883124605,
+              "centroid_x": 255.25908833739282,
+              "asymmetry": 0.5869421111596071
+            },
+            "0.85": {
+              "mean": 75.93717575073242,
+              "contrast": 265.0,
+              "saturated_frac": 0.001064300537109375,
+              "illuminated_frac": 0.4495849609375,
+              "centroid_y": 255.60068610841446,
+              "centroid_x": 391.2539785170403,
+              "asymmetry": 4.990285404626117
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.18243408203125,
+            "mean_hi": 75.93717575073242,
+            "mean_delta": 72.75474166870117,
+            "contrast_lo": 25.0,
+            "contrast_hi": 265.0,
+            "contrast_delta": 240.0,
+            "saturated_frac_lo": 0.001071929931640625,
+            "saturated_frac_hi": 0.001064300537109375,
+            "saturated_frac_delta": -7.62939453125e-06,
+            "illuminated_frac_lo": 0.20824813842773438,
+            "illuminated_frac_hi": 0.4495849609375,
+            "illuminated_frac_delta": 0.24133682250976562,
+            "asymmetry_lo": 0.5869421111596071,
+            "asymmetry_hi": 4.990285404626117,
+            "asymmetry_delta": 4.403343293466509,
+            "wobble_px": 135.99547798665748,
+            "centroid_mid_x": 323.2565334272166,
+            "centroid_mid_y": 255.40076246983025
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:04Z"
+      },
+      {
+        "beam_shift_x_m": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 0.5505067490929213,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.187885284423828,
+              "contrast": 25.0,
+              "saturated_frac": 0.00115966796875,
+              "illuminated_frac": 0.20894622802734375,
+              "centroid_y": 255.26186541579662,
+              "centroid_x": 255.1226957525862,
+              "asymmetry": 0.14603737416070586
+            },
+            "0.85": {
+              "mean": 3.1846084594726562,
+              "contrast": 25.0,
+              "saturated_frac": 0.0010986328125,
+              "illuminated_frac": 0.20764541625976562,
+              "centroid_y": 255.33049761267617,
+              "centroid_x": 254.7406992594864,
+              "asymmetry": 0.13707100864880828
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.187885284423828,
+            "mean_hi": 3.1846084594726562,
+            "mean_delta": -0.003276824951171875,
+            "contrast_lo": 25.0,
+            "contrast_hi": 25.0,
+            "contrast_delta": 0.0,
+            "saturated_frac_lo": 0.00115966796875,
+            "saturated_frac_hi": 0.0010986328125,
+            "saturated_frac_delta": -6.103515625e-05,
+            "illuminated_frac_lo": 0.20894622802734375,
+            "illuminated_frac_hi": 0.20764541625976562,
+            "illuminated_frac_delta": -0.001300811767578125,
+            "asymmetry_lo": 0.14603737416070586,
+            "asymmetry_hi": 0.13707100864880828,
+            "asymmetry_delta": -0.008966365511897584,
+            "wobble_px": 0.3881129979645772,
+            "centroid_mid_x": 254.9316975060363,
+            "centroid_mid_y": 255.2961815142364
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:05Z"
+      }
+    ]
+  },
+  {
+    "seed": 2,
+    "analysis": {
+      "n_sweep": 12,
+      "n_reference": 7,
+      "c2Aperture_min": 0.4086375031360305,
+      "c2Aperture_max": 3.2269049959109113,
+      "c2Aperture_at_start": 1.2578930890677602,
+      "c2Aperture_at_origin": 0.634890480170077,
+      "repeatability": {
+        "n_ref": 7,
+        "c2Aperture_std": 0.0,
+        "c2Aperture_range": 0.0,
+        "wobble_px_std": 0.15840824342175772,
+        "wobble_px_range": 0.4244422765540321
+      },
+      "per_feature": {
+        "wobble_px": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.7692307692307694,
+            "pvalue": 0.00344645026182745,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.5508805840706655,
+            "pvalue": 0.06341464733779374,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 1.0,
+            "anti_track_agreement": 0.0,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.7482517482517484,
+            "pvalue": 0.005124081698753055,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.540354203483328,
+            "pvalue": 0.06971710124300573,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.0,
+            "anti_track_agreement": 1.0,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.23076923076923078,
+            "pvalue": 0.470531995381542,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.21403640527586368,
+            "pvalue": 0.5041457186648326,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.2857142857142857,
+            "anti_track_agreement": 0.7142857142857143,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "contrast_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.3012263813854889,
+            "pvalue": 0.34137229471421904,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.045694270919453245,
+            "pvalue": 0.887861725290096,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "contrast_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.29281054757726804,
+            "pvalue": 0.355686041331397,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.07529643896488192,
+            "pvalue": 0.8160937979689213,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.5,
+            "anti_track_agreement": 0.5,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.5,
+              "n_steps": 6
+            },
+            "actionable": false
+          }
+        },
+        "saturated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.0736846641113629,
+            "pvalue": 0.8199729645096171,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.1214788732394366,
+            "pvalue": 0.7068527329686372,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "illuminated_frac_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.7762237762237763,
+            "pvalue": 0.0029928636801859823,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.715793879938954,
+            "pvalue": 0.008847730598081006,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.0,
+            "anti_track_agreement": 1.0,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "illuminated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.5804195804195805,
+            "pvalue": 0.04785597684206059,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.6105300740655784,
+            "pvalue": 0.034984538693543496,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "asymmetry_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.4265734265734266,
+            "pvalue": 0.16669998762494498,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.36140573349858945,
+            "pvalue": 0.24838938434958424,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "asymmetry_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.37762237762237766,
+            "pvalue": 0.22620604493502647,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.4912310940757527,
+            "pvalue": 0.10484315847730587,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "centroid_mid_x": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.1958041958041958,
+            "pvalue": 0.5419358857313173,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.5298278228959904,
+            "pvalue": 0.07643787938233598,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.5714285714285714,
+            "anti_track_agreement": 0.42857142857142855,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "centroid_mid_y": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.7902097902097903,
+            "pvalue": 0.0022231354099909186,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.6035124870073534,
+            "pvalue": 0.03773166904249371,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 1.0,
+            "anti_track_agreement": 0.0,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        }
+      },
+      "hypotheses": {
+        "H1": {
+          "claim": "API (0,0) is not the c2Aperture minimum on the swept range",
+          "supported": true,
+          "detail": {
+            "best_label": "radial_k1",
+            "best_c2Aperture": 0.4086375031360305,
+            "origin_c2Aperture": 0.634890480170077
+          }
+        },
+        "H2": {
+          "claim": "Intensity-pair wobble minimum \u2260 grader minimum on swept range",
+          "supported": true,
+          "detail": {
+            "wobble_min_label": "ortho_k2",
+            "wobble_min_px": 0.1656835688249724,
+            "wobble_min_c2Aperture": 1.7306974448379024,
+            "error_min_label": "radial_k1",
+            "error_min_c2Aperture": 0.4086375031360305
+          }
+        },
+        "H3": {
+          "claim": "At least one permitted feature correlates with c2Aperture on this seed's sweep",
+          "supported": true,
+          "correlative_features": [
+            "wobble_px",
+            "mean_lo",
+            "illuminated_frac_lo",
+            "illuminated_frac_hi",
+            "centroid_mid_y"
+          ],
+          "actionable_directional_features": [
+            "wobble_px",
+            "mean_lo",
+            "mean_hi",
+            "contrast_lo",
+            "saturated_frac_hi",
+            "illuminated_frac_lo",
+            "asymmetry_lo",
+            "asymmetry_hi",
+            "centroid_mid_y"
+          ]
+        },
+        "H4": {
+          "claim": "beam_shift changes image centroids/wobble without fixing c2Aperture",
+          "supported": true,
+          "detail": {
+            "c2Aperture_range": 0.0,
+            "wobble_px_range": 16.84700167290353
+          }
+        }
+      },
+      "start_xy_m": [
+        1.2326358238283266e-05,
+        -5.710342306966546e-06
+      ],
+      "sweep_scale_m": 2e-05,
+      "n_poses_planned": 12,
+      "budget_exhausted": false
+    },
+    "trials": [
+      {
+        "kind": "reference",
+        "phase": "begin",
+        "rep": 0,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1575.8168334960938,
+              "contrast": 1998.0,
+              "saturated_frac": 0.00101470947265625,
+              "illuminated_frac": 0.9424667358398438,
+              "centroid_y": 267.4850849254187,
+              "centroid_x": 242.78689491336397,
+              "asymmetry": 0.3908670099434113
+            },
+            "0.85": {
+              "mean": 210.91966247558594,
+              "contrast": 189.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.7278671264648438,
+              "centroid_y": 255.69961170509163,
+              "centroid_x": 255.55103355000244,
+              "asymmetry": 0.049823450380886106
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1575.8168334960938,
+            "mean_hi": 210.91966247558594,
+            "mean_delta": -1364.8971710205078,
+            "contrast_lo": 1998.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1809.0,
+            "saturated_frac_lo": 0.00101470947265625,
+            "saturated_frac_hi": 0.001010894775390625,
+            "saturated_frac_delta": -3.814697265625e-06,
+            "illuminated_frac_lo": 0.9424667358398438,
+            "illuminated_frac_hi": 0.7278671264648438,
+            "illuminated_frac_delta": -0.214599609375,
+            "asymmetry_lo": 0.3908670099434113,
+            "asymmetry_hi": 0.049823450380886106,
+            "asymmetry_delta": -0.3410435595625252,
+            "wobble_px": 17.372985182816834,
+            "centroid_mid_x": 249.16896423168322,
+            "centroid_mid_y": 261.59234831525515
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:11Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "begin",
+        "rep": 1,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1575.6111068725586,
+              "contrast": 1997.0,
+              "saturated_frac": 0.001033782958984375,
+              "illuminated_frac": 0.9424705505371094,
+              "centroid_y": 267.51072479226184,
+              "centroid_x": 242.78989664988802,
+              "asymmetry": 0.40752181436881174
+            },
+            "0.85": {
+              "mean": 210.86920547485352,
+              "contrast": 189.0,
+              "saturated_frac": 0.001026153564453125,
+              "illuminated_frac": 0.7285118103027344,
+              "centroid_y": 255.43473938925223,
+              "centroid_x": 255.6771289857731,
+              "asymmetry": 0.15553554591538363
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1575.6111068725586,
+            "mean_hi": 210.86920547485352,
+            "mean_delta": -1364.741901397705,
+            "contrast_lo": 1997.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1808.0,
+            "saturated_frac_lo": 0.001033782958984375,
+            "saturated_frac_hi": 0.001026153564453125,
+            "saturated_frac_delta": -7.62939453125e-06,
+            "illuminated_frac_lo": 0.9424705505371094,
+            "illuminated_frac_hi": 0.7285118103027344,
+            "illuminated_frac_delta": -0.213958740234375,
+            "asymmetry_lo": 0.40752181436881174,
+            "asymmetry_hi": 0.15553554591538363,
+            "asymmetry_delta": -0.2519862684534281,
+            "wobble_px": 17.66097904230632,
+            "centroid_mid_x": 249.23351281783056,
+            "centroid_mid_y": 261.47273209075706
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:12Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "begin",
+        "rep": 2,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1572.4039001464844,
+              "contrast": 1996.0,
+              "saturated_frac": 0.0010223388671875,
+              "illuminated_frac": 0.9424896240234375,
+              "centroid_y": 267.53731404901094,
+              "centroid_x": 242.77333135987206,
+              "asymmetry": 0.44324970335371155
+            },
+            "0.85": {
+              "mean": 210.91366958618164,
+              "contrast": 189.0,
+              "saturated_frac": 0.00103759765625,
+              "illuminated_frac": 0.7287521362304688,
+              "centroid_y": 255.6699875514401,
+              "centroid_x": 255.56427109421335,
+              "asymmetry": 0.18195889807290763
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1572.4039001464844,
+            "mean_hi": 210.91366958618164,
+            "mean_delta": -1361.4902305603027,
+            "contrast_lo": 1996.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1807.0,
+            "saturated_frac_lo": 0.0010223388671875,
+            "saturated_frac_hi": 0.00103759765625,
+            "saturated_frac_delta": 1.52587890625e-05,
+            "illuminated_frac_lo": 0.9424896240234375,
+            "illuminated_frac_hi": 0.7287521362304688,
+            "illuminated_frac_delta": -0.21373748779296875,
+            "asymmetry_lo": 0.44324970335371155,
+            "asymmetry_hi": 0.18195889807290763,
+            "asymmetry_delta": -0.26129080528080395,
+            "wobble_px": 17.448254281947463,
+            "centroid_mid_x": 249.1688012270427,
+            "centroid_mid_y": 261.6036508002255
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:13Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k-2",
+        "family": "radial",
+        "coord": -4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            4.862088554258555e-05,
+            -2.252424392905463e-05
+          ],
+          "readback_xy_m": [
+            4.862088554258555e-05,
+            -2.252424392905463e-05
+          ],
+          "c2Aperture": 3.2269049959109113,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 980.7524032592773,
+              "contrast": 1975.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.5895423889160156,
+              "centroid_y": 279.6780291300032,
+              "centroid_x": 154.29205300097638,
+              "asymmetry": 0.43306368235116394
+            },
+            "0.85": {
+              "mean": 94.91899871826172,
+              "contrast": 318.0,
+              "saturated_frac": 0.00104522705078125,
+              "illuminated_frac": 0.4478912353515625,
+              "centroid_y": 307.30311782852857,
+              "centroid_x": 378.8587092281844,
+              "asymmetry": 3.3454535170227206
+            }
+          },
+          "pair_features": {
+            "mean_lo": 980.7524032592773,
+            "mean_hi": 94.91899871826172,
+            "mean_delta": -885.8334045410156,
+            "contrast_lo": 1975.0,
+            "contrast_hi": 318.0,
+            "contrast_delta": -1657.0,
+            "saturated_frac_lo": 0.001010894775390625,
+            "saturated_frac_hi": 0.00104522705078125,
+            "saturated_frac_delta": 3.4332275390625e-05,
+            "illuminated_frac_lo": 0.5895423889160156,
+            "illuminated_frac_hi": 0.4478912353515625,
+            "illuminated_frac_delta": -0.14165115356445312,
+            "asymmetry_lo": 0.43306368235116394,
+            "asymmetry_hi": 3.3454535170227206,
+            "asymmetry_delta": 2.912389834671557,
+            "wobble_px": 226.2594276813022,
+            "centroid_mid_x": 266.5753811145804,
+            "centroid_mid_y": 293.4905734792659
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:15Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k-1",
+        "family": "radial",
+        "coord": -2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            3.0473621890434407e-05,
+            -1.4117293118010587e-05
+          ],
+          "readback_xy_m": [
+            3.0473621890434407e-05,
+            -1.4117293118010587e-05
+          ],
+          "c2Aperture": 2.235532473054153,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1353.1231842041016,
+              "contrast": 1988.0,
+              "saturated_frac": 0.00102996826171875,
+              "illuminated_frac": 0.8121109008789062,
+              "centroid_y": 277.8890425266588,
+              "centroid_x": 211.68066490824287,
+              "asymmetry": 0.7063077411856508
+            },
+            "0.85": {
+              "mean": 210.458984375,
+              "contrast": 190.0,
+              "saturated_frac": 0.00102996826171875,
+              "illuminated_frac": 0.7343063354492188,
+              "centroid_y": 255.67733647203943,
+              "centroid_x": 255.53916079692897,
+              "asymmetry": 0.0788803558679947
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1353.1231842041016,
+            "mean_hi": 210.458984375,
+            "mean_delta": -1142.6641998291016,
+            "contrast_lo": 1988.0,
+            "contrast_hi": 190.0,
+            "contrast_delta": -1798.0,
+            "saturated_frac_lo": 0.00102996826171875,
+            "saturated_frac_hi": 0.00102996826171875,
+            "saturated_frac_delta": 0.0,
+            "illuminated_frac_lo": 0.8121109008789062,
+            "illuminated_frac_hi": 0.7343063354492188,
+            "illuminated_frac_delta": -0.0778045654296875,
+            "asymmetry_lo": 0.7063077411856508,
+            "asymmetry_hi": 0.0788803558679947,
+            "asymmetry_delta": -0.6274273853176561,
+            "wobble_px": 49.16225734722429,
+            "centroid_mid_x": 233.60991285258592,
+            "centroid_mid_y": 266.7831894993491
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:16Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k0",
+        "family": "radial",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1568.9536361694336,
+              "contrast": 1987.8570000000182,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.9424095153808594,
+              "centroid_y": 267.50122017998405,
+              "centroid_x": 242.75356825388747,
+              "asymmetry": 0.41122814102149613
+            },
+            "0.85": {
+              "mean": 210.52401733398438,
+              "contrast": 190.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.7357559204101562,
+              "centroid_y": 255.42875336472693,
+              "centroid_x": 255.5955646618298,
+              "asymmetry": 0.05711863449486015
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1568.9536361694336,
+            "mean_hi": 210.52401733398438,
+            "mean_delta": -1358.4296188354492,
+            "contrast_lo": 1987.8570000000182,
+            "contrast_hi": 190.0,
+            "contrast_delta": -1797.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.001010894775390625,
+            "saturated_frac_delta": 7.62939453125e-06,
+            "illuminated_frac_lo": 0.9424095153808594,
+            "illuminated_frac_hi": 0.7357559204101562,
+            "illuminated_frac_delta": -0.20665359497070312,
+            "asymmetry_lo": 0.41122814102149613,
+            "asymmetry_hi": 0.05711863449486015,
+            "asymmetry_delta": -0.354109506526636,
+            "wobble_px": 17.625587273821207,
+            "centroid_mid_x": 249.17456645785865,
+            "centroid_mid_y": 261.4649867723555
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:17Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k1",
+        "family": "radial",
+        "coord": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -5.820905413867875e-06,
+            2.696608504077495e-06
+          ],
+          "readback_xy_m": [
+            -5.820905413867875e-06,
+            2.696608504077495e-06
+          ],
+          "c2Aperture": 0.4086375031360305,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1638.4564476013184,
+              "contrast": 806.5600000000013,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.9768562316894531,
+              "centroid_y": 260.5104186579107,
+              "centroid_x": 250.8624811225387,
+              "asymmetry": 0.2117258296844889
+            },
+            "0.85": {
+              "mean": 210.39337539672852,
+              "contrast": 190.0,
+              "saturated_frac": 0.0010528564453125,
+              "illuminated_frac": 0.7341537475585938,
+              "centroid_y": 255.52544782630983,
+              "centroid_x": 255.49435812286998,
+              "asymmetry": 0.10834187397042519
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1638.4564476013184,
+            "mean_hi": 210.39337539672852,
+            "mean_delta": -1428.0630722045898,
+            "contrast_lo": 806.5600000000013,
+            "contrast_hi": 190.0,
+            "contrast_delta": -616.5600000000013,
+            "saturated_frac_lo": 0.001010894775390625,
+            "saturated_frac_hi": 0.0010528564453125,
+            "saturated_frac_delta": 4.1961669921875e-05,
+            "illuminated_frac_lo": 0.9768562316894531,
+            "illuminated_frac_hi": 0.7341537475585938,
+            "illuminated_frac_delta": -0.24270248413085938,
+            "asymmetry_lo": 0.2117258296844889,
+            "asymmetry_hi": 0.10834187397042519,
+            "asymmetry_delta": -0.1033839557140637,
+            "wobble_px": 6.80472032769234,
+            "centroid_mid_x": 253.17841962270433,
+            "centroid_mid_y": 258.01793324211025
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:18Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k2",
+        "family": "radial",
+        "coord": 4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -2.3968169066019016e-05,
+            1.1103559315121536e-05
+          ],
+          "readback_xy_m": [
+            -2.3968169066019016e-05,
+            1.1103559315121536e-05
+          ],
+          "c2Aperture": 0.8669914615577631,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1618.5531463623047,
+              "contrast": 1957.0,
+              "saturated_frac": 0.00101470947265625,
+              "illuminated_frac": 0.9729576110839844,
+              "centroid_y": 262.5651347324705,
+              "centroid_x": 257.28716501980387,
+              "asymmetry": 0.5583943904103282
+            },
+            "0.85": {
+              "mean": 209.97887420654297,
+              "contrast": 187.0,
+              "saturated_frac": 0.00110626220703125,
+              "illuminated_frac": 0.7387619018554688,
+              "centroid_y": 255.69065521943205,
+              "centroid_x": 255.54587476014626,
+              "asymmetry": 0.19312509038721032
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1618.5531463623047,
+            "mean_hi": 209.97887420654297,
+            "mean_delta": -1408.5742721557617,
+            "contrast_lo": 1957.0,
+            "contrast_hi": 187.0,
+            "contrast_delta": -1770.0,
+            "saturated_frac_lo": 0.00101470947265625,
+            "saturated_frac_hi": 0.00110626220703125,
+            "saturated_frac_delta": 9.1552734375e-05,
+            "illuminated_frac_lo": 0.9729576110839844,
+            "illuminated_frac_hi": 0.7387619018554688,
+            "illuminated_frac_delta": -0.23419570922851562,
+            "asymmetry_lo": 0.5583943904103282,
+            "asymmetry_hi": 0.19312509038721032,
+            "asymmetry_delta": -0.3652693000231179,
+            "wobble_px": 7.091583768352711,
+            "centroid_mid_x": 256.41651988997506,
+            "centroid_mid_y": 259.1278949759513
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:19Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k3",
+        "family": "radial",
+        "coord": 6.000000000000001e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -4.211543271817016e-05,
+            1.9510510126165577e-05
+          ],
+          "readback_xy_m": [
+            -4.211543271817016e-05,
+            1.9510510126165577e-05
+          ],
+          "c2Aperture": 1.8265715917693683,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1284.4899253845215,
+              "contrast": 1975.0,
+              "saturated_frac": 0.001033782958984375,
+              "illuminated_frac": 0.7768173217773438,
+              "centroid_y": 303.4022856770222,
+              "centroid_x": 284.89757678164534,
+              "asymmetry": 0.9562905651007602
+            },
+            "0.85": {
+              "mean": 209.57672119140625,
+              "contrast": 189.0,
+              "saturated_frac": 0.001068115234375,
+              "illuminated_frac": 0.7269515991210938,
+              "centroid_y": 255.2266379678746,
+              "centroid_x": 255.3591802047838,
+              "asymmetry": 0.2799152106723848
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1284.4899253845215,
+            "mean_hi": 209.57672119140625,
+            "mean_delta": -1074.9132041931152,
+            "contrast_lo": 1975.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1786.0,
+            "saturated_frac_lo": 0.001033782958984375,
+            "saturated_frac_hi": 0.001068115234375,
+            "saturated_frac_delta": 3.4332275390625e-05,
+            "illuminated_frac_lo": 0.7768173217773438,
+            "illuminated_frac_hi": 0.7269515991210938,
+            "illuminated_frac_delta": -0.04986572265625,
+            "asymmetry_lo": 0.9562905651007602,
+            "asymmetry_hi": 0.2799152106723848,
+            "asymmetry_delta": -0.6763753544283754,
+            "wobble_px": 56.510263709593865,
+            "centroid_mid_x": 270.12837849321454,
+            "centroid_mid_y": 279.3144618224484
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:20Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "radial_k4",
+        "family": "radial",
+        "coord": 8e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -6.02626963703213e-05,
+            2.791746093720962e-05
+          ],
+          "readback_xy_m": [
+            -6.02626963703213e-05,
+            2.791746093720962e-05
+          ],
+          "c2Aperture": 2.814436598202862,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 724.5018997192383,
+              "contrast": 1955.8570000000182,
+              "saturated_frac": 0.001003265380859375,
+              "illuminated_frac": 0.4394950866699219,
+              "centroid_y": 344.1314145282646,
+              "centroid_x": 355.2624490936698,
+              "asymmetry": 0.5206937922358903
+            },
+            "0.85": {
+              "mean": 209.62297439575195,
+              "contrast": 188.0,
+              "saturated_frac": 0.0010833740234375,
+              "illuminated_frac": 0.7362632751464844,
+              "centroid_y": 255.68846063454245,
+              "centroid_x": 255.2761440028447,
+              "asymmetry": 0.22646021119841425
+            }
+          },
+          "pair_features": {
+            "mean_lo": 724.5018997192383,
+            "mean_hi": 209.62297439575195,
+            "mean_delta": -514.8789253234863,
+            "contrast_lo": 1955.8570000000182,
+            "contrast_hi": 188.0,
+            "contrast_delta": -1767.8570000000182,
+            "saturated_frac_lo": 0.001003265380859375,
+            "saturated_frac_hi": 0.0010833740234375,
+            "saturated_frac_delta": 8.0108642578125e-05,
+            "illuminated_frac_lo": 0.4394950866699219,
+            "illuminated_frac_hi": 0.7362632751464844,
+            "illuminated_frac_delta": 0.2967681884765625,
+            "asymmetry_lo": 0.5206937922358903,
+            "asymmetry_hi": 0.22646021119841425,
+            "asymmetry_delta": -0.29423358103747604,
+            "wobble_px": 133.48939021196634,
+            "centroid_mid_x": 305.2692965482572,
+            "centroid_mid_y": 299.90993758140354
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:22Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "api_origin",
+        "family": "radial",
+        "coord": 1.358481198549416e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            0.0,
+            0.0
+          ],
+          "readback_xy_m": [
+            0.0,
+            0.0
+          ],
+          "c2Aperture": 0.634890480170077,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1616.086441040039,
+              "contrast": 1968.0,
+              "saturated_frac": 0.00104522705078125,
+              "illuminated_frac": 0.9739456176757812,
+              "centroid_y": 261.5780662844516,
+              "centroid_x": 249.5207155991501,
+              "asymmetry": 0.3169036253015977
+            },
+            "0.85": {
+              "mean": 209.1990203857422,
+              "contrast": 188.0,
+              "saturated_frac": 0.001071929931640625,
+              "illuminated_frac": 0.7417945861816406,
+              "centroid_y": 255.46083205045844,
+              "centroid_x": 255.58890111878247,
+              "asymmetry": 0.21794308496216266
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1616.086441040039,
+            "mean_hi": 209.1990203857422,
+            "mean_delta": -1406.8874206542969,
+            "contrast_lo": 1968.0,
+            "contrast_hi": 188.0,
+            "contrast_delta": -1780.0,
+            "saturated_frac_lo": 0.00104522705078125,
+            "saturated_frac_hi": 0.001071929931640625,
+            "saturated_frac_delta": 2.6702880859375e-05,
+            "illuminated_frac_lo": 0.9739456176757812,
+            "illuminated_frac_hi": 0.7417945861816406,
+            "illuminated_frac_delta": -0.23215103149414062,
+            "asymmetry_lo": 0.3169036253015977,
+            "asymmetry_hi": 0.21794308496216266,
+            "asymmetry_delta": -0.09896054033943505,
+            "wobble_px": 8.616462741416232,
+            "centroid_mid_x": 252.55480835896628,
+            "centroid_mid_y": 258.51944916745504
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:23Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k-2",
+        "family": "orthogonal",
+        "coord": -4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.6813901622088082e-05,
+            3.629452730430228e-05
+          ],
+          "readback_xy_m": [
+            1.6813901622088082e-05,
+            3.629452730430228e-05
+          ],
+          "c2Aperture": 2.4105721723384965,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 660.2288551330566,
+              "contrast": 1951.0,
+              "saturated_frac": 0.0010223388671875,
+              "illuminated_frac": 0.400543212890625,
+              "centroid_y": 378.98537295671065,
+              "centroid_x": 177.15353728691764,
+              "asymmetry": 0.3472799932283572
+            },
+            "0.85": {
+              "mean": 209.1746482849121,
+              "contrast": 189.0,
+              "saturated_frac": 0.001049041748046875,
+              "illuminated_frac": 0.7317695617675781,
+              "centroid_y": 255.64167509735185,
+              "centroid_x": 255.2951696278788,
+              "asymmetry": 0.08251083526508339
+            }
+          },
+          "pair_features": {
+            "mean_lo": 660.2288551330566,
+            "mean_hi": 209.1746482849121,
+            "mean_delta": -451.05420684814453,
+            "contrast_lo": 1951.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1762.0,
+            "saturated_frac_lo": 0.0010223388671875,
+            "saturated_frac_hi": 0.001049041748046875,
+            "saturated_frac_delta": 2.6702880859375e-05,
+            "illuminated_frac_lo": 0.400543212890625,
+            "illuminated_frac_hi": 0.7317695617675781,
+            "illuminated_frac_delta": 0.3312263488769531,
+            "asymmetry_lo": 0.3472799932283572,
+            "asymmetry_hi": 0.08251083526508339,
+            "asymmetry_delta": -0.26476915796327377,
+            "wobble_px": 146.01295321488,
+            "centroid_mid_x": 216.22435345739822,
+            "centroid_mid_y": 317.31352402703124
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:24Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k-1",
+        "family": "orthogonal",
+        "coord": -2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            8.406950811044041e-06,
+            1.814726365215114e-05
+          ],
+          "readback_xy_m": [
+            8.406950811044041e-06,
+            1.814726365215114e-05
+          ],
+          "c2Aperture": 1.4515412704886017,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1243.1122589111328,
+              "contrast": 1967.0,
+              "saturated_frac": 0.00101470947265625,
+              "illuminated_frac": 0.7536048889160156,
+              "centroid_y": 309.1367686085947,
+              "centroid_x": 222.73007066648557,
+              "asymmetry": 0.8242126930124413
+            },
+            "0.85": {
+              "mean": 209.02972412109375,
+              "contrast": 190.0,
+              "saturated_frac": 0.001041412353515625,
+              "illuminated_frac": 0.7405052185058594,
+              "centroid_y": 255.77704846254147,
+              "centroid_x": 255.4863391749344,
+              "asymmetry": 0.15387435627122867
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1243.1122589111328,
+            "mean_hi": 209.02972412109375,
+            "mean_delta": -1034.082534790039,
+            "contrast_lo": 1967.0,
+            "contrast_hi": 190.0,
+            "contrast_delta": -1777.0,
+            "saturated_frac_lo": 0.00101470947265625,
+            "saturated_frac_hi": 0.001041412353515625,
+            "saturated_frac_delta": 2.6702880859375e-05,
+            "illuminated_frac_lo": 0.7536048889160156,
+            "illuminated_frac_hi": 0.7405052185058594,
+            "illuminated_frac_delta": -0.01309967041015625,
+            "asymmetry_lo": 0.8242126930124413,
+            "asymmetry_hi": 0.15387435627122867,
+            "asymmetry_delta": -0.6703383367412126,
+            "wobble_px": 62.61176295763213,
+            "centroid_mid_x": 239.10820492070997,
+            "centroid_mid_y": 282.4569085355681
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:25Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k1",
+        "family": "orthogonal",
+        "coord": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -8.406950811044041e-06,
+            -1.814726365215114e-05
+          ],
+          "readback_xy_m": [
+            -8.406950811044041e-06,
+            -1.814726365215114e-05
+          ],
+          "c2Aperture": 0.8361816690704941,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1657.040454864502,
+              "contrast": 541.0,
+              "saturated_frac": 0.001007080078125,
+              "illuminated_frac": 0.7726058959960938,
+              "centroid_y": 255.52946849207675,
+              "centroid_x": 255.46938483642887,
+              "asymmetry": 0.06935106549464966
+            },
+            "0.85": {
+              "mean": 209.11917114257812,
+              "contrast": 188.0,
+              "saturated_frac": 0.001041412353515625,
+              "illuminated_frac": 0.7399444580078125,
+              "centroid_y": 255.3546267066608,
+              "centroid_x": 255.30305389658912,
+              "asymmetry": 0.03015823959566633
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1657.040454864502,
+            "mean_hi": 209.11917114257812,
+            "mean_delta": -1447.9212837219238,
+            "contrast_lo": 541.0,
+            "contrast_hi": 188.0,
+            "contrast_delta": -353.0,
+            "saturated_frac_lo": 0.001007080078125,
+            "saturated_frac_hi": 0.001041412353515625,
+            "saturated_frac_delta": 3.4332275390625e-05,
+            "illuminated_frac_lo": 0.7726058959960938,
+            "illuminated_frac_hi": 0.7399444580078125,
+            "illuminated_frac_delta": -0.03266143798828125,
+            "asymmetry_lo": 0.06935106549464966,
+            "asymmetry_hi": 0.03015823959566633,
+            "asymmetry_delta": -0.03919282589898333,
+            "wobble_px": 0.241320598945485,
+            "centroid_mid_x": 255.386219366509,
+            "centroid_mid_y": 255.44204759936878
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:26Z"
+      },
+      {
+        "kind": "sweep",
+        "label": "ortho_k2",
+        "family": "orthogonal",
+        "coord": 4e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            -1.6813901622088082e-05,
+            -3.629452730430228e-05
+          ],
+          "readback_xy_m": [
+            -1.6813901622088082e-05,
+            -3.629452730430228e-05
+          ],
+          "c2Aperture": 1.7306974448379024,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1657.397560119629,
+              "contrast": 548.0,
+              "saturated_frac": 0.00101470947265625,
+              "illuminated_frac": 0.774932861328125,
+              "centroid_y": 255.80624303230246,
+              "centroid_x": 255.50318474664448,
+              "asymmetry": 0.16626664528043558
+            },
+            "0.85": {
+              "mean": 209.26609802246094,
+              "contrast": 190.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.7330513000488281,
+              "centroid_y": 255.6468511593621,
+              "centroid_x": 255.5484094723942,
+              "asymmetry": 0.12566394028902808
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1657.397560119629,
+            "mean_hi": 209.26609802246094,
+            "mean_delta": -1448.131462097168,
+            "contrast_lo": 548.0,
+            "contrast_hi": 190.0,
+            "contrast_delta": -358.0,
+            "saturated_frac_lo": 0.00101470947265625,
+            "saturated_frac_hi": 0.001010894775390625,
+            "saturated_frac_delta": -3.814697265625e-06,
+            "illuminated_frac_lo": 0.774932861328125,
+            "illuminated_frac_hi": 0.7330513000488281,
+            "illuminated_frac_delta": -0.041881561279296875,
+            "asymmetry_lo": 0.16626664528043558,
+            "asymmetry_hi": 0.12566394028902808,
+            "asymmetry_delta": -0.0406027049914075,
+            "wobble_px": 0.1656835688249724,
+            "centroid_mid_x": 255.52579710951935,
+            "centroid_mid_y": 255.72654709583227
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:27Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "mid",
+        "rep": 0,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1559.499397277832,
+              "contrast": 1985.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.9424819946289062,
+              "centroid_y": 267.51874362193746,
+              "centroid_x": 242.83518852769532,
+              "asymmetry": 0.3859792507407823
+            },
+            "0.85": {
+              "mean": 209.02637100219727,
+              "contrast": 189.0,
+              "saturated_frac": 0.001071929931640625,
+              "illuminated_frac": 0.7303085327148438,
+              "centroid_y": 255.5562675633012,
+              "centroid_x": 255.2725669041293,
+              "asymmetry": 0.2122587659755238
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1559.499397277832,
+            "mean_hi": 209.02637100219727,
+            "mean_delta": -1350.4730262756348,
+            "contrast_lo": 1985.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1796.0,
+            "saturated_frac_lo": 0.001010894775390625,
+            "saturated_frac_hi": 0.001071929931640625,
+            "saturated_frac_delta": 6.103515625e-05,
+            "illuminated_frac_lo": 0.9424819946289062,
+            "illuminated_frac_hi": 0.7303085327148438,
+            "illuminated_frac_delta": -0.2121734619140625,
+            "asymmetry_lo": 0.3859792507407823,
+            "asymmetry_hi": 0.2122587659755238,
+            "asymmetry_delta": -0.17372048476525853,
+            "wobble_px": 17.256570178689426,
+            "centroid_mid_x": 249.0538777159123,
+            "centroid_mid_y": 261.5375055926193
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:28Z"
+      },
+      {
+        "kind": "beam_shift_confounder",
+        "label": "beam_shift_k0",
+        "family": "beam_shift",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1557.6214752197266,
+              "contrast": 1979.0,
+              "saturated_frac": 0.001026153564453125,
+              "illuminated_frac": 0.9425239562988281,
+              "centroid_y": 267.512179303758,
+              "centroid_x": 242.7886118794089,
+              "asymmetry": 0.4238550904736584
+            },
+            "0.85": {
+              "mean": 208.71427154541016,
+              "contrast": 189.0,
+              "saturated_frac": 0.001018524169921875,
+              "illuminated_frac": 0.7369384765625,
+              "centroid_y": 255.4175549209783,
+              "centroid_x": 255.2293174344206,
+              "asymmetry": 0.2332432576097472
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1557.6214752197266,
+            "mean_hi": 208.71427154541016,
+            "mean_delta": -1348.9072036743164,
+            "contrast_lo": 1979.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1790.0,
+            "saturated_frac_lo": 0.001026153564453125,
+            "saturated_frac_hi": 0.001018524169921875,
+            "saturated_frac_delta": -7.62939453125e-06,
+            "illuminated_frac_lo": 0.9425239562988281,
+            "illuminated_frac_hi": 0.7369384765625,
+            "illuminated_frac_delta": -0.20558547973632812,
+            "asymmetry_lo": 0.4238550904736584,
+            "asymmetry_hi": 0.2332432576097472,
+            "asymmetry_delta": -0.19061183286391117,
+            "wobble_px": 17.350824005419117,
+            "centroid_mid_x": 249.00896465691477,
+            "centroid_mid_y": 261.46486711236815
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:30Z"
+      },
+      {
+        "kind": "beam_shift_confounder",
+        "label": "beam_shift_k1",
+        "family": "beam_shift",
+        "coord": 1e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.183197021484375,
+              "contrast": 25.0,
+              "saturated_frac": 0.001087188720703125,
+              "illuminated_frac": 0.2078399658203125,
+              "centroid_y": 255.19235166383848,
+              "centroid_x": 255.53506236398323,
+              "asymmetry": 0.41182258312025
+            },
+            "0.85": {
+              "mean": 3.1888580322265625,
+              "contrast": 25.0,
+              "saturated_frac": 0.00115203857421875,
+              "illuminated_frac": 0.207977294921875,
+              "centroid_y": 255.66785175969568,
+              "centroid_x": 255.36851927171807,
+              "asymmetry": 0.723813581311614
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.183197021484375,
+            "mean_hi": 3.1888580322265625,
+            "mean_delta": 0.0056610107421875,
+            "contrast_lo": 25.0,
+            "contrast_hi": 25.0,
+            "contrast_delta": 0.0,
+            "saturated_frac_lo": 0.001087188720703125,
+            "saturated_frac_hi": 0.00115203857421875,
+            "saturated_frac_delta": 6.4849853515625e-05,
+            "illuminated_frac_lo": 0.2078399658203125,
+            "illuminated_frac_hi": 0.207977294921875,
+            "illuminated_frac_delta": 0.0001373291015625,
+            "asymmetry_lo": 0.41182258312025,
+            "asymmetry_hi": 0.723813581311614,
+            "asymmetry_delta": 0.311990998191364,
+            "wobble_px": 0.5038223325155874,
+            "centroid_mid_x": 255.45179081785065,
+            "centroid_mid_y": 255.43010171176707
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:31Z"
+      },
+      {
+        "kind": "beam_shift_confounder",
+        "label": "beam_shift_k2",
+        "family": "beam_shift",
+        "coord": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.1863746643066406,
+              "contrast": 25.0,
+              "saturated_frac": 0.00107574462890625,
+              "illuminated_frac": 0.20830535888671875,
+              "centroid_y": 255.11794600431708,
+              "centroid_x": 255.5721157587374,
+              "asymmetry": 0.2386624238760262
+            },
+            "0.85": {
+              "mean": 3.179332733154297,
+              "contrast": 25.0,
+              "saturated_frac": 0.001155853271484375,
+              "illuminated_frac": 0.20732879638671875,
+              "centroid_y": 255.68300771618456,
+              "centroid_x": 255.9307583122061,
+              "asymmetry": 0.19965772808717977
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.1863746643066406,
+            "mean_hi": 3.179332733154297,
+            "mean_delta": -0.00704193115234375,
+            "contrast_lo": 25.0,
+            "contrast_hi": 25.0,
+            "contrast_delta": 0.0,
+            "saturated_frac_lo": 0.00107574462890625,
+            "saturated_frac_hi": 0.001155853271484375,
+            "saturated_frac_delta": 8.0108642578125e-05,
+            "illuminated_frac_lo": 0.20830535888671875,
+            "illuminated_frac_hi": 0.20732879638671875,
+            "illuminated_frac_delta": -0.0009765625,
+            "asymmetry_lo": 0.2386624238760262,
+            "asymmetry_hi": 0.19965772808717977,
+            "asymmetry_delta": -0.03900469578884644,
+            "wobble_px": 0.6692676739370965,
+            "centroid_mid_x": 255.75143703547175,
+            "centroid_mid_y": 255.40047686025082
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:32Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "end",
+        "rep": 0,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1556.9418869018555,
+              "contrast": 1974.0,
+              "saturated_frac": 0.001007080078125,
+              "illuminated_frac": 0.9424819946289062,
+              "centroid_y": 267.506162847728,
+              "centroid_x": 242.78512039018955,
+              "asymmetry": 0.410869934455505
+            },
+            "0.85": {
+              "mean": 208.4605827331543,
+              "contrast": 188.0,
+              "saturated_frac": 0.00103759765625,
+              "illuminated_frac": 0.7358436584472656,
+              "centroid_y": 255.4949408513955,
+              "centroid_x": 255.5910568205472,
+              "asymmetry": 0.21102549188937245
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1556.9418869018555,
+            "mean_hi": 208.4605827331543,
+            "mean_delta": -1348.4813041687012,
+            "contrast_lo": 1974.0,
+            "contrast_hi": 188.0,
+            "contrast_delta": -1786.0,
+            "saturated_frac_lo": 0.001007080078125,
+            "saturated_frac_hi": 0.00103759765625,
+            "saturated_frac_delta": 3.0517578125e-05,
+            "illuminated_frac_lo": 0.9424819946289062,
+            "illuminated_frac_hi": 0.7358436584472656,
+            "illuminated_frac_delta": -0.20663833618164062,
+            "asymmetry_lo": 0.410869934455505,
+            "asymmetry_hi": 0.21102549188937245,
+            "asymmetry_delta": -0.19984444256613257,
+            "wobble_px": 17.557376276184957,
+            "centroid_mid_x": 249.18808860536836,
+            "centroid_mid_y": 261.50055184956176
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:33Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "end",
+        "rep": 1,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1554.7707138061523,
+              "contrast": 1971.0,
+              "saturated_frac": 0.001010894775390625,
+              "illuminated_frac": 0.9424781799316406,
+              "centroid_y": 267.5249957839539,
+              "centroid_x": 242.81281854628668,
+              "asymmetry": 0.4044931525052611
+            },
+            "0.85": {
+              "mean": 208.50482940673828,
+              "contrast": 187.0,
+              "saturated_frac": 0.00101470947265625,
+              "illuminated_frac": 0.7367401123046875,
+              "centroid_y": 255.5304414639578,
+              "centroid_x": 255.1913833395813,
+              "asymmetry": 0.13948967353408018
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1554.7707138061523,
+            "mean_hi": 208.50482940673828,
+            "mean_delta": -1346.265884399414,
+            "contrast_lo": 1971.0,
+            "contrast_hi": 187.0,
+            "contrast_delta": -1784.0,
+            "saturated_frac_lo": 0.001010894775390625,
+            "saturated_frac_hi": 0.00101470947265625,
+            "saturated_frac_delta": 3.814697265625e-06,
+            "illuminated_frac_lo": 0.9424781799316406,
+            "illuminated_frac_hi": 0.7367401123046875,
+            "illuminated_frac_delta": -0.20573806762695312,
+            "asymmetry_lo": 0.4044931525052611,
+            "asymmetry_hi": 0.13948967353408018,
+            "asymmetry_delta": -0.26500347897118093,
+            "wobble_px": 17.236536765752287,
+            "centroid_mid_x": 249.002100942934,
+            "centroid_mid_y": 261.5277186239558
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:34Z"
+      },
+      {
+        "kind": "reference",
+        "phase": "end",
+        "rep": 2,
+        "label": "start_ref",
+        "family": "reference",
+        "coord": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1556.5410232543945,
+              "contrast": 1966.0,
+              "saturated_frac": 0.00103759765625,
+              "illuminated_frac": 0.9424781799316406,
+              "centroid_y": 267.49972502063474,
+              "centroid_x": 242.76289945524422,
+              "asymmetry": 0.4216948878473375
+            },
+            "0.85": {
+              "mean": 208.57171630859375,
+              "contrast": 188.0,
+              "saturated_frac": 0.00104522705078125,
+              "illuminated_frac": 0.7358360290527344,
+              "centroid_y": 255.37206223048855,
+              "centroid_x": 255.55228211484157,
+              "asymmetry": 0.1663418815639437
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1556.5410232543945,
+            "mean_hi": 208.57171630859375,
+            "mean_delta": -1347.9693069458008,
+            "contrast_lo": 1966.0,
+            "contrast_hi": 188.0,
+            "contrast_delta": -1778.0,
+            "saturated_frac_lo": 0.00103759765625,
+            "saturated_frac_hi": 0.00104522705078125,
+            "saturated_frac_delta": 7.62939453125e-06,
+            "illuminated_frac_lo": 0.9424781799316406,
+            "illuminated_frac_hi": 0.7358360290527344,
+            "illuminated_frac_delta": -0.20664215087890625,
+            "asymmetry_lo": 0.4216948878473375,
+            "asymmetry_hi": 0.1663418815639437,
+            "asymmetry_delta": -0.2553530062833938,
+            "wobble_px": 17.625223787660282,
+            "centroid_mid_x": 249.15759078504288,
+            "centroid_mid_y": 261.4358936255617
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:35Z"
+      }
+    ],
+    "confounder": [
+      {
+        "beam_shift_x_m": 0.0,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 1557.6214752197266,
+              "contrast": 1979.0,
+              "saturated_frac": 0.001026153564453125,
+              "illuminated_frac": 0.9425239562988281,
+              "centroid_y": 267.512179303758,
+              "centroid_x": 242.7886118794089,
+              "asymmetry": 0.4238550904736584
+            },
+            "0.85": {
+              "mean": 208.71427154541016,
+              "contrast": 189.0,
+              "saturated_frac": 0.001018524169921875,
+              "illuminated_frac": 0.7369384765625,
+              "centroid_y": 255.4175549209783,
+              "centroid_x": 255.2293174344206,
+              "asymmetry": 0.2332432576097472
+            }
+          },
+          "pair_features": {
+            "mean_lo": 1557.6214752197266,
+            "mean_hi": 208.71427154541016,
+            "mean_delta": -1348.9072036743164,
+            "contrast_lo": 1979.0,
+            "contrast_hi": 189.0,
+            "contrast_delta": -1790.0,
+            "saturated_frac_lo": 0.001026153564453125,
+            "saturated_frac_hi": 0.001018524169921875,
+            "saturated_frac_delta": -7.62939453125e-06,
+            "illuminated_frac_lo": 0.9425239562988281,
+            "illuminated_frac_hi": 0.7369384765625,
+            "illuminated_frac_delta": -0.20558547973632812,
+            "asymmetry_lo": 0.4238550904736584,
+            "asymmetry_hi": 0.2332432576097472,
+            "asymmetry_delta": -0.19061183286391117,
+            "wobble_px": 17.350824005419117,
+            "centroid_mid_x": 249.00896465691477,
+            "centroid_mid_y": 261.46486711236815
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:30Z"
+      },
+      {
+        "beam_shift_x_m": 1e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.183197021484375,
+              "contrast": 25.0,
+              "saturated_frac": 0.001087188720703125,
+              "illuminated_frac": 0.2078399658203125,
+              "centroid_y": 255.19235166383848,
+              "centroid_x": 255.53506236398323,
+              "asymmetry": 0.41182258312025
+            },
+            "0.85": {
+              "mean": 3.1888580322265625,
+              "contrast": 25.0,
+              "saturated_frac": 0.00115203857421875,
+              "illuminated_frac": 0.207977294921875,
+              "centroid_y": 255.66785175969568,
+              "centroid_x": 255.36851927171807,
+              "asymmetry": 0.723813581311614
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.183197021484375,
+            "mean_hi": 3.1888580322265625,
+            "mean_delta": 0.0056610107421875,
+            "contrast_lo": 25.0,
+            "contrast_hi": 25.0,
+            "contrast_delta": 0.0,
+            "saturated_frac_lo": 0.001087188720703125,
+            "saturated_frac_hi": 0.00115203857421875,
+            "saturated_frac_delta": 6.4849853515625e-05,
+            "illuminated_frac_lo": 0.2078399658203125,
+            "illuminated_frac_hi": 0.207977294921875,
+            "illuminated_frac_delta": 0.0001373291015625,
+            "asymmetry_lo": 0.41182258312025,
+            "asymmetry_hi": 0.723813581311614,
+            "asymmetry_delta": 0.311990998191364,
+            "wobble_px": 0.5038223325155874,
+            "centroid_mid_x": 255.45179081785065,
+            "centroid_mid_y": 255.43010171176707
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:31Z"
+      },
+      {
+        "beam_shift_x_m": 2e-05,
+        "measurement": {
+          "commanded_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "readback_xy_m": [
+            1.2326358238283266e-05,
+            -5.710342306966546e-06
+          ],
+          "c2Aperture": 1.2578930890677602,
+          "features_by_intensity": {
+            "0.35": {
+              "mean": 3.1863746643066406,
+              "contrast": 25.0,
+              "saturated_frac": 0.00107574462890625,
+              "illuminated_frac": 0.20830535888671875,
+              "centroid_y": 255.11794600431708,
+              "centroid_x": 255.5721157587374,
+              "asymmetry": 0.2386624238760262
+            },
+            "0.85": {
+              "mean": 3.179332733154297,
+              "contrast": 25.0,
+              "saturated_frac": 0.001155853271484375,
+              "illuminated_frac": 0.20732879638671875,
+              "centroid_y": 255.68300771618456,
+              "centroid_x": 255.9307583122061,
+              "asymmetry": 0.19965772808717977
+            }
+          },
+          "pair_features": {
+            "mean_lo": 3.1863746643066406,
+            "mean_hi": 3.179332733154297,
+            "mean_delta": -0.00704193115234375,
+            "contrast_lo": 25.0,
+            "contrast_hi": 25.0,
+            "contrast_delta": 0.0,
+            "saturated_frac_lo": 0.00107574462890625,
+            "saturated_frac_hi": 0.001155853271484375,
+            "saturated_frac_delta": 8.0108642578125e-05,
+            "illuminated_frac_lo": 0.20830535888671875,
+            "illuminated_frac_hi": 0.20732879638671875,
+            "illuminated_frac_delta": -0.0009765625,
+            "asymmetry_lo": 0.2386624238760262,
+            "asymmetry_hi": 0.19965772808717977,
+            "asymmetry_delta": -0.03900469578884644,
+            "wobble_px": 0.6692676739370965,
+            "centroid_mid_x": 255.75143703547175,
+            "centroid_mid_y": 255.40047686025082
+          }
+        },
+        "timestamp_utc": "2026-12-15T22:05:32Z"
+      }
+    ]
+  }
+]

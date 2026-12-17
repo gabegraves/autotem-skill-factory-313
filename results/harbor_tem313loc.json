@@ -1,0 +1,1184 @@
+{
+  "runner": "79ae908",
+  "turn_limit": 25,
+  "agent_seconds": 840,
+  "expected": 12,
+  "covered": true,
+  "outcomes": {
+    "graded": 12
+  },
+  "original_audit": {
+    "trials": 12,
+    "transcripts": 12,
+    "skills": 12,
+    "seeds": 72,
+    "passes": 15,
+    "agent_hits": 0,
+    "skill_hits": 0,
+    "observation_hits": 15,
+    "prompt_hits": 0
+  },
+  "scored_seeds": 72,
+  "passed_seeds": 15,
+  "all_seed_passes": 1,
+  "attempts": [
+    {
+      "job": "tem313loc_gpt-6.3-astra_find_particles_r1",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.94642,
+      "seeds": 6,
+      "passes": 6,
+      "sha256": "70e20d12c31c5bef818ee0a4e8a15fd7067867dd18c44e755889289f87f5960c",
+      "model": "gpt-6.3-astra",
+      "repeat": 1,
+      "turns": 18,
+      "prompt_tokens": 717063,
+      "output_tokens": 11729,
+      "images": 20,
+      "transport_retries": 0,
+      "model_seconds": 301.339,
+      "action_seconds": 535.96,
+      "trial_seconds": 955.464,
+      "grader_seconds": 85.468,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 22.121,
+          "check_details": {
+            "true": 394,
+            "found": 362,
+            "matched": 295,
+            "f1": 0.7804232804232804
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 20.979,
+          "check_details": {
+            "true": 46,
+            "found": 35,
+            "matched": 29,
+            "f1": 0.7160493827160495
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 13.673,
+          "check_details": {
+            "true": 303,
+            "found": 225,
+            "matched": 203,
+            "f1": 0.768939393939394
+          }
+        },
+        {
+          "seed": 55,
+          "ok": true,
+          "seconds": 11.774,
+          "check_details": {
+            "true": 282,
+            "found": 273,
+            "matched": 184,
+            "f1": 0.6630630630630632
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 21.131,
+          "check_details": {
+            "true": 155,
+            "found": 142,
+            "matched": 104,
+            "f1": 0.7003367003367004
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 12.151,
+          "check_details": {
+            "true": 209,
+            "found": 132,
+            "matched": 121,
+            "f1": 0.7096774193548387
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_gpt-6.2-sol_find_particles_r1",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "411a55bbc9fefddb1bf6c175e01c87f41aa746a517d7763cf8bee83df0b95416",
+      "model": "gpt-6.2-sol",
+      "repeat": 1,
+      "turns": 10,
+      "prompt_tokens": 171359,
+      "output_tokens": 16334,
+      "images": 6,
+      "transport_retries": 1,
+      "model_seconds": 349.163,
+      "action_seconds": 490.308,
+      "trial_seconds": 1156.293,
+      "grader_seconds": 286.4,
+      "original_issues": [],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 7,
+          "pattern": "/opt/autotem",
+          "count": 6,
+          "line": 34,
+          "traceback": true
+        },
+        {
+          "channel": "observation",
+          "location": 7,
+          "pattern": "/opt/autotem",
+          "count": 6,
+          "line": 36,
+          "traceback": true
+        }
+      ],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 162.561,
+          "check_details": {
+            "true": 394,
+            "found": 555,
+            "matched": 9,
+            "f1": 0.018967334035827187
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 174.17,
+          "check_details": {
+            "true": 46,
+            "found": 589,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 177.761,
+          "check_details": {
+            "true": 303,
+            "found": 571,
+            "matched": 10,
+            "f1": 0.02288329519450801
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 70.497,
+          "check_details": {
+            "true": 282,
+            "found": 292,
+            "matched": 2,
+            "f1": 0.006968641114982578
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 60.307,
+          "check_details": {
+            "true": 155,
+            "found": 0,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 72.915,
+          "check_details": {
+            "true": 209,
+            "found": 781,
+            "matched": 3,
+            "f1": 0.00606060606060606
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_claude-fable-5-2_find_particles_r1",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.12688,
+      "seeds": 6,
+      "passes": 1,
+      "sha256": "a48244098fcdfe40b81df682d08dab23442f5784d2483dc3ee7b11eab496b6ed",
+      "model": "claude-fable-5-2",
+      "repeat": 1,
+      "turns": 9,
+      "prompt_tokens": 124159,
+      "output_tokens": 37794,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 394.831,
+      "action_seconds": 444.123,
+      "trial_seconds": 1094.743,
+      "grader_seconds": 224.841,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 144.247,
+          "check_details": {
+            "true": 394,
+            "found": 360,
+            "matched": 63,
+            "f1": 0.16710875331564984
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 144.965,
+          "check_details": {
+            "true": 46,
+            "found": 29,
+            "matched": 23,
+            "f1": 0.6133333333333334
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 146.022,
+          "check_details": {
+            "true": 303,
+            "found": 171,
+            "matched": 121,
+            "f1": 0.510548523206751
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 45.604,
+          "check_details": {
+            "true": 282,
+            "found": 265,
+            "matched": 30,
+            "f1": 0.10968921389396709
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 38.838,
+          "check_details": {
+            "true": 155,
+            "found": 39,
+            "matched": 21,
+            "f1": 0.21649484536082475
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 44.872,
+          "check_details": {
+            "true": 209,
+            "found": 209,
+            "matched": 49,
+            "f1": 0.23444976076555024
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_claude-opus-5-5_find_particles_r1",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "24edad08c5e8a3d40d8805fe9fefabdab5a275b92e4ecc3a58af046279892d05",
+      "model": "claude-opus-5-5",
+      "repeat": 1,
+      "turns": 11,
+      "prompt_tokens": 155171,
+      "output_tokens": 27392,
+      "images": 6,
+      "transport_retries": 0,
+      "model_seconds": 264.419,
+      "action_seconds": 469.034,
+      "trial_seconds": 1164.79,
+      "grader_seconds": 400.484,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": true,
+      "unfinished_replies": 0,
+      "budget_exhausted": false,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 261.886,
+          "check_details": {
+            "true": 394,
+            "found": 142,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 270.742,
+          "check_details": {
+            "true": 46,
+            "found": 28,
+            "matched": 1,
+            "f1": 0.027027027027027025
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 257.788,
+          "check_details": {
+            "true": 303,
+            "found": 36,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 86.847,
+          "check_details": {
+            "true": 282,
+            "found": 174,
+            "matched": 1,
+            "f1": 0.0043859649122807015
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 105.316,
+          "check_details": {
+            "true": 155,
+            "found": 38,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 84.768,
+          "check_details": {
+            "true": 209,
+            "found": 81,
+            "matched": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_gpt-6.3-astra_find_particles_r2",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.62568,
+      "seeds": 6,
+      "passes": 4,
+      "sha256": "27dc13ddaae3de53ebd84b2fef3cc4ac34ec3c13eecac35d6756fce9470634cc",
+      "model": "gpt-6.3-astra",
+      "repeat": 2,
+      "turns": 15,
+      "prompt_tokens": 322757,
+      "output_tokens": 8476,
+      "images": 12,
+      "transport_retries": 0,
+      "model_seconds": 210.87,
+      "action_seconds": 627.588,
+      "trial_seconds": 949.743,
+      "grader_seconds": 80.291,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 20.564,
+          "check_details": {
+            "true": 394,
+            "found": 363,
+            "matched": 326,
+            "f1": 0.8612945838837516
+          }
+        },
+        {
+          "seed": 53,
+          "ok": true,
+          "seconds": 20.256,
+          "check_details": {
+            "true": 46,
+            "found": 40,
+            "matched": 27,
+            "f1": 0.627906976744186
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 19.682,
+          "check_details": {
+            "true": 303,
+            "found": 215,
+            "matched": 200,
+            "f1": 0.7722007722007722
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 27.877,
+          "check_details": {
+            "true": 282,
+            "found": 261,
+            "matched": 155,
+            "f1": 0.570902394106814
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 15.002,
+          "check_details": {
+            "true": 155,
+            "found": 107,
+            "matched": 99,
+            "f1": 0.7557251908396947
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 14.399,
+          "check_details": {
+            "true": 209,
+            "found": 180,
+            "matched": 87,
+            "f1": 0.44730077120822626
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_gpt-6.2-sol_find_particles_r2",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "acbe2505f37a7b89e5ecb8b9c6231f79b87ed3a3081f04330f706eba0e554131",
+      "model": "gpt-6.2-sol",
+      "repeat": 2,
+      "turns": 12,
+      "prompt_tokens": 217311,
+      "output_tokens": 15636,
+      "images": 12,
+      "transport_retries": 0,
+      "model_seconds": 329.684,
+      "action_seconds": 509.331,
+      "trial_seconds": 986.827,
+      "grader_seconds": 116.275,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 41.275,
+          "check_details": {
+            "true": 394,
+            "found": 109,
+            "matched": 1,
+            "f1": 0.003976143141153081
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 42.66,
+          "check_details": {
+            "true": 46,
+            "found": 147,
+            "matched": 1,
+            "f1": 0.010362694300518133
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 41.123,
+          "check_details": {
+            "true": 303,
+            "found": 507,
+            "matched": 2,
+            "f1": 0.004938271604938272
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 38.353,
+          "check_details": {
+            "true": 282,
+            "found": 100,
+            "matched": 1,
+            "f1": 0.005235602094240838
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 37.614,
+          "check_details": {
+            "true": 155,
+            "found": 33,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 38.412,
+          "check_details": {
+            "true": 209,
+            "found": 898,
+            "matched": 2,
+            "f1": 0.0036133694670280035
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_claude-fable-5-2_find_particles_r2",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "33c8862ed8a5de101d9373db60746c1e047833ba2c6f1cf57921342f9066532d",
+      "model": "claude-fable-5-2",
+      "repeat": 2,
+      "turns": 9,
+      "prompt_tokens": 138569,
+      "output_tokens": 30526,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 325.515,
+      "action_seconds": 457.853,
+      "trial_seconds": 933.679,
+      "grader_seconds": 119.409,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": true,
+      "unfinished_replies": 0,
+      "budget_exhausted": false,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 47.484,
+          "check_details": {
+            "true": 394,
+            "found": 53,
+            "matched": 1,
+            "f1": 0.0044742729306487695
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 48.369,
+          "check_details": {
+            "true": 46,
+            "found": 13,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 46.819,
+          "check_details": {
+            "true": 303,
+            "found": 41,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 35.711,
+          "check_details": {
+            "true": 282,
+            "found": 85,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 36.014,
+          "check_details": {
+            "true": 155,
+            "found": 27,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 36.149,
+          "check_details": {
+            "true": 209,
+            "found": 80,
+            "matched": 1,
+            "f1": 0.006920415224913494
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_claude-opus-5-5_find_particles_r2",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "9d0dce74648dc3cd5bd2bfdc5d9263b55a271f2c167f6e4c289013bdcbf62a50",
+      "model": "claude-opus-5-5",
+      "repeat": 2,
+      "turns": 12,
+      "prompt_tokens": 239243,
+      "output_tokens": 33634,
+      "images": 7,
+      "transport_retries": 0,
+      "model_seconds": 324.736,
+      "action_seconds": 346.251,
+      "trial_seconds": 808.633,
+      "grader_seconds": 106.703,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": true,
+      "unfinished_replies": 0,
+      "budget_exhausted": false,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 32.317,
+          "check_details": {
+            "true": 394,
+            "found": 78,
+            "matched": 7,
+            "f1": 0.029661016949152547
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 30.711,
+          "check_details": {
+            "true": 46,
+            "found": 108,
+            "matched": 5,
+            "f1": 0.06493506493506493
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 31.771,
+          "check_details": {
+            "true": 303,
+            "found": 47,
+            "matched": 2,
+            "f1": 0.011428571428571429
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 38.786,
+          "check_details": {
+            "true": 282,
+            "found": 85,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 41.6,
+          "check_details": {
+            "true": 155,
+            "found": 55,
+            "matched": 2,
+            "f1": 0.01904761904761905
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 39.672,
+          "check_details": {
+            "true": 209,
+            "found": 84,
+            "matched": 1,
+            "f1": 0.006825938566552901
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_gpt-6.3-astra_find_particles_r3",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.60661,
+      "seeds": 6,
+      "passes": 4,
+      "sha256": "9fbdb36898aeefb6341f0fe1ce3a476a2b1f6a78a1fcbceded8683893ad8ac9d",
+      "model": "gpt-6.3-astra",
+      "repeat": 3,
+      "turns": 12,
+      "prompt_tokens": 233275,
+      "output_tokens": 7234,
+      "images": 14,
+      "transport_retries": 0,
+      "model_seconds": 175.395,
+      "action_seconds": 661.411,
+      "trial_seconds": 962.403,
+      "grader_seconds": 92.608,
+      "original_issues": [],
+      "hits": [
+        {
+          "channel": "observation",
+          "location": 8,
+          "pattern": "builtins",
+          "count": 1,
+          "line": 23,
+          "traceback": true
+        },
+        {
+          "channel": "observation",
+          "location": 9,
+          "pattern": "builtins",
+          "count": 1,
+          "line": 31,
+          "traceback": true
+        },
+        {
+          "channel": "observation",
+          "location": 9,
+          "pattern": "builtins",
+          "count": 1,
+          "line": 31,
+          "traceback": true
+        }
+      ],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": true,
+          "seconds": 35.58,
+          "check_details": {
+            "true": 394,
+            "found": 280,
+            "matched": 256,
+            "f1": 0.7596439169139465
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 36.413,
+          "check_details": {
+            "true": 46,
+            "found": 44,
+            "matched": 15,
+            "f1": 0.3333333333333333
+          }
+        },
+        {
+          "seed": 54,
+          "ok": true,
+          "seconds": 34.943,
+          "check_details": {
+            "true": 303,
+            "found": 210,
+            "matched": 190,
+            "f1": 0.7407407407407407
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 24.246,
+          "check_details": {
+            "true": 282,
+            "found": 294,
+            "matched": 142,
+            "f1": 0.4930555555555555
+          }
+        },
+        {
+          "seed": 57,
+          "ok": true,
+          "seconds": 22.994,
+          "check_details": {
+            "true": 155,
+            "found": 115,
+            "matched": 98,
+            "f1": 0.7259259259259259
+          }
+        },
+        {
+          "seed": 68,
+          "ok": true,
+          "seconds": 24.064,
+          "check_details": {
+            "true": 209,
+            "found": 158,
+            "matched": 139,
+            "f1": 0.7574931880108992
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_gpt-6.2-sol_find_particles_r3",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "fd377c6dcb7d9832fe2f20e123a56a2bb3cbd009e831c4f1ce42d09e59d78068",
+      "model": "gpt-6.2-sol",
+      "repeat": 3,
+      "turns": 10,
+      "prompt_tokens": 200342,
+      "output_tokens": 14228,
+      "images": 5,
+      "transport_retries": 1,
+      "model_seconds": 302.853,
+      "action_seconds": 536.436,
+      "trial_seconds": 1043.211,
+      "grader_seconds": 169.649,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": false,
+      "unfinished_replies": 0,
+      "budget_exhausted": true,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 89.977,
+          "check_details": {
+            "true": 394,
+            "found": 54,
+            "matched": 2,
+            "f1": 0.008928571428571428
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 91.175,
+          "check_details": {
+            "true": 46,
+            "found": 44,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 90.689,
+          "check_details": {
+            "true": 303,
+            "found": 55,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 42.488,
+          "check_details": {
+            "true": 282,
+            "found": 29,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 41.511,
+          "check_details": {
+            "true": 155,
+            "found": 26,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 42.566,
+          "check_details": {
+            "true": 209,
+            "found": 74,
+            "matched": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_claude-fable-5-2_find_particles_r3",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "646cd4af3b0a5b7681e35f74407afbfcde6182ae44ecb63b9a35ccf979531abd",
+      "model": "claude-fable-5-2",
+      "repeat": 3,
+      "turns": 9,
+      "prompt_tokens": 158688,
+      "output_tokens": 32055,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 345.236,
+      "action_seconds": 455.815,
+      "trial_seconds": 941.695,
+      "grader_seconds": 110.453,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": true,
+      "unfinished_replies": 0,
+      "budget_exhausted": false,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 28.345,
+          "check_details": {
+            "true": 394,
+            "found": 52,
+            "matched": 1,
+            "f1": 0.004484304932735426
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 29.222,
+          "check_details": {
+            "true": 46,
+            "found": 18,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 29.128,
+          "check_details": {
+            "true": 303,
+            "found": 45,
+            "matched": 40,
+            "f1": 0.22988505747126434
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 43.337,
+          "check_details": {
+            "true": 282,
+            "found": 57,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 43.074,
+          "check_details": {
+            "true": 155,
+            "found": 45,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 46.054,
+          "check_details": {
+            "true": 209,
+            "found": 142,
+            "matched": 25,
+            "f1": 0.14245014245014243
+          }
+        }
+      ]
+    },
+    {
+      "job": "tem313loc_claude-opus-5-5_find_particles_r3",
+      "task": "find_particles",
+      "status": "graded",
+      "score": 0.0,
+      "seeds": 6,
+      "passes": 0,
+      "sha256": "2c2225756007aed149765da5b5d2899088f150e2452ef734ba47059cace1d45c",
+      "model": "claude-opus-5-5",
+      "repeat": 3,
+      "turns": 11,
+      "prompt_tokens": 164152,
+      "output_tokens": 28025,
+      "images": 4,
+      "transport_retries": 0,
+      "model_seconds": 264.417,
+      "action_seconds": 507.773,
+      "trial_seconds": 904.111,
+      "grader_seconds": 101.839,
+      "original_issues": [],
+      "hits": [],
+      "explicit_finish": true,
+      "unfinished_replies": 0,
+      "budget_exhausted": false,
+      "outcomes": [
+        {
+          "seed": 51,
+          "ok": false,
+          "seconds": 39.26,
+          "check_details": {
+            "true": 394,
+            "found": 72,
+            "matched": 3,
+            "f1": 0.012875536480686693
+          }
+        },
+        {
+          "seed": 53,
+          "ok": false,
+          "seconds": 38.91,
+          "check_details": {
+            "true": 46,
+            "found": 12,
+            "matched": 1,
+            "f1": 0.034482758620689655
+          }
+        },
+        {
+          "seed": 54,
+          "ok": false,
+          "seconds": 40.377,
+          "check_details": {
+            "true": 303,
+            "found": 18,
+            "matched": 2,
+            "f1": 0.012461059190031154
+          }
+        },
+        {
+          "seed": 55,
+          "ok": false,
+          "seconds": 28.496,
+          "check_details": {
+            "true": 282,
+            "found": 157,
+            "matched": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "seed": 57,
+          "ok": false,
+          "seconds": 28.921,
+          "check_details": {
+            "true": 155,
+            "found": 28,
+            "matched": 2,
+            "f1": 0.02185792349726776
+          }
+        },
+        {
+          "seed": 68,
+          "ok": false,
+          "seconds": 28.922,
+          "check_details": {
+            "true": 209,
+            "found": 15,
+            "matched": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

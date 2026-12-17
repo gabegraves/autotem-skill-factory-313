@@ -1,0 +1,62 @@
+{
+  "best_official": {
+    "attempt_id": "center_c2_aperture_r2",
+    "task": "center_c2_aperture",
+    "code_path": "results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r2.py",
+    "code_sha12": "64ad64f0dfc8",
+    "dev_pass_rate": 1.0,
+    "dev_mean_seconds": 7.44,
+    "dev_score": 0.97582,
+    "passed_all_dev": true,
+    "val_score": 0.97646,
+    "val_pass_rate": 1.0,
+    "stage": "repair_2",
+    "timestamp_utc": "2026-12-16T01:17:20Z"
+  },
+  "frontier": [
+    {
+      "attempt_id": "center_c2_aperture_r2",
+      "task": "center_c2_aperture",
+      "code_path": "results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r2.py",
+      "code_sha12": "64ad64f0dfc8",
+      "dev_pass_rate": 1.0,
+      "dev_mean_seconds": 7.44,
+      "dev_score": 0.97582,
+      "passed_all_dev": true,
+      "val_score": 0.97646,
+      "val_pass_rate": 1.0,
+      "stage": "repair_2",
+      "timestamp_utc": "2026-12-16T01:17:20Z"
+    }
+  ],
+  "candidates": [
+    {
+      "attempt_id": "center_c2_aperture_baseline",
+      "task": "center_c2_aperture",
+      "code_path": "results/baselines/oneshot_codex_gpt63astra_dev6/skills/center_c2_aperture.py",
+      "code_sha12": "4ce7a79f229e",
+      "dev_pass_rate": 0.0,
+      "dev_mean_seconds": 58.623,
+      "dev_score": 0.0,
+      "passed_all_dev": false,
+      "val_score": null,
+      "val_pass_rate": null,
+      "stage": "seed_baseline",
+      "timestamp_utc": "2026-12-16T00:55:11Z"
+    },
+    {
+      "attempt_id": "center_c2_aperture_r2",
+      "task": "center_c2_aperture",
+      "code_path": "results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r2.py",
+      "code_sha12": "64ad64f0dfc8",
+      "dev_pass_rate": 1.0,
+      "dev_mean_seconds": 7.44,
+      "dev_score": 0.97582,
+      "passed_all_dev": true,
+      "val_score": 0.97646,
+      "val_pass_rate": 1.0,
+      "stage": "repair_2",
+      "timestamp_utc": "2026-12-16T01:17:20Z"
+    }
+  ]
+}

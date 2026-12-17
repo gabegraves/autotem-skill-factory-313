@@ -1,0 +1,795 @@
+{
+  "wall_seconds": 62.168,
+  "completed_seeds": [
+    1,
+    2
+  ],
+  "hypothesis_board": {
+    "H1": {
+      "per_seed": [
+        {
+          "seed": "1",
+          "supported": false
+        },
+        {
+          "seed": "2",
+          "supported": true
+        }
+      ],
+      "preliminary_consensus": "mixed_or_inconclusive"
+    },
+    "H2": {
+      "per_seed": [
+        {
+          "seed": "1",
+          "supported": true
+        },
+        {
+          "seed": "2",
+          "supported": true
+        }
+      ],
+      "preliminary_consensus": "supported"
+    },
+    "H3": {
+      "per_seed": [
+        {
+          "seed": "1",
+          "supported": true
+        },
+        {
+          "seed": "2",
+          "supported": true
+        }
+      ],
+      "preliminary_consensus": "supported"
+    },
+    "H4": {
+      "per_seed": [
+        {
+          "seed": "1",
+          "supported": true
+        },
+        {
+          "seed": "2",
+          "supported": true
+        }
+      ],
+      "preliminary_consensus": "supported"
+    }
+  },
+  "cross_seed": {
+    "actionable_both": [
+      "asymmetry_hi",
+      "mean_hi",
+      "mean_lo",
+      "saturated_frac_hi",
+      "wobble_px"
+    ],
+    "actionable_any": [
+      "asymmetry_hi",
+      "asymmetry_lo",
+      "centroid_mid_y",
+      "contrast_lo",
+      "illuminated_frac_lo",
+      "mean_hi",
+      "mean_lo",
+      "saturated_frac_hi",
+      "wobble_px"
+    ],
+    "correlative_both": [
+      "mean_lo",
+      "wobble_px"
+    ],
+    "correlative_any": [
+      "asymmetry_lo",
+      "centroid_mid_y",
+      "contrast_lo",
+      "illuminated_frac_hi",
+      "illuminated_frac_lo",
+      "mean_lo",
+      "saturated_frac_hi",
+      "wobble_px"
+    ],
+    "caveat": "Two smoke seeds only \u2014 preliminary, not generalizable proof."
+  },
+  "per_seed_analysis": {
+    "1": {
+      "n_sweep": 12,
+      "n_reference": 7,
+      "c2Aperture_min": 0.3809956821627322,
+      "c2Aperture_max": 3.5575600468891984,
+      "c2Aperture_at_start": 0.5505067490929213,
+      "c2Aperture_at_origin": 0.3809956821627322,
+      "repeatability": {
+        "n_ref": 7,
+        "c2Aperture_std": 0.0,
+        "c2Aperture_range": 0.0,
+        "wobble_px_std": 0.1354201412946625,
+        "wobble_px_range": 0.39628043663607215
+      },
+      "per_feature": {
+        "wobble_px": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.6293706293706295,
+            "pvalue": 0.02831967129576001,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.7649169893465294,
+            "pvalue": 0.0037511694194951235,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.5524475524475525,
+            "pvalue": 0.06251148327961524,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.7087762928807289,
+            "pvalue": 0.009865190080435387,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.14285714285714285,
+            "anti_track_agreement": 0.8571428571428571,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.8571428571428571,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.3426573426573427,
+            "pvalue": 0.2755674509567803,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.3543881464403644,
+            "pvalue": 0.25837037435796384,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.2857142857142857,
+            "anti_track_agreement": 0.7142857142857143,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "contrast_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.5104895104895105,
+            "pvalue": 0.08991373630263919,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.5614069646580032,
+            "pvalue": 0.05751824698426693,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "contrast_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.26580555795136135,
+            "pvalue": 0.4037022031309951,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.29737888795945466,
+            "pvalue": 0.3478771961571612,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.3333333333333333,
+            "anti_track_agreement": 0.6666666666666666,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.6666666666666666,
+              "n_steps": 6
+            },
+            "actionable": false
+          }
+        },
+        "saturated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.665500144921429,
+            "pvalue": 0.018175123857075,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.7012313114177633,
+            "pvalue": 0.01105371035755672,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.8571428571428571,
+            "anti_track_agreement": 0.14285714285714285,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.8571428571428571,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "illuminated_frac_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.06993006993006995,
+            "pvalue": 0.8290236405313092,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.1403517411645008,
+            "pvalue": 0.6635155931484616,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "illuminated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.27272727272727276,
+            "pvalue": 0.39109677094189615,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.26315951468343896,
+            "pvalue": 0.40857434836459233,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "asymmetry_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.5664335664335665,
+            "pvalue": 0.054842119775407906,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.6245652481820285,
+            "pvalue": 0.029924190588592803,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "asymmetry_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.32867132867132864,
+            "pvalue": 0.2969041156887641,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.41052884290616476,
+            "pvalue": 0.18497541415019822,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "centroid_mid_x": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.14685314685314685,
+            "pvalue": 0.6487957097846665,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.3333353852656894,
+            "pvalue": 0.28968845957204364,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "centroid_mid_y": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.27272727272727276,
+            "pvalue": 0.39109677094189615,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.1789484699847385,
+            "pvalue": 0.5778881413305827,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        }
+      },
+      "hypotheses": {
+        "H1": {
+          "claim": "API (0,0) is not the c2Aperture minimum on the swept range",
+          "supported": false,
+          "detail": {
+            "best_label": "api_origin",
+            "best_c2Aperture": 0.3809956821627322,
+            "origin_c2Aperture": 0.3809956821627322
+          }
+        },
+        "H2": {
+          "claim": "Intensity-pair wobble minimum \u2260 grader minimum on swept range",
+          "supported": true,
+          "detail": {
+            "wobble_min_label": "radial_k2",
+            "wobble_min_px": 0.6787855559593802,
+            "wobble_min_c2Aperture": 1.5746890435922791,
+            "error_min_label": "api_origin",
+            "error_min_c2Aperture": 0.3809956821627322
+          }
+        },
+        "H3": {
+          "claim": "At least one permitted feature correlates with c2Aperture on this seed's sweep",
+          "supported": true,
+          "correlative_features": [
+            "wobble_px",
+            "mean_lo",
+            "contrast_lo",
+            "saturated_frac_hi",
+            "asymmetry_lo"
+          ],
+          "actionable_directional_features": [
+            "wobble_px",
+            "mean_lo",
+            "mean_hi",
+            "saturated_frac_hi",
+            "asymmetry_hi"
+          ]
+        },
+        "H4": {
+          "claim": "beam_shift changes image centroids/wobble without fixing c2Aperture",
+          "supported": true,
+          "detail": {
+            "c2Aperture_range": 0.0,
+            "wobble_px_range": 135.6073649886929
+          }
+        }
+      },
+      "start_xy_m": [
+        1.2326358238283266e-05,
+        -5.710342306966546e-06
+      ],
+      "sweep_scale_m": 2e-05,
+      "n_poses_planned": 12,
+      "budget_exhausted": false
+    },
+    "2": {
+      "n_sweep": 12,
+      "n_reference": 7,
+      "c2Aperture_min": 0.4086375031360305,
+      "c2Aperture_max": 3.2269049959109113,
+      "c2Aperture_at_start": 1.2578930890677602,
+      "c2Aperture_at_origin": 0.634890480170077,
+      "repeatability": {
+        "n_ref": 7,
+        "c2Aperture_std": 0.0,
+        "c2Aperture_range": 0.0,
+        "wobble_px_std": 0.15840824342175772,
+        "wobble_px_range": 0.4244422765540321
+      },
+      "per_feature": {
+        "wobble_px": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.7692307692307694,
+            "pvalue": 0.00344645026182745,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.5508805840706655,
+            "pvalue": 0.06341464733779374,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 1.0,
+            "anti_track_agreement": 0.0,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.7482517482517484,
+            "pvalue": 0.005124081698753055,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.540354203483328,
+            "pvalue": 0.06971710124300573,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.0,
+            "anti_track_agreement": 1.0,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "mean_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.23076923076923078,
+            "pvalue": 0.470531995381542,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.21403640527586368,
+            "pvalue": 0.5041457186648326,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.2857142857142857,
+            "anti_track_agreement": 0.7142857142857143,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "contrast_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.3012263813854889,
+            "pvalue": 0.34137229471421904,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.045694270919453245,
+            "pvalue": 0.887861725290096,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "contrast_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.29281054757726804,
+            "pvalue": 0.355686041331397,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.07529643896488192,
+            "pvalue": 0.8160937979689213,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.5,
+            "anti_track_agreement": 0.5,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.5,
+              "n_steps": 6
+            },
+            "actionable": false
+          }
+        },
+        "saturated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.0736846641113629,
+            "pvalue": 0.8199729645096171,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.1214788732394366,
+            "pvalue": 0.7068527329686372,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "illuminated_frac_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.7762237762237763,
+            "pvalue": 0.0029928636801859823,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.715793879938954,
+            "pvalue": 0.008847730598081006,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.0,
+            "anti_track_agreement": 1.0,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "illuminated_frac_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": -0.5804195804195805,
+            "pvalue": 0.04785597684206059,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": -0.6105300740655784,
+            "pvalue": 0.034984538693543496,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.42857142857142855,
+            "anti_track_agreement": 0.5714285714285714,
+            "best": {
+              "mode": "maximize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "asymmetry_lo": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.4265734265734266,
+            "pvalue": 0.16669998762494498,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.36140573349858945,
+            "pvalue": 0.24838938434958424,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "asymmetry_hi": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.37762237762237766,
+            "pvalue": 0.22620604493502647,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.4912310940757527,
+            "pvalue": 0.10484315847730587,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.7142857142857143,
+            "anti_track_agreement": 0.2857142857142857,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.7142857142857143,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        },
+        "centroid_mid_x": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.1958041958041958,
+            "pvalue": 0.5419358857313173,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.5298278228959904,
+            "pvalue": 0.07643787938233598,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 0.5714285714285714,
+            "anti_track_agreement": 0.42857142857142855,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 0.5714285714285714,
+              "n_steps": 7
+            },
+            "actionable": false
+          }
+        },
+        "centroid_mid_y": {
+          "corr_vs_c2Aperture": {
+            "rho": 0.7902097902097903,
+            "pvalue": 0.0022231354099909186,
+            "n": 12
+          },
+          "corr_vs_origin_distance": {
+            "rho": 0.6035124870073534,
+            "pvalue": 0.03773166904249371,
+            "n": 12
+          },
+          "directional": {
+            "track_error_agreement": 1.0,
+            "anti_track_agreement": 0.0,
+            "best": {
+              "mode": "minimize_feature",
+              "agreement": 1.0,
+              "n_steps": 7
+            },
+            "actionable": true
+          }
+        }
+      },
+      "hypotheses": {
+        "H1": {
+          "claim": "API (0,0) is not the c2Aperture minimum on the swept range",
+          "supported": true,
+          "detail": {
+            "best_label": "radial_k1",
+            "best_c2Aperture": 0.4086375031360305,
+            "origin_c2Aperture": 0.634890480170077
+          }
+        },
+        "H2": {
+          "claim": "Intensity-pair wobble minimum \u2260 grader minimum on swept range",
+          "supported": true,
+          "detail": {
+            "wobble_min_label": "ortho_k2",
+            "wobble_min_px": 0.1656835688249724,
+            "wobble_min_c2Aperture": 1.7306974448379024,
+            "error_min_label": "radial_k1",
+            "error_min_c2Aperture": 0.4086375031360305
+          }
+        },
+        "H3": {
+          "claim": "At least one permitted feature correlates with c2Aperture on this seed's sweep",
+          "supported": true,
+          "correlative_features": [
+            "wobble_px",
+            "mean_lo",
+            "illuminated_frac_lo",
+            "illuminated_frac_hi",
+            "centroid_mid_y"
+          ],
+          "actionable_directional_features": [
+            "wobble_px",
+            "mean_lo",
+            "mean_hi",
+            "contrast_lo",
+            "saturated_frac_hi",
+            "illuminated_frac_lo",
+            "asymmetry_lo",
+            "asymmetry_hi",
+            "centroid_mid_y"
+          ]
+        },
+        "H4": {
+          "claim": "beam_shift changes image centroids/wobble without fixing c2Aperture",
+          "supported": true,
+          "detail": {
+            "c2Aperture_range": 0.0,
+            "wobble_px_range": 16.84700167290353
+          }
+        }
+      },
+      "start_xy_m": [
+        1.2326358238283266e-05,
+        -5.710342306966546e-06
+      ],
+      "sweep_scale_m": 2e-05,
+      "n_poses_planned": 12,
+      "budget_exhausted": false
+    }
+  },
+  "figures": [
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_c2Aperture_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_wobble_px_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_wobble_px_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_illuminated_frac_hi_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_illuminated_frac_hi_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_contrast_hi_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_contrast_hi_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_asymmetry_hi_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed1_asymmetry_hi_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_c2Aperture_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_wobble_px_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_wobble_px_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_illuminated_frac_hi_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_illuminated_frac_hi_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_contrast_hi_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_contrast_hi_vs_c2Aperture.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_asymmetry_hi_vs_radial.png",
+    "~/AI Hackathon/autotem-skill-factory/results/diagnostics/c2_observable_sweep_20261215T220434Z/figures/seed2_asymmetry_hi_vs_c2Aperture.png"
+  ],
+  "ended_utc": "2026-12-15T22:05:36Z"
+}

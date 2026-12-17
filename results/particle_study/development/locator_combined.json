@@ -1,0 +1,297 @@
+{
+  "engine": "chrome",
+  "sha256": "c5f72211c2478e5dc3d2e412045a66d7aad63c5bd57d9ac066a52a6417dabb4a",
+  "batches": [
+    {
+      "specimen": "MgO_cubes_on_lacey",
+      "timestamp_utc": "2026-12-17T11:06:10Z",
+      "wall_seconds": 34.83,
+      "runs": [
+        {
+          "seed": 1,
+          "params": {
+            "size_nm": [
+              20,
+              60
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "check_details": {
+            "specimen": "MgO_cubes_on_lacey",
+            "true": 151,
+            "found": 50,
+            "matched": 43,
+            "precision": 0.86,
+            "recall": 0.2848,
+            "f1": 0.4279
+          },
+          "ok": false,
+          "seconds": 27.584
+        },
+        {
+          "seed": 2,
+          "params": {
+            "size_nm": [
+              20,
+              60
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "check_details": {
+            "specimen": "MgO_cubes_on_lacey",
+            "true": 147,
+            "found": 46,
+            "matched": 38,
+            "precision": 0.8261,
+            "recall": 0.2585,
+            "f1": 0.3938
+          },
+          "ok": false,
+          "seconds": 26.576
+        },
+        {
+          "seed": 4,
+          "params": {
+            "size_nm": [
+              20,
+              60
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "check_details": {
+            "specimen": "MgO_cubes_on_lacey",
+            "true": 150,
+            "found": 48,
+            "matched": 41,
+            "precision": 0.8542,
+            "recall": 0.2733,
+            "f1": 0.4141
+          },
+          "ok": false,
+          "seconds": 27.218
+        }
+      ]
+    },
+    {
+      "specimen": "MgO_small_cubes",
+      "timestamp_utc": "2026-12-17T11:05:35Z",
+      "wall_seconds": 46.628,
+      "runs": [
+        {
+          "seed": 1,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 175,
+            "found": 114,
+            "matched": 109,
+            "precision": 0.9561,
+            "recall": 0.6229,
+            "f1": 0.7543
+          },
+          "ok": true,
+          "seconds": 38.461
+        },
+        {
+          "seed": 2,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 211,
+            "found": 156,
+            "matched": 152,
+            "precision": 0.9744,
+            "recall": 0.7204,
+            "f1": 0.8283
+          },
+          "ok": true,
+          "seconds": 39.088
+        },
+        {
+          "seed": 4,
+          "params": {
+            "size_nm": [
+              10,
+              30
+            ],
+            "aspect": [
+              1,
+              1.6
+            ]
+          },
+          "check_details": {
+            "specimen": "MgO_small_cubes",
+            "true": 197,
+            "found": 137,
+            "matched": 134,
+            "precision": 0.9781,
+            "recall": 0.6802,
+            "f1": 0.8024
+          },
+          "ok": true,
+          "seconds": 36.993
+        }
+      ]
+    },
+    {
+      "specimen": null,
+      "timestamp_utc": "2026-12-17T11:04:47Z",
+      "wall_seconds": 42.963,
+      "runs": [
+        {
+          "seed": 1,
+          "params": {
+            "size_nm": [
+              10.0,
+              30.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "check_details": {
+            "true": 212,
+            "found": 182,
+            "matched": 166,
+            "f1": 0.8426395939086294
+          },
+          "ok": true,
+          "seconds": 13.617
+        },
+        {
+          "seed": 2,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "check_details": {
+            "true": 437,
+            "found": 386,
+            "matched": 370,
+            "f1": 0.8991494532199271
+          },
+          "ok": true,
+          "seconds": 13.064
+        },
+        {
+          "seed": 4,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "check_details": {
+            "true": 150,
+            "found": 150,
+            "matched": 111,
+            "f1": 0.74
+          },
+          "ok": true,
+          "seconds": 14.739
+        },
+        {
+          "seed": 12,
+          "params": {
+            "size_nm": [
+              10.0,
+              30.0
+            ],
+            "aspect": [
+              1.0,
+              1.6
+            ]
+          },
+          "check_details": {
+            "true": 279,
+            "found": 248,
+            "matched": 217,
+            "f1": 0.823529411764706
+          },
+          "ok": true,
+          "seconds": 14.792
+        },
+        {
+          "seed": 20,
+          "params": {
+            "size_nm": [
+              40.0,
+              120.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "check_details": {
+            "true": 38,
+            "found": 33,
+            "matched": 27,
+            "f1": 0.7605633802816901
+          },
+          "ok": true,
+          "seconds": 12.356
+        },
+        {
+          "seed": 26,
+          "params": {
+            "size_nm": [
+              20.0,
+              60.0
+            ],
+            "aspect": [
+              3.0,
+              50.0
+            ]
+          },
+          "check_details": {
+            "true": 327,
+            "found": 244,
+            "matched": 235,
+            "f1": 0.8231173380035025
+          },
+          "ok": true,
+          "seconds": 13.436
+        }
+      ]
+    }
+  ]
+}

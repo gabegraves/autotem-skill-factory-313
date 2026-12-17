@@ -1,0 +1,58 @@
+--- find_particles.py
++++ find_particles.py
+@@ -62,0 +63,28 @@
++def _anchor_translation(reference, spectra, pitch):
++    """Estimate the survey origin and sign by agreement across three overlaps."""
++    steps = [np.zeros(2)]
++    for a, b in zip(spectra, spectra[1:]):
++        shift, quality = _linear_shift(a, b)
++        if quality < 6:
++            raise ValueError("Insufficient overlap between survey tiles")
++        steps.append(steps[-1] + shift)
++    # Each survey tile gives an independent estimate of tile one's position.
++    # A false peak on the starting image rarely repeats at the same offset.
++    matches = []
++    for sign in (1, -1):
++        for tile, step in zip(spectra, steps):
++            shift, q = _linear_shift(reference * sign, tile)
++            matches.append((shift - step, q, sign))
++    candidates = np.array([x for x, _, _ in matches])
++    weights = np.array([q for _, q, _ in matches])
++    signs = np.array([s for _, _, s in matches])
++    agreement = np.linalg.norm(candidates[:, None] - candidates, axis=2) < 3.0
++    agreement &= signs[:, None] == signs
++    best = int(np.argmax(agreement @ weights))
++    neighbours = agreement[best]
++    if weights[best] < 6 and neighbours.sum() < 2:
++        raise ValueError("No survey tile registered to the reference")
++    first = np.average(candidates[neighbours], axis=0, weights=weights[neighbours])
++    return reference * signs[best], (np.array(steps) + first) * pitch
++
++
+@@ -364,6 +392 @@
+-        sh_a1, q_a1 = _linear_shift(s_anc, s1, _REG_N)
+-        if q_a1 < 6.0:
+-            raise ValueError("Could not register tile 1 to anchor")
+-        c1 = sh_a1 * px_reg
+-
+-        # Tile 2 at (+s, -s): pure +X stage move -> calibrates +X axis & gain_x.
++        # Consecutive moves isolate the stage X and Y directions.
+@@ -372,9 +394,0 @@
+-        sh_12, q_12 = _linear_shift(s1, s2, _REG_N)
+-        sh_a2, q_a2 = _linear_shift(s_anc, s2, _REG_N)
+-        if q_12 < 6.0 and q_a2 < 6.0:
+-            raise ValueError("Could not register tile 2")
+-        c2 = c1 + sh_12 * px_reg if q_12 >= 6.0 else sh_a2 * px_reg
+-        if q_12 >= 6.0 and q_a2 >= 6.0 and np.linalg.norm(sh_a2 * px_reg - c2) < 8.0 * px:
+-            c2 = (q_12 * c2 + q_a2 * sh_a2 * px_reg) / (q_12 + q_a2)
+-
+-        # Tile 3 at (+s, +s): pure +Y stage move -> calibrates +Y axis & gain_y.
+@@ -383,7 +397 @@
+-        sh_23, q_23 = _linear_shift(s2, s3, _REG_N)
+-        sh_a3, q_a3 = _linear_shift(s_anc, s3, _REG_N)
+-        if q_23 < 6.0 and q_a3 < 6.0:
+-            raise ValueError("Could not register tile 3")
+-        c3 = c2 + sh_23 * px_reg if q_23 >= 6.0 else sh_a3 * px_reg
+-        if q_23 >= 6.0 and q_a3 >= 6.0 and np.linalg.norm(sh_a3 * px_reg - c3) < 8.0 * px:
+-            c3 = (q_23 * c3 + q_a3 * sh_a3 * px_reg) / (q_23 + q_a3)
++        s_anc, (c1, c2, c3) = _anchor_translation(s_anc, (s1, s2, s3), px_reg)

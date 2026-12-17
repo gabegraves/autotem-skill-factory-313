@@ -1,0 +1,56 @@
+schema_version = "1.4"
+artifacts = ["/app/skills"]
+
+[task]
+name = "autotem/eucentric-height"
+version = "0.1.0"
+description = "MLM3 Challenge 3.13 autonomous TEM skill synthesis: Task: eucentric_height. The stage starts with an unknown eucentric-height Z error (potentially tens of microns). Measure and set stage Z so that tilting alpha produces minimal specimen shift (|eucentric error| < 0.5 um), then restore alpha=0.0. Return {'stage_z_m': float}."
+keywords = ["microscopy", "tem", "edmore", "skill-factory", "eucentric_height"]
+
+[[task.authors]]
+name = "AutoTEM Team"
+email = "gabegraves@users.noreply.github.com"
+
+[metadata]
+challenge = "MLM3-3.13"
+official_task = "eucentric_height"
+dev_split = "dev_seeds"
+verifier_split = "val_seeds"
+
+[agent]
+timeout_sec = 900.0
+user = "agent"
+
+[environment]
+docker_image = "autotem-harbor-agent:latest"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 4096
+os = "linux"
+workdir = "/app"
+mcp_servers = []
+
+[environment.env]
+AUTOTEM_TASK = "eucentric_height"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+AUTOTEM_VERIFIER_SPLIT = "val_seeds"
+AUTOTEM_VERIFIER_ENGINE = "python"
+AUTOTEM_VERIFIER_WORKERS = "3"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 24576
+os = "linux"
+workdir = "/app"
+mcp_servers = []
+
+[solution.env]

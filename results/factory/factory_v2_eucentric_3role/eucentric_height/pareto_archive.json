@@ -1,0 +1,62 @@
+{
+  "best_official": {
+    "attempt_id": "eucentric_height_r2",
+    "task": "eucentric_height",
+    "code_path": "results/factory/factory_v2_eucentric_3role/eucentric_height/eucentric_height_r2.py",
+    "code_sha12": "48c6d986a40c",
+    "dev_pass_rate": 0.83333,
+    "dev_mean_seconds": 68.972,
+    "dev_score": 0.67757,
+    "passed_all_dev": false,
+    "val_score": 0.80171,
+    "val_pass_rate": 1.0,
+    "stage": "repair_2",
+    "timestamp_utc": "2026-12-15T19:36:11Z"
+  },
+  "frontier": [
+    {
+      "attempt_id": "eucentric_height_r2",
+      "task": "eucentric_height",
+      "code_path": "results/factory/factory_v2_eucentric_3role/eucentric_height/eucentric_height_r2.py",
+      "code_sha12": "48c6d986a40c",
+      "dev_pass_rate": 0.83333,
+      "dev_mean_seconds": 68.972,
+      "dev_score": 0.67757,
+      "passed_all_dev": false,
+      "val_score": 0.80171,
+      "val_pass_rate": 1.0,
+      "stage": "repair_2",
+      "timestamp_utc": "2026-12-15T19:36:11Z"
+    }
+  ],
+  "candidates": [
+    {
+      "attempt_id": "eucentric_height_baseline",
+      "task": "eucentric_height",
+      "code_path": "results/baselines/oneshot_codex_gpt63astra_dev6/skills/eucentric_height.py",
+      "code_sha12": "c9c93d662aa0",
+      "dev_pass_rate": 0.0,
+      "dev_mean_seconds": 25.011,
+      "dev_score": 0.0,
+      "passed_all_dev": false,
+      "val_score": null,
+      "val_pass_rate": null,
+      "stage": "seed_baseline",
+      "timestamp_utc": "2026-12-15T19:15:31Z"
+    },
+    {
+      "attempt_id": "eucentric_height_r2",
+      "task": "eucentric_height",
+      "code_path": "results/factory/factory_v2_eucentric_3role/eucentric_height/eucentric_height_r2.py",
+      "code_sha12": "48c6d986a40c",
+      "dev_pass_rate": 0.83333,
+      "dev_mean_seconds": 68.972,
+      "dev_score": 0.67757,
+      "passed_all_dev": false,
+      "val_score": 0.80171,
+      "val_pass_rate": 1.0,
+      "stage": "repair_2",
+      "timestamp_utc": "2026-12-15T19:36:11Z"
+    }
+  ]
+}

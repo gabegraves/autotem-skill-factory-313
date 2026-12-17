@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-14T22:43:30Z",
+  "provenance": "DIAGNOSTIC",
+  "engine": "python",
+  "mode": "isolated",
+  "specimen_override": null,
+  "split": "smoke_seeds",
+  "splits_sha256": "49827f309eff627d5db4b67c682ec65c6c8b86b830c359a8ca30463e1edff2ce",
+  "seeds": [
+    1,
+    2
+  ],
+  "requested_tasks": [
+    "eucentric_height"
+  ],
+  "skills_path": "autotem/controls/control_vendor_stage_z.py",
+  "official_5task_score": 0.0,
+  "subset_mean_score": 0.0,
+  "tasks_passing_all_seeds": 0,
+  "total_wall_seconds": 8.004,
+  "twin_startups": [
+    {
+      "engine": "python",
+      "port": 7524,
+      "link_port": 8777,
+      "workbench_port": null,
+      "boot_seconds": 0.407,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": "results/preflight/logs/tem_twin_python_7524.log"
+    },
+    {
+      "engine": "python",
+      "port": 7524,
+      "link_port": 8777,
+      "workbench_port": null,
+      "boot_seconds": 0.407,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": "results/preflight/logs/tem_twin_python_7524.log"
+    }
+  ],
+  "tasks": {
+    "eucentric_height": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": false,
+      "mean_seconds": 0.996,
+      "compliance": {
+        "ok": true,
+        "path": "autotem/controls/control_vendor_stage_z.py",
+        "skill_meta": {
+          "name": "control_vendor_stage_z",
+          "task": "eucentric_height",
+          "instrument": "TEM",
+          "description": "Control baseline: invokes built-in AutoScript STAGE_Z beam-tilt autofocus.",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "eucentric_height",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 0.976,
+          "prep_seconds": 2.454,
+          "skill_path": "autotem/controls/control_vendor_stage_z.py",
+          "source_sha256_12": "31cbe9abb529",
+          "params": {},
+          "returned": {},
+          "error": "ApiException('ValueError: Beam-tilt autofocus: no specimen contrast in the field (hole, vacuum or no beam). Move to an area with specimen and try again.')",
+          "traceback_tail": "  File \".venv/lib/python3.12/site-packages/autoscript_tem_microscope_client/tem_microscope/_auto_functions.py\", line 36, in run_beam_tilt_auto_focus\n    call_response = self.__application_client._perform_call(call_request)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/autoscript_tem_microscope_client/tem_microscope_client.py\", line 244, in _perform_call\n    call_response = self.__endpoint.perform_call(call_request)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/autoscript_core/orc/engines.py\", line 206, in perform_call\n    raise api_exception\nautoscript_core.common.ApiException: ValueError: Beam-tilt autofocus: no specimen contrast in the field (hole, vacuum or no beam). Move to an area with specimen and try again.\n",
+          "check_error": null,
+          "check_details": {
+            "start_um": 44.8446883703582,
+            "end_um": 44.8446883703582
+          },
+          "metrics_before": {
+            "defocus_nm": 44844.6883703582,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "metrics_after": {
+            "defocus_nm": 44844.706433672916,
+            "eucentricZ_um": 44.8446883703582,
+            "c2Aperture": 0.5505067490929213,
+            "beamShift": 0.6694758792058565,
+            "c2Stig": 0.5905133694643154
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.031,
+                "op": "set",
+                "path": "m.optics.focusing.tem.focus",
+                "value": "0.0",
+                "elapsed_s": 0.031
+              }
+            ],
+            "calls_tail": []
+          }
+        },
+        {
+          "task": "eucentric_height",
+          "seed": 2,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 1.016,
+          "prep_seconds": 2.434,
+          "skill_path": "autotem/controls/control_vendor_stage_z.py",
+          "source_sha256_12": "31cbe9abb529",
+          "params": {},
+          "returned": {},
+          "error": "ApiException('ValueError: Beam-tilt autofocus: no specimen contrast in the field (hole, vacuum or no beam). Move to an area with specimen and try again.')",
+          "traceback_tail": "  File \".venv/lib/python3.12/site-packages/autoscript_tem_microscope_client/tem_microscope/_auto_functions.py\", line 36, in run_beam_tilt_auto_focus\n    call_response = self.__application_client._perform_call(call_request)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/autoscript_tem_microscope_client/tem_microscope_client.py\", line 244, in _perform_call\n    call_response = self.__endpoint.perform_call(call_request)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/autoscript_core/orc/engines.py\", line 206, in perform_call\n    raise api_exception\nautoscript_core.common.ApiException: ValueError: Beam-tilt autofocus: no specimen contrast in the field (hole, vacuum or no beam). Move to an area with specimen and try again.\n",
+          "check_error": null,
+          "check_details": {
+            "start_um": -18.420951711013913,
+            "end_um": -18.420951711013913
+          },
+          "metrics_before": {
+            "defocus_nm": -18420.951711013913,
+            "eucentricZ_um": -18.420951711013913,
+            "c2Aperture": 1.2578930890677602,
+            "beamShift": 0.7069878305192105,
+            "c2Stig": 0.5625863841036334
+          },
+          "metrics_after": {
+            "defocus_nm": -18420.956351331602,
+            "eucentricZ_um": -18.420951711013913,
+            "c2Aperture": 1.2578930890677602,
+            "beamShift": 0.7069878305192105,
+            "c2Stig": 0.5625863841036334
+          },
+          "stage_before": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.017,
+                "op": "set",
+                "path": "m.optics.focusing.tem.focus",
+                "value": "0.0",
+                "elapsed_s": 0.017
+              }
+            ],
+            "calls_tail": []
+          }
+        }
+      ]
+    }
+  }
+}

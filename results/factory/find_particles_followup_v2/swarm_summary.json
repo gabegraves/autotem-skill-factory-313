@@ -1,0 +1,18 @@
+[
+  {
+    "task": "find_particles",
+    "git_sha": "3343d6a",
+    "best_attempt_id": null,
+    "best_dev_score": null,
+    "val_summary": null,
+    "promoted_path": null,
+    "total_llm_calls": 3,
+    "total_specialist_calls": 5,
+    "total_input_tokens": 4326539,
+    "total_output_tokens": 98534,
+    "total_twin_seconds": 112.656,
+    "log_path": "results/factory/find_particles_followup_v2/find_particles/factory_log.jsonl",
+    "pareto_path": "results/factory/find_particles_followup_v2/find_particles/pareto_archive.json",
+    "experience_bank_path": "protocol/experience_notes.json"
+  }
+]

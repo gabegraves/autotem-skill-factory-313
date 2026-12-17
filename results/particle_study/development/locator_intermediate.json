@@ -1,0 +1,587 @@
+{
+  "wall_seconds": 152.52,
+  "official_dev": {
+    "pass": "6/6",
+    "mean_f1": 0.8008,
+    "mean_seconds": 12.2,
+    "score": 0.96091
+  },
+  "transfer_dev_nonempty": {
+    "pass": "7/12",
+    "mean_f1": 0.5595,
+    "mean_seconds": 21.92,
+    "hits": 1016,
+    "true": 1414,
+    "found": 1081,
+    "micro_precision": 0.9399,
+    "micro_recall": 0.7185
+  },
+  "transfer_dev_empty": {
+    "n_cases": 2,
+    "total_false_alarms": 6
+  },
+  "cases": [
+    {
+      "tag": "off_MgO_Au_ZnO_powder_s1",
+      "specimen": "MgO_Au_ZnO_powder",
+      "seed": 1,
+      "is_official": true,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 12.973,
+      "n_images": 5,
+      "details": {
+        "true": 212,
+        "found": 180,
+        "matched": 155,
+        "f1": 0.7908163265306123
+      },
+      "error": null
+    },
+    {
+      "tag": "off_MgO_Au_ZnO_powder_s12",
+      "specimen": "MgO_Au_ZnO_powder",
+      "seed": 12,
+      "is_official": true,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 12.267,
+      "n_images": 5,
+      "details": {
+        "true": 279,
+        "found": 246,
+        "matched": 206,
+        "f1": 0.7847619047619048
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_FeOx_core_shell_s2",
+      "specimen": "FeOx_core_shell",
+      "seed": 2,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 12.002,
+      "n_images": 5,
+      "details": {
+        "specimen": "FeOx_core_shell",
+        "true": 78,
+        "found": 56,
+        "matched": 52,
+        "precision": 0.9286,
+        "recall": 0.6667,
+        "f1": 0.7761
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_MgO_cubes_on_lacey_s4",
+      "specimen": "MgO_cubes_on_lacey",
+      "seed": 4,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 28.284,
+      "n_images": 5,
+      "details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 44,
+        "found": 24,
+        "matched": 22,
+        "precision": 0.9167,
+        "recall": 0.5,
+        "f1": 0.6471
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_MgO_small_cubes_s12",
+      "specimen": "MgO_small_cubes",
+      "seed": 12,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 23.344,
+      "n_images": 5,
+      "details": {
+        "specimen": "MgO_small_cubes",
+        "true": 179,
+        "found": 112,
+        "matched": 109,
+        "precision": 0.9732,
+        "recall": 0.6089,
+        "f1": 0.7491
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_Ag_nanoprisms_s12",
+      "specimen": "Ag_nanoprisms",
+      "seed": 12,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 26.232,
+      "n_images": 6,
+      "details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 6,
+        "found": 15,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_FeOx_core_shell_s4",
+      "specimen": "FeOx_core_shell",
+      "seed": 4,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 14.056,
+      "n_images": 6,
+      "details": {
+        "specimen": "FeOx_core_shell",
+        "true": 0,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "error": null
+    },
+    {
+      "tag": "off_MgO_Au_ZnO_powder_s2",
+      "specimen": "MgO_Au_ZnO_powder",
+      "seed": 2,
+      "is_official": true,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 12.518,
+      "n_images": 5,
+      "details": {
+        "true": 437,
+        "found": 389,
+        "matched": 371,
+        "f1": 0.8983050847457628
+      },
+      "error": null
+    },
+    {
+      "tag": "off_MgO_Au_ZnO_powder_s20",
+      "specimen": "MgO_Au_ZnO_powder",
+      "seed": 20,
+      "is_official": true,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 11.172,
+      "n_images": 5,
+      "details": {
+        "true": 38,
+        "found": 32,
+        "matched": 27,
+        "f1": 0.7714285714285714
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_FeOx_core_shell_s12",
+      "specimen": "FeOx_core_shell",
+      "seed": 12,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 18.619,
+      "n_images": 8,
+      "details": {
+        "specimen": "FeOx_core_shell",
+        "true": 782,
+        "found": 711,
+        "matched": 711,
+        "precision": 1.0,
+        "recall": 0.9092,
+        "f1": 0.9524
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_MgO_cubes_on_lacey_s12",
+      "specimen": "MgO_cubes_on_lacey",
+      "seed": 12,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 30.676,
+      "n_images": 5,
+      "details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 100,
+        "found": 54,
+        "matched": 31,
+        "precision": 0.5741,
+        "recall": 0.31,
+        "f1": 0.4026
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_Ag_nanoprisms_s2",
+      "specimen": "Ag_nanoprisms",
+      "seed": 2,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 21.82,
+      "n_images": 5,
+      "details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 9,
+        "found": 7,
+        "matched": 5,
+        "precision": 0.7143,
+        "recall": 0.5556,
+        "f1": 0.625
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_needles_on_holey_s20",
+      "specimen": "needles_on_holey",
+      "seed": 20,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 3.034,
+      "n_images": 2,
+      "details": {
+        "specimen": "needles_on_holey",
+        "true": 21,
+        "found": 0,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "error": "ValueError('Could not register tile 1 to anchor')"
+    },
+    {
+      "tag": "tr_MgO_cubes_on_lacey_s1",
+      "specimen": "MgO_cubes_on_lacey",
+      "seed": 1,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          10.0,
+          30.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": false,
+      "seconds": 25.3,
+      "n_images": 5,
+      "details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 0,
+        "found": 6,
+        "matched": 0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "error": null
+    },
+    {
+      "tag": "off_MgO_Au_ZnO_powder_s4",
+      "specimen": "MgO_Au_ZnO_powder",
+      "seed": 4,
+      "is_official": true,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 13.54,
+      "n_images": 5,
+      "details": {
+        "true": 150,
+        "found": 155,
+        "matched": 113,
+        "f1": 0.7409836065573769
+      },
+      "error": null
+    },
+    {
+      "tag": "off_MgO_Au_ZnO_powder_s26",
+      "specimen": "MgO_Au_ZnO_powder",
+      "seed": 26,
+      "is_official": true,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 10.757,
+      "n_images": 5,
+      "details": {
+        "true": 327,
+        "found": 240,
+        "matched": 232,
+        "f1": 0.818342151675485
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_MgO_cubes_on_lacey_s2",
+      "specimen": "MgO_cubes_on_lacey",
+      "seed": 2,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 43.964,
+      "n_images": 8,
+      "details": {
+        "specimen": "MgO_cubes_on_lacey",
+        "true": 147,
+        "found": 62,
+        "matched": 54,
+        "precision": 0.871,
+        "recall": 0.3673,
+        "f1": 0.5167
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_MgO_small_cubes_s2",
+      "specimen": "MgO_small_cubes",
+      "seed": 2,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": true,
+      "seconds": 24.177,
+      "n_images": 5,
+      "details": {
+        "specimen": "MgO_small_cubes",
+        "true": 43,
+        "found": 36,
+        "matched": 30,
+        "precision": 0.8333,
+        "recall": 0.6977,
+        "f1": 0.7595
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_Ag_nanoprisms_s4",
+      "specimen": "Ag_nanoprisms",
+      "seed": 4,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          40.0,
+          120.0
+        ],
+        "aspect": [
+          1.0,
+          1.6
+        ]
+      },
+      "ok": false,
+      "seconds": 21.684,
+      "n_images": 5,
+      "details": {
+        "specimen": "Ag_nanoprisms",
+        "true": 4,
+        "found": 3,
+        "matched": 1,
+        "precision": 0.3333,
+        "recall": 0.25,
+        "f1": 0.2857
+      },
+      "error": null
+    },
+    {
+      "tag": "tr_needles_on_holey_s26",
+      "specimen": "needles_on_holey",
+      "seed": 26,
+      "is_official": false,
+      "params": {
+        "size_nm": [
+          20.0,
+          60.0
+        ],
+        "aspect": [
+          3.0,
+          50.0
+        ]
+      },
+      "ok": true,
+      "seconds": 9.179,
+      "n_images": 5,
+      "details": {
+        "specimen": "needles_on_holey",
+        "true": 1,
+        "found": 1,
+        "matched": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "error": null
+    }
+  ]
+}

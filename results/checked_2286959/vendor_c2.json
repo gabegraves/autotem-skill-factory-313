@@ -1,0 +1,572 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-17T03:35:16Z",
+  "git_sha": "c24a2a0",
+  "provenance": "MEASURED",
+  "engine": "chrome",
+  "mode": "parallel-isolated",
+  "workers": 3,
+  "fresh_twin_per_trial": true,
+  "specimen_override": null,
+  "split": "dev_seeds",
+  "splits_sha256": "49827f309eff627d5db4b67c682ec65c6c8b86b830c359a8ca30463e1edff2ce",
+  "seeds": [
+    1,
+    2,
+    4,
+    12,
+    20,
+    26
+  ],
+  "requested_tasks": [
+    "center_c2_aperture"
+  ],
+  "skills_path": "autotem/controls/control_vendor_c2.py",
+  "official_5task_score": 0.0,
+  "subset_mean_score": 0.0,
+  "tasks_passing_all_seeds": 0,
+  "sum_trial_seconds": 7.869,
+  "total_wall_seconds": 15.393,
+  "effective_parallel_speedup": 0.51,
+  "twin_startups": [
+    {
+      "engine": "chrome",
+      "port": 18064,
+      "link_port": 19064,
+      "workbench_port": 20064,
+      "boot_seconds": 2.073,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 18065,
+      "link_port": 19065,
+      "workbench_port": 20065,
+      "boot_seconds": 2.073,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 18063,
+      "link_port": 19063,
+      "workbench_port": 20063,
+      "boot_seconds": 2.076,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 18065,
+      "link_port": 19065,
+      "workbench_port": 20065,
+      "boot_seconds": 1.407,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 18063,
+      "link_port": 19063,
+      "workbench_port": 20063,
+      "boot_seconds": 1.451,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    },
+    {
+      "engine": "chrome",
+      "port": 18064,
+      "link_port": 19064,
+      "workbench_port": 20064,
+      "boot_seconds": 1.484,
+      "instrument_name": "Titan 300 (3217)",
+      "log_path": null
+    }
+  ],
+  "tasks": {
+    "center_c2_aperture": {
+      "score": 0.0,
+      "success_rate": 0.0,
+      "pass_all_seeds": false,
+      "mean_seconds": 1.311,
+      "official_mean_seconds": 1.3,
+      "compliance": {
+        "ok": true,
+        "path": "autotem/controls/control_vendor_c2.py",
+        "skill_meta": {
+          "name": "control_vendor_c2",
+          "task": "center_c2_aperture",
+          "instrument": "TEM",
+          "description": "Control baseline: invokes built-in AutoScript RunApertureCentering(C2).",
+          "parameters": {}
+        },
+        "violations": []
+      },
+      "runs": [
+        {
+          "task": "center_c2_aperture",
+          "seed": 1,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 1.498,
+          "prep_seconds": 5.157,
+          "skill_path": "autotem/controls/control_vendor_c2.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=5.6782078e-09)], message=AutoScript beam: done\n  iter 9: spread-beam offset 0.004\n  iter 8: spread-beam offset 0.005\n  iter 7: spread-beam offset 0.007\n  iter 6: spread-beam offset 0.011\n  iter 5: spread-beam offset 0.015\n  iter 4: spread-beam offset 0.021\n  iter 3: spread-beam offset 0.029)",
+            "c2_position_m": [
+              1.8246937112668465e-05,
+              -6.184293441897606e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.34131281919078893,
+            "end": 0.04605789337132871
+          },
+          "metrics_before": {
+            "defocus_nm": 1348.3430935016697,
+            "eucentricZ_um": 1.345340651110746,
+            "c2Aperture": 0.34131281919078893,
+            "beamShift": 0.020084276376175696,
+            "c2Stig": 0.029525668473215777
+          },
+          "metrics_after": {
+            "defocus_nm": 1348.337934351787,
+            "eucentricZ_um": 1.345340651110746,
+            "c2Aperture": 0.04605789337132871,
+            "beamShift": 0.00397264169409612,
+            "c2Stig": 0.029525668473215777
+          },
+          "stage_before": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 47.286,
+            "y_nm": 1801.855,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.427,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.427
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": [
+            "no_images_acquired",
+            "residual_aperture_error"
+          ],
+          "worker_id": 0,
+          "port": 18063
+        },
+        {
+          "task": "center_c2_aperture",
+          "seed": 2,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 1.626,
+          "prep_seconds": 5.104,
+          "skill_path": "autotem/controls/control_vendor_c2.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=5.8306692e-09)], message=AutoScript beam: done\n  iter 10: spread-beam offset 0.002\n  iter 9: spread-beam offset 0.005\n  iter 8: spread-beam offset 0.004\n  iter 7: spread-beam offset 0.008\n  iter 6: spread-beam offset 0.010\n  iter 5: spread-beam offset 0.016\n  iter 4: spread-beam offset 0.021)",
+            "c2_position_m": [
+              6.54177810111383e-06,
+              -6.720396227439598e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.28561809270875527,
+            "end": 0.02060715288743325
+          },
+          "metrics_before": {
+            "defocus_nm": -555.6297997520602,
+            "eucentricZ_um": -0.5526285513304173,
+            "c2Aperture": 0.28561809270875527,
+            "beamShift": 0.021209634915576314,
+            "c2Stig": 0.028129319205181674
+          },
+          "metrics_after": {
+            "defocus_nm": -555.6414867366224,
+            "eucentricZ_um": -0.5526285513304173,
+            "c2Aperture": 0.02060715288743325,
+            "beamShift": 0.008228482685548114,
+            "c2Stig": 0.028129319205181674
+          },
+          "stage_before": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -953.551,
+            "y_nm": -806.035,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.555,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.555
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": [
+            "no_images_acquired",
+            "residual_aperture_error"
+          ],
+          "worker_id": 1,
+          "port": 18064
+        },
+        {
+          "task": "center_c2_aperture",
+          "seed": 4,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 0.877,
+          "prep_seconds": 5.58,
+          "skill_path": "autotem/controls/control_vendor_c2.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=6.3541678e-10)], message=AutoScript beam: done\n  iter 3: spread-beam offset 0.001\n  iter 2: spread-beam offset 0.003\n  iter 1: spread-beam offset 0.010\nAutoScript beam: start\nAlignment level: slight (rotation centre 0.39 mrad off, beam 1893 nm per unit of intensity)\nMultiscale specimen ready (0.7 s)\nColumn stability: slight (drift, thermal relaxation, hysteresis, HT and gun drift; the column's misalignment is kept))",
+            "c2_position_m": [
+              1.6624019098478562e-05,
+              -2.7014738842511245e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.27098361721029507,
+            "end": 0.027161400578732644
+          },
+          "metrics_before": {
+            "defocus_nm": -1068.725728054373,
+            "eucentricZ_um": -1.0717339049326255,
+            "c2Aperture": 0.27098361721029507,
+            "beamShift": 0.02319818006968126,
+            "c2Stig": 0.01850995864137076
+          },
+          "metrics_after": {
+            "defocus_nm": -1068.727550970956,
+            "eucentricZ_um": -1.0717339049326255,
+            "c2Aperture": 0.027161400578732644,
+            "beamShift": 0.010769628297660686,
+            "c2Stig": 0.01850995864137076
+          },
+          "stage_before": {
+            "x_nm": 1772.224,
+            "y_nm": 45.31,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": 1772.224,
+            "y_nm": 45.31,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.809,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.809
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": [
+            "no_images_acquired",
+            "residual_aperture_error"
+          ],
+          "worker_id": 2,
+          "port": 18065
+        },
+        {
+          "task": "center_c2_aperture",
+          "seed": 12,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 1.508,
+          "prep_seconds": 3.166,
+          "skill_path": "autotem/controls/control_vendor_c2.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=5.6566068e-09)], message=AutoScript beam: done\n  iter 9: spread-beam offset 0.004\n  iter 8: spread-beam offset 0.005\n  iter 7: spread-beam offset 0.007\n  iter 6: spread-beam offset 0.010\n  iter 5: spread-beam offset 0.015\n  iter 4: spread-beam offset 0.020\n  iter 3: spread-beam offset 0.028)",
+            "c2_position_m": [
+              1.813104754458421e-05,
+              -7.826093752959519e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.3534370452933944,
+            "end": 0.04496101714064694
+          },
+          "metrics_before": {
+            "defocus_nm": -1109.8251804261542,
+            "eucentricZ_um": -1.112822168204002,
+            "c2Aperture": 0.3534370452933944,
+            "beamShift": 0.016525584592251105,
+            "c2Stig": 0.01729157384019345
+          },
+          "metrics_after": {
+            "defocus_nm": -1109.8403208203438,
+            "eucentricZ_um": -1.112822168204002,
+            "c2Aperture": 0.04496101714064694,
+            "beamShift": 0.007644319560290243,
+            "c2Stig": 0.01729157384019345
+          },
+          "stage_before": {
+            "x_nm": -996.702,
+            "y_nm": 1787.012,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -996.702,
+            "y_nm": 1787.012,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.442,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.442
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": [
+            "no_images_acquired",
+            "residual_aperture_error"
+          ],
+          "worker_id": 2,
+          "port": 18065
+        },
+        {
+          "task": "center_c2_aperture",
+          "seed": 20,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 0.945,
+          "prep_seconds": 3.191,
+          "skill_path": "autotem/controls/control_vendor_c2.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=2.3887348e-09)], message=AutoScript beam: done\n  iter 3: spread-beam offset 0.000\n  iter 2: spread-beam offset 0.003\n  iter 1: spread-beam offset 0.013\nAutoScript beam: start\nMultiscale specimen ready (0.8 s)\nAlignment level: slight (rotation centre 0.26 mrad off, beam 2497 nm per unit of intensity)\nSpecimen holder inserted: column pumping down)",
+            "c2_position_m": [
+              1.0184875479062558e-05,
+              1.484412680255547e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.35744958141120153,
+            "end": 0.027236090768723582
+          },
+          "metrics_before": {
+            "defocus_nm": 1311.51162162905,
+            "eucentricZ_um": 1.3145134013844653,
+            "c2Aperture": 0.35744958141120153,
+            "beamShift": 0.021402411953662527,
+            "c2Stig": 0.021411390529247
+          },
+          "metrics_after": {
+            "defocus_nm": 1311.5168921849847,
+            "eucentricZ_um": 1.3145134013844653,
+            "c2Aperture": 0.027236090768723582,
+            "beamShift": 0.008120420089409122,
+            "c2Stig": 0.021411390529247
+          },
+          "stage_before": {
+            "x_nm": -879.696,
+            "y_nm": -155.413,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -879.696,
+            "y_nm": -155.413,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 0.872,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 0.872
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": [
+            "no_images_acquired",
+            "residual_aperture_error"
+          ],
+          "worker_id": 0,
+          "port": 18063
+        },
+        {
+          "task": "center_c2_aperture",
+          "seed": 26,
+          "specimen": "Au_on_holey_carbon",
+          "ok": false,
+          "seconds": 1.415,
+          "prep_seconds": 3.158,
+          "skill_path": "autotem/controls/control_vendor_c2.py",
+          "source_sha256_12": "6bcf60deb58b",
+          "params": {},
+          "returned": {
+            "vendor_result": "RunApertureCenteringResults(quality=Good, off_center_distances=[CenteringResult(name=C2, off_center_distance=1.3343672e-08)], message=AutoScript beam: done\n  iter 8: spread-beam offset 0.003\n  iter 7: spread-beam offset 0.010\n  iter 6: spread-beam offset 0.009\n  iter 5: spread-beam offset 0.016\n  iter 4: spread-beam offset 0.019\n  iter 3: spread-beam offset 0.031\n  iter 2: spread-beam offset 0.040)",
+            "c2_position_m": [
+              1.810491112516531e-05,
+              -5.396595712033892e-06
+            ]
+          },
+          "error": null,
+          "traceback_tail": null,
+          "check_error": null,
+          "check_details": {
+            "start": 0.3373321172432044,
+            "end": 0.04989555869561251
+          },
+          "metrics_before": {
+            "defocus_nm": -1222.919177131093,
+            "eucentricZ_um": -1.2199232808547094,
+            "c2Aperture": 0.3373321172432044,
+            "beamShift": 0.018870525447651745,
+            "c2Stig": 0.027334015873493628
+          },
+          "metrics_after": {
+            "defocus_nm": -1222.9318323132684,
+            "eucentricZ_um": -1.2199232808547094,
+            "c2Aperture": 0.04989555869561251,
+            "beamShift": 0.009567977634373816,
+            "c2Stig": 0.027334015873493628
+          },
+          "stage_before": {
+            "x_nm": -33.604,
+            "y_nm": -1062.402,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "stage_after": {
+            "x_nm": -33.604,
+            "y_nm": -1062.402,
+            "z_um": 0.0,
+            "a_deg": 0.0,
+            "b_deg": null
+          },
+          "trace_summary": {
+            "n_calls": 1,
+            "n_images": 0,
+            "images": [],
+            "calls_head": [
+              {
+                "t_s": 1.345,
+                "op": "call",
+                "path": "m.auto_functions.run_aperture_centering",
+                "args": [
+                  "RunApertureCenteringSettings(aperture_mechanism_type=C2, check_only_mode=False)"
+                ],
+                "kwargs": {},
+                "elapsed_s": 1.344
+              }
+            ],
+            "calls_tail": []
+          },
+          "failure_tags": [
+            "no_images_acquired",
+            "residual_aperture_error"
+          ],
+          "worker_id": 1,
+          "port": 18064
+        }
+      ]
+    }
+  }
+}

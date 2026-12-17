@@ -1,0 +1,521 @@
+{
+  "timestamp_utc": "2026-12-16T03:00:55Z",
+  "provenance": "MEASURED",
+  "split": "dev_seeds",
+  "default_calibration_on": {
+    "engine": "chrome",
+    "calibration_off": false,
+    "seeds": [
+      1,
+      2,
+      4,
+      12,
+      20,
+      26
+    ],
+    "oracle_pass_rate": 0.0,
+    "oracle_passed": 0,
+    "oracle_total": 6,
+    "oracle_mean_f1": 0.00834,
+    "runs": [
+      {
+        "seed": 1,
+        "params": {
+          "size_nm": [
+            10.0,
+            30.0
+          ],
+          "aspect": [
+            3.0,
+            50.0
+          ]
+        },
+        "stage_nm": [
+          47.29,
+          1801.85
+        ],
+        "view_origin_nm": [
+          107.21,
+          1555.65
+        ],
+        "hidden_offset_nm": [
+          59.92,
+          -246.21
+        ],
+        "hidden_offset_dist_nm": 253.4,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 209,
+          "found": 209,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 209,
+          "found": 209,
+          "matched": 209,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 2,
+        "params": {
+          "size_nm": [
+            20.0,
+            60.0
+          ],
+          "aspect": [
+            1.0,
+            1.6
+          ]
+        },
+        "stage_nm": [
+          -953.55,
+          -796.12
+        ],
+        "view_origin_nm": [
+          -710.18,
+          -513.45
+        ],
+        "hidden_offset_nm": [
+          243.37,
+          282.67
+        ],
+        "hidden_offset_dist_nm": 373.0,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 437,
+          "found": 437,
+          "matched": 8,
+          "f1": 0.018306636155606407
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 437,
+          "found": 437,
+          "matched": 437,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 4,
+        "params": {
+          "size_nm": [
+            40.0,
+            120.0
+          ],
+          "aspect": [
+            1.0,
+            1.6
+          ]
+        },
+        "stage_nm": [
+          1758.83,
+          34.23
+        ],
+        "view_origin_nm": [
+          1384.75,
+          122.21
+        ],
+        "hidden_offset_nm": [
+          -374.08,
+          87.98
+        ],
+        "hidden_offset_dist_nm": 384.28,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 150,
+          "found": 150,
+          "matched": 2,
+          "f1": 0.013333333333333336
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 150,
+          "found": 150,
+          "matched": 150,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 12,
+        "params": {
+          "size_nm": [
+            10.0,
+            30.0
+          ],
+          "aspect": [
+            1.0,
+            1.6
+          ]
+        },
+        "stage_nm": [
+          -987.24,
+          1787.01
+        ],
+        "view_origin_nm": [
+          -1019.01,
+          1341.58
+        ],
+        "hidden_offset_nm": [
+          -31.77,
+          -445.43
+        ],
+        "hidden_offset_dist_nm": 446.56,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 284,
+          "found": 284,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 284,
+          "found": 284,
+          "matched": 284,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 20,
+        "params": {
+          "size_nm": [
+            40.0,
+            120.0
+          ],
+          "aspect": [
+            3.0,
+            50.0
+          ]
+        },
+        "stage_nm": [
+          -896.25,
+          -144.73
+        ],
+        "view_origin_nm": [
+          -936.34,
+          -96.33
+        ],
+        "hidden_offset_nm": [
+          -40.09,
+          48.4
+        ],
+        "hidden_offset_dist_nm": 62.84,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 37,
+          "found": 37,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 37,
+          "found": 37,
+          "matched": 37,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 26,
+        "params": {
+          "size_nm": [
+            20.0,
+            60.0
+          ],
+          "aspect": [
+            3.0,
+            50.0
+          ]
+        },
+        "stage_nm": [
+          -33.6,
+          -1062.4
+        ],
+        "view_origin_nm": [
+          -295.09,
+          -960.45
+        ],
+        "hidden_offset_nm": [
+          -261.49,
+          101.95
+        ],
+        "hidden_offset_dist_nm": 280.66,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 326,
+          "found": 326,
+          "matched": 6,
+          "f1": 0.018404907975460124
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 326,
+          "found": 326,
+          "matched": 326,
+          "f1": 1.0
+        }
+      }
+    ]
+  },
+  "calibration_off": {
+    "engine": "chrome",
+    "calibration_off": true,
+    "seeds": [
+      1,
+      2,
+      4,
+      12,
+      20,
+      26
+    ],
+    "oracle_pass_rate": 0.0,
+    "oracle_passed": 0,
+    "oracle_total": 6,
+    "oracle_mean_f1": 0.00686,
+    "runs": [
+      {
+        "seed": 1,
+        "params": {
+          "size_nm": [
+            10.0,
+            30.0
+          ],
+          "aspect": [
+            3.0,
+            50.0
+          ]
+        },
+        "stage_nm": [
+          47.29,
+          1801.85
+        ],
+        "view_origin_nm": [
+          160.07,
+          1840.23
+        ],
+        "hidden_offset_nm": [
+          112.78,
+          38.37
+        ],
+        "hidden_offset_dist_nm": 119.13,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 209,
+          "found": 209,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 209,
+          "found": 209,
+          "matched": 209,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 2,
+        "params": {
+          "size_nm": [
+            20.0,
+            60.0
+          ],
+          "aspect": [
+            1.0,
+            1.6
+          ]
+        },
+        "stage_nm": [
+          -953.55,
+          -806.04
+        ],
+        "view_origin_nm": [
+          -840.95,
+          -767.13
+        ],
+        "hidden_offset_nm": [
+          112.6,
+          38.91
+        ],
+        "hidden_offset_dist_nm": 119.13,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 437,
+          "found": 437,
+          "matched": 8,
+          "f1": 0.018306636155606407
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 437,
+          "found": 437,
+          "matched": 437,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 4,
+        "params": {
+          "size_nm": [
+            40.0,
+            120.0
+          ],
+          "aspect": [
+            1.0,
+            1.6
+          ]
+        },
+        "stage_nm": [
+          1772.22,
+          45.31
+        ],
+        "view_origin_nm": [
+          1884.62,
+          83.79
+        ],
+        "hidden_offset_nm": [
+          112.4,
+          38.48
+        ],
+        "hidden_offset_dist_nm": 118.8,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 151,
+          "found": 151,
+          "matched": 1,
+          "f1": 0.006622516556291391
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 151,
+          "found": 151,
+          "matched": 151,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 12,
+        "params": {
+          "size_nm": [
+            10.0,
+            30.0
+          ],
+          "aspect": [
+            1.0,
+            1.6
+          ]
+        },
+        "stage_nm": [
+          -996.7,
+          1787.01
+        ],
+        "view_origin_nm": [
+          -883.94,
+          1825.67
+        ],
+        "hidden_offset_nm": [
+          112.76,
+          38.66
+        ],
+        "hidden_offset_dist_nm": 119.2,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 284,
+          "found": 284,
+          "matched": 2,
+          "f1": 0.007042253521126761
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 284,
+          "found": 284,
+          "matched": 284,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 20,
+        "params": {
+          "size_nm": [
+            40.0,
+            120.0
+          ],
+          "aspect": [
+            3.0,
+            50.0
+          ]
+        },
+        "stage_nm": [
+          -879.7,
+          -155.41
+        ],
+        "view_origin_nm": [
+          -767.39,
+          -116.53
+        ],
+        "hidden_offset_nm": [
+          112.31,
+          38.88
+        ],
+        "hidden_offset_dist_nm": 118.85,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 37,
+          "found": 37,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 37,
+          "found": 37,
+          "matched": 37,
+          "f1": 1.0
+        }
+      },
+      {
+        "seed": 26,
+        "params": {
+          "size_nm": [
+            20.0,
+            60.0
+          ],
+          "aspect": [
+            3.0,
+            50.0
+          ]
+        },
+        "stage_nm": [
+          -33.6,
+          -1062.4
+        ],
+        "view_origin_nm": [
+          78.71,
+          -1024.0
+        ],
+        "hidden_offset_nm": [
+          112.31,
+          38.41
+        ],
+        "hidden_offset_dist_nm": 118.7,
+        "oracle_without_hidden_offset": {
+          "ok": false,
+          "true": 326,
+          "found": 326,
+          "matched": 3,
+          "f1": 0.009202453987730062
+        },
+        "oracle_with_hidden_offset": {
+          "ok": true,
+          "true": 326,
+          "found": 326,
+          "matched": 326,
+          "f1": 1.0
+        }
+      }
+    ]
+  }
+}

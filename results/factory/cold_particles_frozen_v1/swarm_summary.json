@@ -1,0 +1,41 @@
+[
+  {
+    "task": "raster_count",
+    "git_sha": "3343d6a",
+    "best_attempt_id": "raster_count_r2",
+    "best_dev_score": 0.77002,
+    "val_summary": {
+      "attempt_id": "raster_count_r2",
+      "val_score": 0.74414,
+      "val_pass_rate": 1.0,
+      "val_mean_seconds": 103.156,
+      "val_pass_all": true,
+      "val_receipt": "results/factory/cold_particles_frozen_v1/raster_count/raster_count_r2_val.json"
+    },
+    "promoted_path": "skills/raster_count.py",
+    "total_llm_calls": 2,
+    "total_specialist_calls": 4,
+    "total_input_tokens": 155583,
+    "total_output_tokens": 56946,
+    "total_twin_seconds": 441.511,
+    "log_path": "results/factory/cold_particles_frozen_v1/raster_count/factory_log.jsonl",
+    "pareto_path": "results/factory/cold_particles_frozen_v1/raster_count/pareto_archive.json",
+    "experience_bank_path": "protocol/experience_notes.json"
+  },
+  {
+    "task": "find_particles",
+    "git_sha": "3343d6a",
+    "best_attempt_id": null,
+    "best_dev_score": null,
+    "val_summary": null,
+    "promoted_path": null,
+    "total_llm_calls": 3,
+    "total_specialist_calls": 6,
+    "total_input_tokens": 9560498,
+    "total_output_tokens": 91017,
+    "total_twin_seconds": 356.472,
+    "log_path": "results/factory/cold_particles_frozen_v1/find_particles/factory_log.jsonl",
+    "pareto_path": "results/factory/cold_particles_frozen_v1/find_particles/pareto_archive.json",
+    "experience_bank_path": "protocol/experience_notes.json"
+  }
+]

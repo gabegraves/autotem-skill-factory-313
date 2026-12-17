@@ -1,0 +1,17 @@
+{
+  "task": "raster_count",
+  "dev_score": 0.77002,
+  "dev_mean_seconds": 89.622,
+  "passed_all_dev": true,
+  "val_summary": {
+    "attempt_id": "raster_count_r2",
+    "val_score": 0.74414,
+    "val_pass_rate": 1.0,
+    "val_mean_seconds": 103.156,
+    "val_pass_all": true,
+    "val_receipt": "results/factory/cold_particles_frozen_v1/raster_count/raster_count_r2_val.json"
+  },
+  "attempt_id": "raster_count_r2",
+  "git_sha": "3343d6a",
+  "timestamp_utc": "2026-12-16T01:44:38Z"
+}
