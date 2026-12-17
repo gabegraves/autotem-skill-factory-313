@@ -28,7 +28,9 @@ COPY vendor/MLM3_Challenges/mlm3/__init__.py vendor/MLM3_Challenges/mlm3/edmore.
      vendor/MLM3_Challenges/mlm3/skills.py vendor/MLM3_Challenges/mlm3/
 COPY autotem/__init__.py autotem/paths.py autotem/compliance.py autotem/diagnostics.py \
      autotem/twin_manager.py autotem/evaluator.py autotem/parallel.py autotem/
-RUN chmod -R a-w autotem vendor
+# EDMORE checks its exit-wave library even for ordinary camera images.
+# A clean checkout has no empty directories. Create it before removing write access.
+RUN mkdir -p vendor/EDMORE/vendor/talos-twin/exitwaves && chmod -R a-w autotem vendor
 
 ENV PYTHONPATH=/opt/autotem \
     PATH="/opt/autotem/.venv/bin:${PATH}" \
