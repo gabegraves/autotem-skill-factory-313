@@ -1,6 +1,6 @@
 # AutoTEM repairs microscope procedures by changing what they measure
 
-Gabe Graves and Chloe Isabella Tsang
+Gabe Graves (Trained Matter) and Chloe Isabella Tsang (University of Southern California)
 
 Microscopy Hackathon 3, Challenge 3.13, HU Berlin site
 

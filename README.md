@@ -1,6 +1,6 @@
 # AutoTEM
 
-Gabe Graves and Chloe Isabella Tsang · Microscopy Hackathon 3 · [Challenge 3.13](https://github.com/christophys/MLM3_Challenges/tree/e87da644bd550933a3cc0ddb9ec11f6263c3587f/skill_factory), HU Berlin site
+Gabe Graves (Trained Matter) and Chloe Isabella Tsang (University of Southern California) · Microscopy Hackathon 3 · [Challenge 3.13](https://github.com/christophys/MLM3_Challenges/tree/e87da644bd550933a3cc0ddb9ec11f6263c3587f/skill_factory), HU Berlin site
 
 [Two-minute film](docs/autotem.mp4) · [Paper](docs/one_page_writeup.pdf) · [Five Python procedures](skills/) · [Model comparison](docs/harbor_comparison.md) · [Development logs](docs/per_task_development_logs.md) · [Contributions](DISCLOSURE.md)
 
