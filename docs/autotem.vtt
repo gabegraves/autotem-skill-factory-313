@@ -1,98 +1,101 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:05.980
-Hi, I'm Gabe Graves from Trained Matter, and this is work with Chloe Isabella Tsang at the University of Southern California.
+00:00:00.400 --> 00:00:01.958
+Hi, I'm Gabe Graves from Trained Matter.
 
-00:00:07.040 --> 00:00:12.380
+00:00:02.138 --> 00:00:05.698
+This is work with Chloe Isabella Tsang at the University of Southern California.
+
+00:00:06.058 --> 00:00:11.778
 Before an electron microscope can image anything, someone has to align it, and those procedures are written by hand.
 
-00:00:13.033 --> 00:00:16.173
+00:00:12.433 --> 00:00:15.573
 Could a language model write them, so they then run without it?
 
-00:00:17.053 --> 00:00:18.133
+00:00:16.453 --> 00:00:17.533
 Here's the difficulty.
 
-00:00:18.553 --> 00:00:25.253
+00:00:17.953 --> 00:00:24.653
 This simulated microscope's own aperture routine reports "Good", with the error still over four times the limit.
 
-00:00:25.900 --> 00:00:30.800
+00:00:25.300 --> 00:00:30.200
 That's the C2 aperture, a small hole that selects the part of the beam reaching the specimen.
 
-00:00:31.667 --> 00:00:32.688
+00:00:31.067 --> 00:00:32.088
 AutoTEM is our factory.
 
-00:00:32.888 --> 00:00:38.268
+00:00:32.288 --> 00:00:37.668
 A model drafts a Python procedure, the EDMORE simulator tests it, and each failure goes back with the measured error.
 
-00:00:38.933 --> 00:00:42.473
+00:00:38.333 --> 00:00:41.873
 The obvious signal is how the beam moves as its intensity changes.
 
-00:00:42.853 --> 00:00:46.833
+00:00:42.253 --> 00:00:46.233
 On an earlier simulator, we held the aperture fixed and shifted the beam.
 
-00:00:47.533 --> 00:00:50.513
+00:00:46.933 --> 00:00:49.913
 The motion fell below a pixel, with the aperture still off centre.
 
-00:00:50.773 --> 00:00:52.953
+00:00:50.173 --> 00:00:52.353
 Those frames are as dark as with the beam off.
 
-00:00:53.173 --> 00:00:54.673
+00:00:52.573 --> 00:00:54.073
 That's the centre of camera noise.
 
-00:00:55.400 --> 00:01:00.060
+00:00:54.800 --> 00:00:59.460
 The factory's first repair trusted that kind of signal, called the alignment reliable, and failed.
 
-00:01:00.700 --> 00:01:03.940
+00:01:00.100 --> 00:01:03.340
 The second changed the measurement: beam position at two camera lengths.
 
-00:01:04.080 --> 00:01:05.900
+00:01:03.480 --> 00:01:05.300
 It passed all six development starts.
 
-00:01:06.700 --> 00:01:11.500
+00:01:06.100 --> 00:01:10.900
 A tilted beam lands further out at the longer camera length, while a fixed image shift stays put.
 
-00:01:11.520 --> 00:01:13.100
+00:01:10.920 --> 00:01:12.500
 That separates the two.
 
-00:01:13.833 --> 00:01:17.353
+00:01:13.233 --> 00:01:16.753
 Here's the finished skill, with no language model and no network.
 
-00:01:18.113 --> 00:01:23.633
+00:01:17.513 --> 00:01:23.033
 Seven camera frames, the last two before and after a known aperture move, then one correction.
 
-00:01:25.233 --> 00:01:29.113
+00:01:24.633 --> 00:01:28.513
 On six matched starts, the built-in routine said "Good" and missed tolerance every time.
 
-00:01:29.233 --> 00:01:30.653
+00:01:28.633 --> 00:01:30.053
 Our skill passed all six.
 
-00:01:31.367 --> 00:01:32.147
+00:01:30.767 --> 00:01:31.547
 The loop has limits.
 
-00:01:32.327 --> 00:01:39.667
+00:01:31.727 --> 00:01:39.067
 It developed or improved four of our five skills, but particle location, here marking a zinc oxide rod, failed six repairs.
 
-00:01:39.907 --> 00:01:40.987
+00:01:39.307 --> 00:01:40.387
 We built it separately.
 
-00:01:41.767 --> 00:01:46.226
+00:01:41.167 --> 00:01:45.626
 On two more powder mixtures, passes doubled, from six to twelve of twenty-four.
 
-00:01:46.246 --> 00:01:48.446
+00:01:45.646 --> 00:01:47.846
 But every gain was on eight nanometre carbon film.
 
-00:01:48.926 --> 00:01:52.346
+00:01:48.326 --> 00:01:51.746
 On forty nanometres, both versions passed two of twelve.
 
-00:01:53.367 --> 00:01:59.087
+00:01:52.767 --> 00:01:58.487
 On the organizers' updated grader, all thirty local checks passed in both runs, on starts reused in development.
 
-00:01:59.787 --> 00:02:01.467
+00:01:59.187 --> 00:02:00.867
 Unseen seeds are the real test.
 
-00:02:02.300 --> 00:02:03.480
+00:02:01.700 --> 00:02:02.880
 Everything here is simulation.
 
-00:02:03.900 --> 00:02:08.460
+00:02:03.300 --> 00:02:07.860
 On a real microscope, we'd first add an independent image after the final move.
 

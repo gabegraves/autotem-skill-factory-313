@@ -10,19 +10,19 @@ All microscope images come from the EDMORE simulator. The film uses synthetic na
 
 On development start 1, the [built-in routine](../results/checked_2286959/vendor_c2.json) reported `quality=Good`. Its normalized aperture error fell from 0.34131 to 0.04606, still above the 0.01 limit. The drawing shows how the second condenser aperture (C2) selects part of the beam. The drawing is schematic.
 
-> Hi, I'm Gabe Graves from Trained Matter, and this is work with Chloe Isabella Tsang at the University of Southern California. Before an electron microscope can image anything, someone has to align it, and those procedures are written by hand.
+> Hi, I'm Gabe Graves from Trained Matter. This is work with Chloe Isabella Tsang at the University of Southern California. Before an electron microscope can image anything, someone has to align it, and those procedures are written by hand.
 
 > Could a language model write them, so they then run without it? Here's the difficulty. This simulated microscope's own aperture routine reports "Good", with the error still over four times the limit.
 
 > That's the C2 aperture, a small hole that selects the part of the beam reaching the specimen.
 
-## 0:32 · How the factory tests a repair
+## 0:31 · How the factory tests a repair
 
 The numbered excerpts come from [the factory](../autotem/factory.py). AutoTEM checks the generated Python for forbidden calls, then tests it on two simulated starting states. If both pass, it tests the remaining four. After a failure, the model receives the code, the measured errors and available image analysis.
 
 > AutoTEM is our factory. A model drafts a Python procedure, the EDMORE simulator tests it, and each failure goes back with the measured error.
 
-## 0:39 · Measuring the center of camera noise
+## 0:38 · Measuring the center of camera noise
 
 With the aperture fixed on an earlier simulator, the [original experiment](../results/diagnostics/c2_observable_sweep_20261215T220434Z/raw_trials.json) measured the distance between image centers at two intensities. Shifting the beam 20 µm reduced that distance from 26.61 to 0.39 pixels. The normalized aperture error stayed at 0.551.
 
@@ -40,13 +40,13 @@ In the [recorded repair loop](../results/factory/factory_v2_c2_3role/center_c2_a
 
 > The second changed the measurement: beam position at two camera lengths. It passed all six development starts.
 
-## 1:07 · Separating tilt from image shift
+## 1:06 · Separating tilt from image shift
 
 The first five frames establish a beam reference in TEM diffraction. The first two use the same crop and separate contrast scales. At camera lengths of 235 and 1,150 mm the fitted horizontal positions were −2.77 and +4.57 pixels relative to the detector center. The schematic explains why changing camera length reveals the tilt contribution. Its vertical scale is illustrative.
 
 > A tilted beam lands further out at the longer camera length, while a fixed image shift stays put. That separates the two.
 
-## 1:14 · Seven images and one calibration move
+## 1:13 · Seven images and one calibration move
 
 The recording shows the [finished procedure](../skills/center_c2_aperture.py) on a fresh Chrome simulation at development start 1. We cut the wait for simulator startup. The camera sequence plays at its original speed. The procedure switches to STEM diffraction to image the C2 aperture. Frame 6 shows the aperture before a known 14 µm move and frame 7 shows it afterward. The disk displacement calibrates the final correction. The procedure makes that correction without taking another image. The independent grader measured a final normalized error of 0.000290 in this run.
 
@@ -68,7 +68,7 @@ The [development logs](per_task_development_logs.md) record revisions for autofo
 
 > The loop has limits. It developed or improved four of our five skills, but particle location, here marking a zinc oxide rod, failed six repairs. We built it separately.
 
-## 1:42 · Where the gains stopped
+## 1:41 · Where the gains stopped
 
 On [one additional powder](../results/mixture_study/alignment/layout_11.json) and [a second](../results/mixture_study/alignment/layout_64.json), we tested three queries twice for each film thickness. A pass required F₁ of at least 0.60. The revised locator passed 12 of 24 checks, up from 6. On 8 nm carbon, passes rose from 4 to 10 of 12. On 40 nm carbon both versions passed only 2 of 12.
 
