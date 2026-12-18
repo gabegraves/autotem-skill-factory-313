@@ -2,6 +2,8 @@
 
 Gabe Graves (Trained Matter) and Chloe Isabella Tsang (University of Southern California) · Microscopy Hackathon 3 · [Challenge 3.13](https://github.com/christophys/MLM3_Challenges/tree/e87da644bd550933a3cc0ddb9ec11f6263c3587f/skill_factory), HU Berlin site
 
+[![Watch the two-minute film](docs/poster.jpg)](docs/autotem.mp4)
+
 [Two-minute film](docs/autotem.mp4) · [Paper](docs/one_page_writeup.pdf) · [Five Python procedures](skills/) · [Model comparison](docs/harbor_comparison.md) · [Development logs](docs/per_task_development_logs.md) · [Contributions](DISCLOSURE.md)
 
 The built-in alignment routine reported “Good” on six starts of a simulated transmission electron microscope. It brought the aperture closer to the center each time, but all six errors still exceeded the 0.01 limit. AutoTEM passed all six checks from the same starting conditions.
