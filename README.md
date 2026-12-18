@@ -77,7 +77,7 @@ Read [the results of every attempt](docs/harbor_comparison.md), [the per-start t
 
 **Gabe Graves** led the factory and evaluation design, incorporated Chloe's findings and ran the height, localization, stitching and transfer experiments with the coding agents. He designed the Harbor comparison and coordinated the final integration.
 
-**AI assistance.** GPT-6.3 Astra drafted and revised code. Gemini 4 Neon interpreted images and tested alternative algorithms. Claude Opus 5.5 and Fable 5.2 analyzed failures. Chloe used GPT-6 Luna in the autofocus experiments. The final two-image autofocus method came from a later optimization pass. [Contributions, changes to the grader, writing and narration](DISCLOSURE.md) are documented separately.
+**Factory models.** GPT-6.3 Astra drafted and revised skills. Gemini 4 Neon interpreted images and tested alternative algorithms. Claude Opus 5.5 and Fable 5.2 analyzed failures. Chloe used GPT-6 Luna in the autofocus experiments. The final two-image autofocus method came from a later optimization pass. [Contributions and grader changes](DISCLOSURE.md) are documented separately.
 
 ## What development cost
 

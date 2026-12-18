@@ -4,7 +4,7 @@ Gabe Graves (Trained Matter) and Chloe Isabella Tsang (University of Southern Ca
 
 [Film](autotem.mp4) · [Captions](autotem.vtt) · [One-page paper](one_page_writeup.pdf) · [Disclosure](../DISCLOSURE.md)
 
-All microscope images come from the EDMORE simulator. The film uses synthetic narration. Quoted text below follows the audio. In the recorded viewer the code-generator field shows the role, “Language model”. The [disclosure](../DISCLOSURE.md) names the models.
+All microscope images come from the EDMORE simulator. Quoted text below follows the audio. In the recorded viewer the code-generator field shows the role, “Language model”. The [disclosure](../DISCLOSURE.md) names the models.
 
 ## 0:00 · When “Good” misses the tolerance
 
