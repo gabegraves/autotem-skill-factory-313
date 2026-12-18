@@ -12,116 +12,125 @@ In this case, the aperture error
 00:00:09.200 --> 00:00:11.673
 was over four times the limit.
 
-00:00:12.033 --> 00:00:13.513
+00:00:11.933 --> 00:00:13.413
 The aperture is a small hole
 
-00:00:13.513 --> 00:00:16.964
+00:00:13.413 --> 00:00:16.864
 that selects part of the electron beam.
 
-00:00:17.200 --> 00:00:19.320
+00:00:17.033 --> 00:00:19.153
 In our project, AutoTEM,
 
-00:00:19.320 --> 00:00:22.340
+00:00:19.153 --> 00:00:22.173
 we let a language model write Python procedures
 
-00:00:22.340 --> 00:00:26.383
+00:00:22.173 --> 00:00:26.216
 and try them out on a simulated electron microscope.
 
-00:00:26.767 --> 00:00:29.587
-We tried Chloe's test on an old simulator.
+00:00:26.433 --> 00:00:29.233
+We tried this with an earlier simulator.
 
-00:00:29.587 --> 00:00:32.507
-We held the aperture still and moved the beam sideways
+00:00:29.233 --> 00:00:30.653
+We kept the aperture fixed
 
-00:00:32.507 --> 00:00:34.387
-to see what happens to the centre
+00:00:30.653 --> 00:00:33.443
+and moved the beam sideways.
 
-00:00:34.387 --> 00:00:36.620
-when you change the brightness.
-
-00:00:36.833 --> 00:00:38.773
+00:00:33.633 --> 00:00:35.573
 The two pictures shown have centres
 
-00:00:38.773 --> 00:00:40.693
+00:00:35.573 --> 00:00:37.493
 separated by less than a pixel
 
-00:00:40.693 --> 00:00:44.686
+00:00:37.493 --> 00:00:41.486
 and are equally dark as with the beam off.
 
-00:00:45.067 --> 00:00:46.427
+00:00:41.767 --> 00:00:43.127
 The first repair failed.
 
-00:00:46.427 --> 00:00:49.407
+00:00:43.127 --> 00:00:46.107
 The software forwards the incorrect code,
 
-00:00:49.407 --> 00:00:51.247
+00:00:46.107 --> 00:00:47.947
 error size, and image analysis
 
-00:00:51.247 --> 00:00:53.704
+00:00:47.947 --> 00:00:50.404
 to the model again for another try.
 
-00:00:53.967 --> 00:00:55.827
+00:00:50.567 --> 00:00:52.427
 We instead measured the beam position
 
-00:00:55.827 --> 00:00:57.387
+00:00:52.427 --> 00:00:53.987
 at two camera lengths,
 
-00:00:57.387 --> 00:00:59.831
+00:00:53.987 --> 00:00:56.431
 and all six checks passed.
 
-00:01:00.033 --> 00:01:01.313
+00:00:56.600 --> 00:00:57.880
 You can see from the plot
 
-00:01:01.313 --> 00:01:03.373
+00:00:57.880 --> 00:00:59.940
 that at the longer camera length
 
-00:01:03.373 --> 00:01:06.193
+00:00:59.940 --> 00:01:02.760
 the tilted beam will drift further on the detector
 
-00:01:06.193 --> 00:01:09.697
+00:01:02.760 --> 00:01:06.264
 and that the fixed image shift stays the same.
 
-00:01:09.933 --> 00:01:13.053
+00:01:06.433 --> 00:01:09.553
 Then we run the procedure without the language model.
 
-00:01:13.053 --> 00:01:16.393
+00:01:09.553 --> 00:01:12.893
 We use a sequence of seven camera images
 
-00:01:16.393 --> 00:01:19.549
+00:01:12.893 --> 00:01:16.049
 and the procedure moves the aperture.
 
-00:01:19.867 --> 00:01:24.010
+00:01:16.267 --> 00:01:20.410
 We deliberately displace the aperture by a known distance.
 
-00:01:24.400 --> 00:01:28.270
+00:01:20.700 --> 00:01:24.570
 The built-in routine missed the tolerance every time.
 
-00:01:28.270 --> 00:01:30.799
+00:01:24.570 --> 00:01:27.099
 Our procedure passed all six.
 
-00:01:31.033 --> 00:01:34.953
-We had four models attempt five problems, three times each.
-
-00:01:34.953 --> 00:01:37.733
-Each model had to write code from scratch.
-
-00:01:37.733 --> 00:01:39.373
-Out of sixty attempts,
-
-00:01:39.373 --> 00:01:42.376
-thirty eight passed all six tests.
-
-00:01:42.667 --> 00:01:46.977
+00:01:27.267 --> 00:01:31.577
 The factory loop developed or improved four of five procedures.
 
-00:01:46.977 --> 00:01:49.427
+00:01:31.577 --> 00:01:34.027
 We implemented the particle locator separately,
 
-00:01:49.427 --> 00:01:52.042
+00:01:34.027 --> 00:01:36.642
 after six failed repairs.
 
-00:01:52.300 --> 00:01:54.540
+00:01:36.833 --> 00:01:38.473
+The yellow marks are the tips
+
+00:01:38.473 --> 00:01:40.634
+and center of the rod.
+
+00:01:40.800 --> 00:01:41.880
+We ran the locator
+
+00:01:41.880 --> 00:01:44.381
+on two other powder mixtures.
+
+00:01:44.567 --> 00:01:46.107
+All six additional successes
+
+00:01:46.107 --> 00:01:48.447
+were on eight nanometer carbon.
+
+00:01:48.447 --> 00:01:50.187
+For forty nanometer carbon,
+
+00:01:50.187 --> 00:01:53.095
+both versions passed two out of twelve.
+
+00:01:53.267 --> 00:01:55.507
 The organizers updated the grader.
 
-00:01:54.540 --> 00:01:57.460
+00:01:55.507 --> 00:01:58.427
 All 30 checks passed in both runs.

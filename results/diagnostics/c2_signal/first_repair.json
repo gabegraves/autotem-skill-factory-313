@@ -1,0 +1,35 @@
+{
+  "experiment": "Diagnostic replay of the first repair. The two earlier development starts use fresh camera noise.",
+  "source": "results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r1.py",
+  "sha256": "13c687ac5717a325fce866cab80091400f1e84fae8388140327740dfbf083a3e",
+  "engine": "python",
+  "mode": "parallel-isolated",
+  "EDMORE": "82263a15a1d7be477c970e7fa24680b154ec2aea",
+  "MLM3_Challenges": "7043f1dde98d5efa0c4d75bc4a541c51acc56750",
+  "reproduction": "Use the two historical source directories prepared in the adjacent README, then run the command from the repository root. Fresh camera noise changes the last digits.",
+  "command": "EDMORE=\"$h/edmore\" MLM3_CHALLENGES=\"$h/mlm\" .venv/bin/python -m autotem.parallel --skills results/factory/factory_v2_c2_3role/center_c2_aperture/center_c2_aperture_r1.py --tasks center_c2_aperture --engine python --workers 2 --seeds 1 2 --out results/tmp/first_repair.json",
+  "error_scale_um": 20,
+  "pass_below": 0.01,
+  "runs": [
+    {
+      "seed": 1,
+      "frames": 22,
+      "initial_wobble_px": 31.785897584447472,
+      "final_wobble_px": 0.06617785966523294,
+      "reliable": true,
+      "initial_error": 0.5505067490929213,
+      "final_error": 0.29140205636854793,
+      "ok": false
+    },
+    {
+      "seed": 2,
+      "frames": 26,
+      "initial_wobble_px": 74.7237392248647,
+      "final_wobble_px": 0.017775361545585268,
+      "reliable": true,
+      "initial_error": 1.2578930890677602,
+      "final_error": 0.29083538094855965,
+      "ok": false
+    }
+  ]
+}

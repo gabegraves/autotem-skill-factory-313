@@ -1,49 +1,49 @@
-# Development of microscope procedures on a TEM simulator
+# AutoTEM repairs microscope procedures by changing what they measure
 
 Gabe Graves and Chloe Isabella Tsang
 
 Microscopy Hackathon 3, Challenge 3.13, HU Berlin site
 
-[One-page PDF](one_page_writeup.pdf) · [Video](autotem.mp4) · [Model attempts](model_attempts.csv) · [Attribution](../DISCLOSURE.md)
-
 ## Abstract
 
-AutoTEM is our software package for developing reusable Python procedures on a simulated transmission electron microscope. We used AutoTEM to align the second condenser aperture from six matched initial conditions. The built-in procedure returned 6 "Good" results, none within tolerance. Our AutoTEM procedure brought all 6 trials within tolerance.
+The built-in routine on a simulated transmission electron microscope reported “Good” on six aperture alignments. All six missed the tolerance. Our first repair also passed its own image test with the aperture still off center. AutoTEM returned the simulator’s independent error measurement to a language model. The next repair measured the aperture directly and passed six development tests. The final five Python procedures passed all 30 local checks twice on six starts reused during development.
 
-## Methods
+## How the factory tests a repair
 
-GPT-6.3 Astra generates the code. We check for forbidden functions and run it on the EDMORE [1, 2] microscope simulator. Errors are sent back to the language model for correction. Each valid draft was first tested on two states, and when successful, it was then tested on four additional states (six in total). GPT-6 Luna also contributed to the revision of the autofocus software. The final scripts in Python do not invoke any language models. They exclusively interface with AutoScript commands and camera images. They do not access network resources nor consult the simulator's internals during execution. The loop for drafting and main repair used 44 model requests plus one reused report. Two additional requests timed out. Later cost records are incomplete.
+GPT-6.3 Astra drafted the five skills. AutoTEM screens for forbidden calls and tests each revision on two starts of the EDMORE simulator [1, 2]. If both pass, it tests four more. The model receives the failed code, the true error measured by the grader and any image analysis. The loop keeps the best-scoring candidate and stops at six passes or its repair limit.
 
-## Development results
+Only autofocus passed all six starts on the first draft. The loop improved it and produced working procedures for height, aperture centering and counting. We revised all five outside the loop. The final files use AutoScript controls and images without a language model, external network requests or hidden simulator settings.
 
-Chloe's diagnostic experiment on the earlier simulator set a fixed aperture and shifted the beam by 20 µm. The separation between the two centroid locations for the two intensities dropped from 26.61 to 0.39 pixels. We repeated this experiment, and found that both shifted frames were as dark as the beam-off control. To distinguish tilt from image shift, beam position was measured for two camera lengths, 235 mm and 1150 mm. We calibrate the correction with a known aperture movement. The built-in alignment procedure lowered the normalized aperture error to 0.021–0.050 in 6 matched development runs, while AutoTEM lowered it to 0.00017–0.00065 within a 0.01 tolerance.
+**Table 1. Development costs and execution times of the submitted skills on the December 17 grader**
 
-In Harbor, four models wrote independent code from scratch in the Python simulator with a limit of 25 turns and 14 minutes per attempt for three attempts per model per task. 38 out of 60 attempts passed all six checks. Eight files that remained unchanged were regraded after verifier crashes. For particle localization we performed a separate retest with changes in prompt, stop criterion, simulator, and grader. Only one of twelve solutions passed all six checks, and it was written by Astra.
+| Procedure | Pass criterion | Revisions | Requests | Loop (s) | First (s) | Clean (s) |
+|---|---|---:|---:|---:|---:|---:|
+| Autofocus | \|Defocus\| < 50 nm | 2 | 3 | 502.6 | 6.75 | 2.63 |
+| Eucentric height | Height error < 0.5 µm | 3 | 10 | 337.3 | 8.97 | 8.17 |
+| C2 centering | Error < 0.01 | 2 | 6 | 156.6 | 6.58 | 7.00 |
+| Particle location | F₁ ≥ 0.60 | 6 | 18 | 469.1 | 13.45 | 13.20 |
+| Raster count | Count error ≤ 15% | 2 | 7 | 441.5 | 11.90 | 11.27 |
 
-**Table 1.** The groups of three numbers are counts of successful checks out of six for successive runs. A dash indicates a missing file (zero points scored). Total is the number of original attempts that passed all six checks.
+The 44 model requests cover five drafts, 15 revisions and 24 specialist calls. Three reports were empty. Two timeouts and one reused report are separate. Loop time counts only simulator use during repair. Later costs are incomplete. First and Clean give the final files’ mean runtimes over six starts, all passing.
 
-| Model | Focus | Height | Aperture | Locate | Count | Total | Locate retest |
-|---|---|---|---|---|---|---:|---|
-| GPT-6.3 Astra | 6, 6, 6 | 6, 6, 6 | 6, 6, 6 | –, –, 0 | 6, –, 6 | 11/15 | 6, 4, 4 |
-| GPT-6.2 Sol | 5, 6, 0 | 6, 0, – | 6, –, – | –, 0, 0 | 1, 6, – | 4/15 | 0, 0, 0 |
-| Claude Fable 5.2 | 6, 6, 6 | 4, 6, 6 | 6, 6, 6 | 0, 0, 0 | 6, 6, 6 | 11/15 | 1, 0, 0 |
-| Claude Opus 5.5 | 6, 6, 6 | 6, 6, 6 | 6, 6, 6 | 0, 0, 0 | 6, 6, 6 | 12/15 | 0, 0, 0 |
+## When a stationary beam gives the wrong answer
 
-The factory loop developed or improved four of five procedures. Particle localization was unsuccessful after six attempts at repair and required independent implementation with Astra. In one field on 40 nm carbon, size or shape filters rejected detections near 76 of 138 missed compact particles. We have refit the particle boundaries, checked both ends of the rods and used absolute contrast to align the images where the reference signal was weak. Mean F₁ for the development mixture increased from 0.485 to 0.816.
+A misaligned second condenser aperture (C2) can make the beam move as intensity changes. In a replay on two earlier simulator starts, our first repair reduced this motion to 0.066 and 0.018 pixels. It declared both results reliable. The aperture was still 5.8 µm off center in each case, 29 times the tolerance.
 
-![Recorded rod, fitted ends and mean F₁ by carbon thickness](figures/powder_aligned.png)
+The next repair separated beam tilt from image shift using two camera lengths. We later reduced the sequence to seven frames. Five diffraction images established the beam axis. Two in scanning mode showed the aperture opening before and after a known move. This calibrated the correction. Only the grader checked the final position.
 
-**Figure 1.** (a, b) ZnO rod on 40 nm carbon. Yellow marks at fitted tips and center. (c) Mean F₁ before (circles) and after (squares) revision. As localization metric, we use F₁, the harmonic mean of precision and recall, with a passing threshold of 0.60. We ran three size and shape queries for each carbon thickness. Every query was run twice.
+![Aperture offsets for six paired starts](figures/aperture.png)
 
-## Discussion
+**Figure 1.** Six matched starts on an earlier simulator. The grader divides the true offset by 20 µm. The built-in routine left errors of 0.021–0.050 (412–998 nm). AutoTEM reached 0.00017–0.00065 (3–13 nm), below the 0.01 limit on all six starts.
 
-We ran the modified locator on two additional powder mixtures. The original locator passed 6 out of 24, and the modified locator passed 12 out of 24. The extra 6 successes were all on 8 nm carbon. Both original and modified versions passed 2 out of 12 on 40 nm carbon.
+## Particle localization on new powders
 
-**Local validation.** The Dec 17 grader update removed backlash and move-scale error for the particle localization and counting tasks only. We ran the same 5 procedures on the same 6 starting states that we used for development. All 30 checks passed in both runs. The first run took 47.65 seconds per start (score 0.96929) and a clean install took 42.27 seconds per start (score 0.97273). No physical microscope tests were conducted.
+After six failed repairs we built the locator separately. Refitting particle outlines, checking rod tips and aligning survey images raised mean F₁, the harmonic mean of precision and recall, from 0.485 to 0.816 on the development mixture. On two additional powders, our revised locator passed 12 of 24 checks, up from 6. Every additional pass came on 8 nm carbon. Both versions passed only 2 of 12 on 40 nm carbon.
 
-The code, prompts, and logs are linked in the project README. The prose and synthetic narration are AI-generated.
+## Local validation
 
-## References
+The December 17 grader makes stage motion exact for localization and counting only. In Chrome the five tasks took 47.65 s per start (score 0.96929) and 42.27 s after a clean install (0.97273). The grader discounts each pass rate for runtime and averages the five scores. The jury uses three unseen starts. On a physical instrument we would add an independent image after the final move.
 
-1. C. Koch, M. Kumar and M. Zhao. [AI skill factory for autonomous microscopy](https://github.com/christophys/MLM3_Challenges/tree/e87da644bd550933a3cc0ddb9ec11f6263c3587f/skill_factory) (2026).
-2. [EDMORE, TEM digital twin](https://github.com/ben-mengz/EDMORE/tree/4d8f5d606af7915a44ecdff2b3c5c902c5bc9d9b) (2026).
+[Replay instructions](https://github.com/gabegraves/autotem-skill-factory-313#reproduce-the-results), [first repair replay](https://github.com/gabegraves/autotem-skill-factory-313/blob/main/results/diagnostics/c2_signal/first_repair.json), [plotting script](https://github.com/gabegraves/autotem-skill-factory-313/blob/main/scripts/plot_aperture.py) and [development logs](https://github.com/gabegraves/autotem-skill-factory-313/blob/main/docs/per_task_development_logs.md). AI-assisted text (Astra, Inkling, Smaug) and synthetic narration.
+
+[1] C. Koch, M. Kumar and M. Zhao, [AI skill factory for autonomous microscopy](https://github.com/christophys/MLM3_Challenges/tree/e87da644bd550933a3cc0ddb9ec11f6263c3587f/skill_factory) (2026). [2] [EDMORE digital twin](https://github.com/ben-mengz/EDMORE/tree/4d8f5d606af7915a44ecdff2b3c5c902c5bc9d9b) (2026).
