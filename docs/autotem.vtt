@@ -1,136 +1,98 @@
 WEBVTT
 
-00:00:00.380 --> 00:00:02.680
-This is a simulated electron microscope
+00:00:00.400 --> 00:00:05.980
+Hi, I'm Gabe Graves from Trained Matter, and this is work with Chloe Isabella Tsang at the University of Southern California.
 
-00:00:02.680 --> 00:00:06.800
-with a built-in routine that says it's aligned correctly.
+00:00:07.040 --> 00:00:12.380
+Before an electron microscope can image anything, someone has to align it, and those procedures are written by hand.
 
-00:00:06.800 --> 00:00:09.200
-In this case, the aperture error
+00:00:13.033 --> 00:00:16.173
+Could a language model write them, so they then run without it?
 
-00:00:09.200 --> 00:00:11.673
-was over four times the limit.
+00:00:17.053 --> 00:00:18.133
+Here's the difficulty.
 
-00:00:11.933 --> 00:00:13.413
-The aperture is a small hole
+00:00:18.553 --> 00:00:25.253
+This simulated microscope's own aperture routine reports "Good", with the error still over four times the limit.
 
-00:00:13.413 --> 00:00:16.864
-that selects part of the electron beam.
+00:00:25.900 --> 00:00:30.800
+That's the C2 aperture, a small hole that selects the part of the beam reaching the specimen.
 
-00:00:17.033 --> 00:00:19.153
-In our project, AutoTEM,
+00:00:31.667 --> 00:00:32.688
+AutoTEM is our factory.
 
-00:00:19.153 --> 00:00:22.173
-we let a language model write Python procedures
+00:00:32.888 --> 00:00:38.268
+A model drafts a Python procedure, the EDMORE simulator tests it, and each failure goes back with the measured error.
 
-00:00:22.173 --> 00:00:26.216
-and try them out on a simulated electron microscope.
+00:00:38.933 --> 00:00:42.473
+The obvious signal is how the beam moves as its intensity changes.
 
-00:00:26.433 --> 00:00:29.233
-We tried this with an earlier simulator.
+00:00:42.853 --> 00:00:46.833
+On an earlier simulator, we held the aperture fixed and shifted the beam.
 
-00:00:29.233 --> 00:00:30.653
-We kept the aperture fixed
+00:00:47.533 --> 00:00:50.513
+The motion fell below a pixel, with the aperture still off centre.
 
-00:00:30.653 --> 00:00:33.443
-and moved the beam sideways.
+00:00:50.773 --> 00:00:52.953
+Those frames are as dark as with the beam off.
 
-00:00:33.633 --> 00:00:35.573
-The two pictures shown have centres
+00:00:53.173 --> 00:00:54.673
+That's the centre of camera noise.
 
-00:00:35.573 --> 00:00:37.493
-separated by less than a pixel
+00:00:55.400 --> 00:01:00.060
+The factory's first repair trusted that kind of signal, called the alignment reliable, and failed.
 
-00:00:37.493 --> 00:00:41.486
-and are equally dark as with the beam off.
+00:01:00.700 --> 00:01:03.940
+The second changed the measurement: beam position at two camera lengths.
 
-00:00:41.767 --> 00:00:43.127
-The first repair failed.
+00:01:04.080 --> 00:01:05.900
+It passed all six development starts.
 
-00:00:43.127 --> 00:00:46.107
-The software forwards the incorrect code,
+00:01:06.700 --> 00:01:11.500
+A tilted beam lands further out at the longer camera length, while a fixed image shift stays put.
 
-00:00:46.107 --> 00:00:47.947
-error size, and image analysis
+00:01:11.520 --> 00:01:13.100
+That separates the two.
 
-00:00:47.947 --> 00:00:50.404
-to the model again for another try.
+00:01:13.833 --> 00:01:17.353
+Here's the finished skill, with no language model and no network.
 
-00:00:50.567 --> 00:00:52.427
-We instead measured the beam position
+00:01:18.113 --> 00:01:23.633
+Seven camera frames, the last two before and after a known aperture move, then one correction.
 
-00:00:52.427 --> 00:00:53.987
-at two camera lengths,
+00:01:25.233 --> 00:01:29.113
+On six matched starts, the built-in routine said "Good" and missed tolerance every time.
 
-00:00:53.987 --> 00:00:56.431
-and all six checks passed.
+00:01:29.233 --> 00:01:30.653
+Our skill passed all six.
 
-00:00:56.600 --> 00:00:57.880
-You can see from the plot
+00:01:31.367 --> 00:01:32.147
+The loop has limits.
 
-00:00:57.880 --> 00:00:59.940
-that at the longer camera length
+00:01:32.327 --> 00:01:39.667
+It developed or improved four of our five skills, but particle location, here marking a zinc oxide rod, failed six repairs.
 
-00:00:59.940 --> 00:01:02.760
-the tilted beam will drift further on the detector
+00:01:39.907 --> 00:01:40.987
+We built it separately.
 
-00:01:02.760 --> 00:01:06.264
-and that the fixed image shift stays the same.
+00:01:41.767 --> 00:01:46.226
+On two more powder mixtures, passes doubled, from six to twelve of twenty-four.
 
-00:01:06.433 --> 00:01:09.553
-Then we run the procedure without the language model.
+00:01:46.246 --> 00:01:48.446
+But every gain was on eight nanometre carbon film.
 
-00:01:09.553 --> 00:01:12.893
-We use a sequence of seven camera images
+00:01:48.926 --> 00:01:52.346
+On forty nanometres, both versions passed two of twelve.
 
-00:01:12.893 --> 00:01:16.049
-and the procedure moves the aperture.
+00:01:53.367 --> 00:01:59.087
+On the organizers' updated grader, all thirty local checks passed in both runs, on starts reused in development.
 
-00:01:16.267 --> 00:01:20.410
-We deliberately displace the aperture by a known distance.
+00:01:59.787 --> 00:02:01.467
+Unseen seeds are the real test.
 
-00:01:20.700 --> 00:01:24.570
-The built-in routine missed the tolerance every time.
+00:02:02.300 --> 00:02:03.480
+Everything here is simulation.
 
-00:01:24.570 --> 00:01:27.099
-Our procedure passed all six.
+00:02:03.900 --> 00:02:08.460
+On a real microscope, we'd first add an independent image after the final move.
 
-00:01:27.267 --> 00:01:31.577
-The factory loop developed or improved four of five procedures.
-
-00:01:31.577 --> 00:01:34.027
-We implemented the particle locator separately,
-
-00:01:34.027 --> 00:01:36.642
-after six failed repairs.
-
-00:01:36.833 --> 00:01:38.473
-The yellow marks are the tips
-
-00:01:38.473 --> 00:01:40.634
-and center of the rod.
-
-00:01:40.800 --> 00:01:41.880
-We ran the locator
-
-00:01:41.880 --> 00:01:44.381
-on two other powder mixtures.
-
-00:01:44.567 --> 00:01:46.107
-All six additional successes
-
-00:01:46.107 --> 00:01:48.447
-were on eight nanometer carbon.
-
-00:01:48.447 --> 00:01:50.187
-For forty nanometer carbon,
-
-00:01:50.187 --> 00:01:53.095
-both versions passed two out of twelve.
-
-00:01:53.267 --> 00:01:55.507
-The organizers updated the grader.
-
-00:01:55.507 --> 00:01:58.427
-All 30 checks passed in both runs.
